@@ -45,6 +45,6 @@ This proposed project would focus on reworking the contributor section within th
 Modernize the Open MPI web site
 -----
 
-The Open MPI web site is somewhat dated in appearance and organization.  It would be great if the project could have a more modern appearance.  For example, sister projects to Open MPI including [PMIx](https://pmix.org/) and  the middleware testing tool ([MTT])(https://open-mpi.github.io/mtt/) the Open MPI project uses have much more modern appearances.  
+The Open MPI web site is somewhat dated in appearance and organization.  It would be great if the project could have a more modern appearance.  For example, sister projects to Open MPI including [PMIx](https://pmix.org/) and  the middleware testing tool [MTT](https://open-mpi.github.io/mtt/) the Open MPI project uses have much more modern appearances.  
 
 This project would be too large to complete in the **Season of Docs** timeframe.  Rather than a completed website, the goal of this project would be to setup one or two proto-types of the web-site that members of the Open MPI project could evaluate.  The existing website has some significant functionality that would be need to be supportable by a proposed website framework.
