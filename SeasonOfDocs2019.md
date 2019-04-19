@@ -28,8 +28,9 @@ The project's FAQ pages are in need of significant modernization.  Among the iss
 
 * quite a lot of outdated content that either needs to be removed or updated.  We realize a lot of the content is pretty technical and would require a good deal of mentoring to get started
 * not easy to search.  It would be great if we could have the FAQ reorganized to be context based and have a query facility for faster lookup. 
-* improve FAQ portability to other web page frameworks and publishing schemes. 
 * FAQ like data has ended up on the project's GitHub [wiki pages](https://github.com/open-mpi/ompi/wiki).  This data should ideally be incorporated in a refactored FAQ.
+
+Ideally a refactored FAQ webpage framework would be portable to other webpage frameworks and publishing schemes.
 
 This project should be doable within the timeframe of **Season of Docs**.
 
