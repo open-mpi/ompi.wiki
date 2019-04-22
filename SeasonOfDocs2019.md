@@ -3,7 +3,7 @@ Season of Docs 2019 - Projects for Open MPI Documentation
 
 This wiki page describes project ideas for [Open MPI](https://www.open-mpi.org/) for Google's Season of Docs 2019.
 
-The Open MPI Project is an open source implementation of the [Message Passing Interface](http://www.mpi-forum.org)(MPI)
+The Open MPI Project is an open source implementation of the [Message Passing Interface](http://www.mpi-forum.org) (MPI)
 that is developed and maintained by a consortium of
 academic, research, and industry partners.  Open MPI is therefore able
 to combine the expertise, technologies, and resources from all across
