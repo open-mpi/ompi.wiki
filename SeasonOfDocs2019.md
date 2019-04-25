@@ -21,8 +21,6 @@ itself.  We have a number of documentation project ideas that may be of interest
 
 ## Modernize the [Open MPI FAQ](https://www.open-mpi.org/faq/) pages
 
-(medium complexity)
-
 The project's FAQ pages are in need of significant modernization.  Among the issues with the FAQ pages currently are:
 
 * quite a lot of outdated content that either needs to be removed or updated.  We realize a lot of the content is pretty technical and would require a good deal of mentoring to get started.
