@@ -32,7 +32,7 @@ Developer assigns it to herself.
 1. Developer creates a local fork (the little fork button in the upper right hand corner of the `ompi` repo
 1. Developer creates a topic branch in their local fork based off the target branch (likely starting with master)
 1. Developer posts a PR to master, referencing the issue (ie `Refs: #1234`, it's also ok to use `Closes: #1234` here).  If the bug is only on a release branch, this step is skipped.
-1. Developer signs the git commit (via `-s` option to `git commit` to indicate that they have read and understand the Contributor's Declaration (see: [Administrative-rules](https://github.com/open-mpi/ompi/wiki/Administrative-rules) )
+1. Developer signs the git commit (via `-s` option to `git commit` to indicate that they have read and understand the Contributor's Declaration -- see [Administrative-rules](https://github.com/open-mpi/ompi/wiki/Administrative-rules) )
 1. Iterate on comments / etc.
 1. After the PR is pushed to master, Developer cherry-picks the changes from `master` to new local topic branches based off the target release branch.
 1. Developer files a Pull Request to bring the code to the relevant release branch in the `ompi` repo.  The PR should have a label for the target branch, a milestone for the next release in that series, and (if needed) the `Blocker` label.
