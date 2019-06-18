@@ -47,6 +47,7 @@ Just for archival purposes...
    * If folks aren't going to be looking regularly, perhaps once a week would be more appropriate?
    * How do we better present failure data to make analyzing results less off-putting?
    * Any way we can help others learn how to setup and run MTT?
+   * Python client update and issues with aging MTT database/reporter infrastructure
 * :phone: How do we get devs to set up to find and fix _*new*_ MTT errors?
 * Pick 5.0 RMs
 * Topic: move more Open MPI resources to AWS
