@@ -12,7 +12,7 @@ Please go update your Doodle availability **so that we can make a final determin
 
 After we pick a date, then will open the negotiation for where the meeting will be located.
 
-* Agenda
+# Agenda
 
 * :phone: How much MTT do we want to be running?
    * If folks aren't going to be looking regularly, perhaps once a week would be more appropriate?
