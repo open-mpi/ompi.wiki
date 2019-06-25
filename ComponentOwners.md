@@ -185,6 +185,7 @@ listed by project.
 
 | Framework | Component | Owner | Status |
 | --- | --- | --- | --- |
+| common | ompio | UH | active |
 | fbtl | pvfs2 | UH | maintenance |
 | fbtl | posix | UH | active |
 | fbtl | base | UH | active |
