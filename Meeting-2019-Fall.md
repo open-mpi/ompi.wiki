@@ -1,5 +1,11 @@
 # Open MPI face-to-face meeting, Fall 2019
 
+***CANCELLED***
+
+Stay tuned for a future face-to-face meeting.
+
+## Older info
+
 We initially picked the week of August 12, 2019.  But now availability has changed, and we might end up picking another week.
 
 Here's the [Doodle poll](https://doodle.com/poll/h3bdrgide89rmuhe).  
