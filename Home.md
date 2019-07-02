@@ -58,8 +58,11 @@ Generic Git information:
 * [[Weekly Telecons - 2015|WeeklyTelcon-2015]]
 
 ## Engineering / developer meetings
+* [[Fall 2019 ORTE/PRRTE discussions|Face-to-face:-ORTE---PRRTE-issues]]
 * [[Fall 2019 meeting|Meeting-2019-Fall]]
+   * Cancelled
 * [[Week of Apr 21, 2019, San Jose CA|Meeting-2019-04]]
+   * Cancelled
 * [[Week of Oct 16, 2018, San Jose CA|Meeting-2018-09]]
    * [[Meeting Minutes - Geoff|Meeting-Minutes-2018-09]]
 * [[Week of Mar 21, 2018, Dallas, TX|Meeting-2018-03]]
