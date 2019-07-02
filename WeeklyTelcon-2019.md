@@ -8,6 +8,10 @@ Weekly Telcons in 2019
 
 Weekly Telcon Meeting Minutes (2019)
 ====================================
+* [[WeeklyTelcon_20190702]]
+* [[WeeklyTelcon_20190625]]
+* [[WeeklyTelcon_20190618]]
+* [[WeeklyTelcon_20190611]]
 * [[WeeklyTelcon_20190521]]
 * [[WeeklyTelcon_20190514]]
 * [[WeeklyTelcon_20190507]]
@@ -27,3 +31,4 @@ Weekly Telcon Meeting Minutes (2019)
 * [[WeeklyTelcon_20190122]]
 * [[WeeklyTelcon_20190115]]
 * [[WeeklyTelcon_20190108]]
+
