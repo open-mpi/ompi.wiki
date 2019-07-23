@@ -111,7 +111,7 @@
 * George is back from vacation, want two things before rc1
    * Datatype work, master PR for datatypes
    * Also ob1 get/put path problem
-* Disapearing queue issue - Issue
+* Howard is verifying 6613 MPIR Disapearing queue on re-attach.
 * PR6806 - Want to wait until CI is back.  Do we have any tests to test this?
    * Howard will reproduce and add to ibm suite
 * 2nd Put issue PR 6568 (Vader deadlocking with 4MB transfers)
