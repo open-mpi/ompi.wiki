@@ -58,6 +58,7 @@ Generic Git information:
 * [[Weekly Telecons - 2015|WeeklyTelcon-2015]]
 
 ## Engineering / developer meetings
+* [[Early 2020 meeting|Meeting-2020-Winter]]
 * [[September 19, 2019: Webex discussion affinity options|Webex-affinity-discussions-2019-09]]
 * [[Fall 2019 ORTE/PRRTE discussions|Face-to-face:-ORTE---PRRTE-issues]]
    * Happened in Webex; notes were not taken
