@@ -2,7 +2,7 @@
 
 Piggybacking on an MPI Forum meeting in order to reduce travel for people.
 
-Location: Portland, Oregon (US Pacific time zone)
+Location: Portland, Oregon (US Pacific time zone)<br />
 Overall dates: Feb 17-18, 2020
 
 * Open MPI
