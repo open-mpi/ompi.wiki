@@ -20,6 +20,7 @@ Overall dates: Feb 17-18, 2020
 Please put your name and affiliation down so that Cisco can register you as a guest.
 
 1. Jeff Squyres, Cisco
+1. Brian Barrett, AWS
 1. ...
 
 # Agenda
