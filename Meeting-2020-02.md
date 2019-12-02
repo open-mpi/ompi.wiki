@@ -31,3 +31,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
     * [See the wiki page for v5.0](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
     * [Also keep v6.0 plans in min](https://github.com/open-mpi/ompi/wiki/6.0.x-FeatureList) (because some things are planned to sunset in v6.0, ...etc.)
 * Also need to discuss PRTE vs. ORTE (e.g., proposal to effectively re-create PRRTE in ORTE ourselves)
+* MTT Database cleanup:
+    * How much history do we need to keep?
+    * Archive the tables or just drop them?
