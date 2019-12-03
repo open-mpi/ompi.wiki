@@ -8,6 +8,7 @@ Weekly Telcons in 2019
 
 Weekly Telcon Meeting Minutes (2019)
 ====================================
+* [[WeeklyTelcon_20191203]]
 * [[WeeklyTelcon_20191126]]
 * Super Computer 20191119 - no meeting
 * [[WeeklyTelcon_20191112]]
