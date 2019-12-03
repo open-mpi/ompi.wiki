@@ -3,8 +3,6 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* Geoff Paulsen
-
 * Jeff Squyres (Cisco)
 * Harumi Kuno (HPE)
 * Howard Pritchard (LANL)
@@ -16,6 +14,36 @@
 * David Bernholdt (ORNL)
 * George Bosilca (UTK)
 * Joshua Ladd (Mellanox)
+
+### Convenient list for copy-n-paste
+* Akshay Venkatesh (NVIDIA)
+* Artem Polyakov (Mellanox)
+* Austen Lauria (IBM)
+* Brandon Yates (Intel)
+* Brendan Cunningham (Intel)
+* Brian Barrett (AWS)
+* Charles Shereda (LLNL)
+* David Bernholdt (ORNL)
+* Edgar Gabriel (UH)
+* Erik Zeiske (HPE)
+* Harumi Kuno (HPE)
+* Howard Pritchard (LANL)
+* Geoffrey Paulsen (IBM)
+* George Bosilca (UTK)
+* Jeff Squyres (Cisco)
+* Josh Hursey (IBM)
+* Joshua Ladd (Mellanox)
+* Mark Allen (IBM)
+* Matthew Dosanjh (Sandia)
+* Michael Heinz (Intel)
+* mohan (AWS)
+* Nathan Hjelm (Google)
+* Noah Evans (Sandia)
+* Ralph Castain (Intel)
+* Thomas Naughton (ORNL)
+* Todd Kordenbrock (Sandia)
+* William Zhang (AWS)
+* Xin Zhao (Mellanox)
 
 ---
 ## Agenda
