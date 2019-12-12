@@ -24,7 +24,8 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 1. William Zhang, AWS
 1. Ralph Castain, Intel
 1. Thomas Naughton, ORNL
-1. ...
+1. Geoff Paulsen, IBM (budget not yet approved)
+1. Austen Lauria, IBM (budget not yet approved)
 
 # Agenda
 
