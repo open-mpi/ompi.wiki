@@ -26,6 +26,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 1. Thomas Naughton, ORNL
 1. Geoff Paulsen, IBM (budget not yet approved)
 1. Austen Lauria, IBM (budget not yet approved)
+1. Brice Goglin, INRIA
 
 # Agenda
 
