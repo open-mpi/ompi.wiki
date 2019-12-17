@@ -37,3 +37,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * MTT Database cleanup:
     * How much history do we need to keep?
     * Archive the tables or just drop them?
+* Ralph has some PRRTE questions.
+    * Here's a question about: what should the default of `mpirun` (i.e., `prun`) be w.r.t. the DVM?  Here's an image to help understand the question.
+    * ![](prun-and-mpirun-question.png)
