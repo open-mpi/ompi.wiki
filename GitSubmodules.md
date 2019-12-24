@@ -23,6 +23,7 @@ to talk about them in terms of specific use cases:
 1. Initial clone of the Open MPI repository
 1. Git updating the Open MPI repository
 1. Helpful day-to-day tips
+1. Adding a new submodule pointing to a specific commit
 1. Updating the commit that a submodule refers to
 1. Updating along a branch that a submodule refers to
 
@@ -30,7 +31,7 @@ to talk about them in terms of specific use cases:
 
 ### Initial clone of the Open MPI repository
 
-Now that we use submodules, it is not sufficient to simply `git clone <OMPI_GIT_URL_REPO>`.
+Now that we use submodules, it is not sufficient to simply `git clone <OPEN_MPI_GIT_URL_REPO>`.
 
 Instead, you must add `--recursive` into your clone command:
 
@@ -88,17 +89,56 @@ $ head -n 3 $HOME/.gitconfig
 	cloner = clone --recursive
 ```
 
+### Adding a new submodule pointing to a specific commit
+
+If you need to track a new Git submodule, keep in mind the following:
+
+1. If the submodule is part of an MCA component, make the submodule be
+   a subdirectory in the component (e.g., see the current hwloc
+   component in the `opal/mca/hwloc` tree).
+1. Use a public, widely-available URL for the target Git repository.
+   * For example, for Github repositories, use the HTTPS version of
+     the URL (not the SSH form -- because not everyone has ssh keys
+     setup on Github).
+
+Here's the commands to run.  The latter half are almost identical to the steps you follow when updating the commit that a submodule points to:
+
+```shell
+$ cd PATH_TO_OPEN_MPI_GIT_REPOSITORY
+
+# Cd to the directory where the submodule will live
+$ cd opal/mca/foo/bar50x
+
+# Add the submodule, giving it a reasonable name
+$ git submodule add --name bar-50x \
+    https://github.com/open-mpi/bar.git
+
+# Then check out the specific desired commit (e.g., tag)
+$ check checkout v5.0.3
+
+# Now cd back into the main Open MPI repository
+$ cd ..
+
+# Make a branch in the Open MPI repo
+# (because this will turn into a pull request)
+$ git checkout -b pr/add-submodule-for-foo-bar-5.0.3
+
+# Git add the " dir to record the new commit you check check out
+$ git add bar
+$ git commit -s -m 'bar: Add submodule to bar-5.0.3'
+```
+
 ### Updating the commit that a submodule refers to
 
 Let's consider a concrete case in updating a submodule to point to a new commit: let's update the OPAL hwloc component to point to a new hwloc Git tag (e.g., hwloc had a new release and we want to move our submodule to point to the tag of that release):
 
 ```shell
-$ cd PATH_TO_OMPI_GIT_REPOSITORY
+$ cd PATH_TO_OPEN_MPI_GIT_REPOSITORY
 
 # Change into the directory of the submodule
 $ cd opal/mca/hwloc/hwloc201/hwloc
 
-# Check out the new commit (tag) that you want
+# Check out the new commit (e.g., tag) that you want
 $ git checkout hwloc-2.0.2
 
 # Now cd back into the main Open MPI repository
