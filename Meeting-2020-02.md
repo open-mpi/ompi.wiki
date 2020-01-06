@@ -15,6 +15,8 @@ Overall dates: Feb 17-18, 2020
 
 [Cisco Portland office](https://goo.gl/maps/pALACdJo2TYm5uKV9)
 
+For reference: [Google Maps showing the route between the Cisco Portland office and the Microsoft office](https://www.google.com/maps/dir/Microsoft+District+Office,+1414+Northwest+Northrup+Street,+Portland,+OR/Cisco+Systems,+5400+Meadows+Rd,+Lake+Oswego,+OR+97035/@45.4742744,-122.8034531,12z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x549509fc39a928fb:0x17193d3d8c57cd8e!2m2!1d-122.6859457!2d45.5311953!1m5!1m1!1s0x5495732fdae97721:0xc5d76b0020697273!2m2!1d-122.7331429!2d45.417145!3e0) where the MPI Forum meeting is occurring.
+
 # Attendance
 
 Please put your name and affiliation down so that Cisco can register you as a guest.
