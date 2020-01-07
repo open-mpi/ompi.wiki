@@ -114,7 +114,7 @@ $ git submodule add --name bar-50x \
     https://github.com/open-mpi/bar.git
 
 # Then check out the specific desired commit (e.g., tag)
-$ check checkout v5.0.3
+$ git checkout v5.0.3
 
 # Now cd back into the main Open MPI repository
 $ cd ..
@@ -123,7 +123,7 @@ $ cd ..
 # (because this will turn into a pull request)
 $ git checkout -b pr/add-submodule-for-foo-bar-5.0.3
 
-# Git add the " dir to record the new commit you check check out
+# Git add the "bar" dir to record the new commit you check out
 $ git add bar
 $ git commit -s -m 'bar: Add submodule to bar-5.0.3'
 ```
@@ -148,7 +148,7 @@ $ cd ..
 # (because this will turn into a pull request)
 $ git checkout -b pr/update-hwloc-to-2.0.2
 
-# Git add the "hwloc" dir to record the new commit you check check out
+# Git add the "hwloc" dir to record the new commit you check out
 $ git add hwloc
 $ git commit -s -m 'hwloc: Update submodule to hwloc-2.0.2'
 ```
