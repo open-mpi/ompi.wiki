@@ -43,3 +43,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
     * Here's a question about: what should the default of `mpirun` (i.e., `prun`) be w.r.t. the DVM?  Here's an image to help understand the question.
     * ![](prun-and-mpirun-question.png)
 * Shall we set a minimum supported version for PMIx, as we do for hwloc, libevent, and autotools?
+* From the ORTE/PRRTE work, Ralph raises a question:
+    * Do we still want to claim the `mca_` prefix/"namespace"?
+    * We already claim `MPI_`, `opal_`, `orte_` (soon to die, but mentioned anyway), `ompi_`, `oshmem_`, `prrte_` -- do we really still need `mca_`?
+    * Does it cause logistical problems for projects that use parts of the OMPI code base and not others, but then are used in MPI applications?  (e.g., PRRTE had an `mca_` namespace conflict)
