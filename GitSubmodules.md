@@ -136,7 +136,7 @@ Let's consider a concrete case in updating a submodule to point to a new commit:
 $ cd PATH_TO_OPEN_MPI_GIT_REPOSITORY
 
 # Change into the directory of the submodule
-$ cd opal/mca/hwloc/hwloc201/hwloc
+$ cd opal/mca/hwloc/hwloc2/hwloc
 
 # Check out the new commit (e.g., tag) that you want
 $ git checkout hwloc-2.0.2
