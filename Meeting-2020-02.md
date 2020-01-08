@@ -47,3 +47,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
     * Do we still want to claim the `mca_` prefix/"namespace"?
     * We already claim `MPI_`, `opal_`, `orte_` (soon to die, but mentioned anyway), `ompi_`, `oshmem_`, `prrte_` -- do we really still need `mca_`?
     * Does it cause logistical problems for projects that use parts of the OMPI code base and not others, but then are used in MPI applications?  (e.g., PRRTE had an `mca_` namespace conflict)
+* Git submodule status
+  * How are we doing?  How's it going?
+  * Can we submodule libevent?  Or do we have any custom mods such that we can't just refer to an upstream hash?
