@@ -126,8 +126,10 @@
   * Issue was would update the PRRTE repo
   * But PMIx was still embedded as a tarball.
   * Once Ralph converted PMIx to submodule, then could pull on both.
+
 * Still a bunch of things to do after this PR goes in.
   * Still 1+ month of effort before Open MPI v5.0 could be ready with this.
+  * see: https://github.com/openpmix/prrte/issues/298
 * Singleton comm-spawn... how do we make this work?  - PMIx understands it.
   * Do we need to support singleton comm-spawn starting the PRRTEs?
   * Now that we will support a persistant infrastructure, maybe we just require users to start it first.
