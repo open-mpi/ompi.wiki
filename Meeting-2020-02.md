@@ -31,6 +31,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 1. Brice Goglin, INRIA
 1. Howard Pritchard, LANL
 1. Artem Polyakov, Mellanox
+1. Shinji Sumimoto, Fujitsu
 
 # Agenda
 
