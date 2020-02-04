@@ -57,4 +57,4 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * If it hasn't been resolved yet, what are our "common" conventions?
   * Specifically, for https://github.com/open-mpi/ompi/pull/7284
 * Do we want to use the Stale and Lock bots? (or something like them)
-  * (One possibility for configuration)[https://github.com/open-mpi/ompi/pull/7260]
+  * [One possibility for configuration](https://github.com/open-mpi/ompi/pull/7260)
