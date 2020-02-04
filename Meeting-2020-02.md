@@ -56,3 +56,5 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * Can we submodule libevent?  Or do we have any custom mods such that we can't just refer to an upstream hash?
 * If it hasn't been resolved yet, what are our "common" conventions?
   * Specifically, for https://github.com/open-mpi/ompi/pull/7284
+* Do we want to use the Stale and Lock bots? (or something like them)
+  * (One possibility for configuration)[https://github.com/open-mpi/ompi/pull/7260]
