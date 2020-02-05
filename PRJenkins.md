@@ -6,7 +6,7 @@ Add one of these commands to a new comment on the PR. Testing should be retrigge
 
  * All CI tests: `bot:retest`
  * Open MPI Pull Request Build Checker: `bot:ompi:retest`
- * IBM: `bot:ibm:retest`
+ * IBM: `bot:ibm:retest`  (see section [below](#ibm-ci-fine-tuning) for fine tuning)
    - GNU only: `bot:ibm:gnu:retest`
    - PGI only: `bot:ibm:pgi:retest`
    - XL only: `bot:ibm:xl:retest`
@@ -49,6 +49,52 @@ For the current PR and future PRs. This user can post/update PRs and will be tre
 Add the following to a comment on the PR:
  * `add to whitelist`
 
+
+### IBM CI Fine Tuning
+
+#### IBM CI Compile and Run Triggers
+
+ * **IBM CI (GNU)**: `bot:ibm:gnu:retest` / `bot:ibm:scale:retest`
+   - Retest GNU compiler
+   - Compile and run test (functional level).
+     - Default: 10 nodes (adjustable via `bot:ibm:nodes:#:test`)
+   - Scale run option available
+     - Default: Disabled, but can be enabled with adjustment options.
+ * **IBM CI (XL)**: `bot:ibm:xl:retest`
+   - Retest IBM XL compiler
+   - Compile and run test (functional level).
+     - Default: 2 nodes (adjustable via `bot:ibm:nodes:#:test`)
+   - Scale run - Disabled.
+ * **IBM CI (PGI)**: `bot:ibm:pgi:retest`
+   - Retest PGI compiler
+   - Compile and run test (functional level).
+     - Default: 2 nodes (adjustable via `bot:ibm:nodes:#:test`)
+   - Scale run - Disabled.
+
+
+#### IBM CI Scale Testing Adjustment Triggers
+
+Adjustment triggers for scale testing. Notice that they end with `:test` and not `:retest`. If you want to specify one of the below it must be in addition to the `bot:ibm:gnu:retest` trigger. For example:
+```
+bot:ibm:gnu:retest
+bot:ibm:nodes:11:test
+bot:ibm:scale:42:test
+```
+
+ * **Functional Testing**: `bot:ibm:nodes:#:test`
+   - Number of "nodes" to use for functional testing.
+   - Default: `10` nodes
+   - Minmum: `1` node
+   - Maximum: `37` nodes
+ * **Scale Testing (Default)**: `bot:ibm:scale:test`
+   - Enable scale functional testing with default number of "nodes"
+   - Default: `64` nodes
+ * **Scale Testing (Adjustable)**: `bot:ibm:scale:#:test`
+   - Enable scale functional testing with the specified number of "nodes"
+   - Default: `0` (disabled)
+   - Minmum: `0` nodes (disabled)
+     - Special Value of `0` to disable scale testing
+   - Maximum: `160` nodes
 
 
 ## Setting up your own Jenkins PR Builder
