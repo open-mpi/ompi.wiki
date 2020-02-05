@@ -37,12 +37,26 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 # Agenda
 
 * It is assumed that v5.0 will be a major discussion point of this meeting
+    * Discuss Schedule for branching, testing and release.
+    * Discuss Release Managers for v5.0
+        * IBM is willing to help (Geoff + Austen)
     * [See the wiki page for v5.0](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
     * [Also keep v6.0 plans in mind](https://github.com/open-mpi/ompi/wiki/6.0.x-FeatureList) (because some things are planned to sunset in v6.0, ...etc.)
+* Issue about libevent and hwloc sucked up into opal statically, but pmix is linked against libopal to get these components.  Even with name shifting (under opal names) it can call down into opal.
+    * Ralph noticed that in pmix_error_log, found himself in opal_output with an uninitialized hostname (SEGV).
+    * Need a way to link directly to pmix, hwloc.
+    * disable dlopen case?
+    * How should we split these out?
+        * Makelibtool convenience libraries of them?
+        * prrte rather than linking against libtool, links against convenience libraries.
+        * convenience libraries then just get sucked into the code.
+        * Where this approach fails is that you can't link against both these convenience libraries and libopal?
+    * configury - doesn't prrte need to know if we're linking embedded or external?
 * Also need to discuss PRRTE vs. ORTE (e.g., proposal to effectively re-create PRRTE in ORTE ourselves)
 * MTT Database cleanup:
     * How much history do we need to keep?
     * Archive the tables or just drop them?
+    * Python Client transition?  Current status.
 * Ralph has some PRRTE questions.
     * Here's a question about: what should the default of `mpirun` (i.e., `prun`) be w.r.t. the DVM?  Here's an image to help understand the question.
     * ![](prun-and-mpirun-question.png)
