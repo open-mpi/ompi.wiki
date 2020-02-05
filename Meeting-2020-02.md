@@ -60,7 +60,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * [One possibility for configuration](https://github.com/open-mpi/ompi/pull/7260)
 * Current minimum external hwloc version is v1.5 (enforced in opal/mca/hwloc/external/configure.m4).
   * Do we want to increase it to a more recent version?  E.g., 1.10 or 1.11?
-     * There is no real technical *need* here (yet?).  It just came up in conversation on https://github.com/open-mpi/ompi/issues/7362.
-  * Two data points:
-     * CentOS v7 ships hwloc 1.11.
-     * MacOS Homebrew is shipping v2.1.0.
+  * There is no real technical *need* here (yet?).  It just came up in conversation on https://github.com/open-mpi/ompi/issues/7362.
+  * See https://github.com/open-mpi/ompi/pull/7367 ("Bump hwloc requirement from 1.5 to 1.11")
+     * The PR also has some info about what hwloc versions are in distros
