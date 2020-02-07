@@ -77,3 +77,9 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * There is no real technical *need* here (yet?).  It just came up in conversation on https://github.com/open-mpi/ompi/issues/7362.
   * See https://github.com/open-mpi/ompi/pull/7367 ("Bump hwloc requirement from 1.5 to 1.11")
      * The PR also has some info about what hwloc versions are in distros
+* Stagnant command line/MCA param options
+  * Our code base is plagued with options that someone thought would be interesting a long time ago. However, the person who developed it has long departed the project, or did it in grad school and has no intention of supporting it. This legacy code is a major burden to those of us left to deal with it. It is frequently scattered over multiple places in the code base, and almost always brittle. We need a way of dealing with this stuff - something better than "well it works now, so don't break it".
+  * New code should be self-contained, not scattered over the code base.
+  * When someone leaves the project or no longer wants to maintain something, an assessment should be made as to the value of the option, and a volunteer must step forward to maintain it
+  * Anything failing to have a clearly identified maintainer shall be removed, regardless of how "cute" or "widely used" it may be.
+  * Developers working on PRs that might impact a code should make an effort to resolve any induced problems. This includes requesting assistance from the identified maintainer. If that maintainer doesn't choose to assist, then the community should consider removing the option to clear the way for progress.
