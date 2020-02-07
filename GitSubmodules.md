@@ -95,7 +95,7 @@ If you need to track a new Git submodule, keep in mind the following:
 
 1. If the submodule is part of an MCA component, make the submodule be
    a subdirectory in the component (e.g., see the current hwloc
-   component in the `opal/mca/hwloc` tree).
+   component in the `opal/mca/hwloc/hwloc2` tree).
 1. Use a public, widely-available URL for the target Git repository.
    * For example, for Github repositories, use the HTTPS version of
      the URL (not the SSH form -- because not everyone has ssh keys
