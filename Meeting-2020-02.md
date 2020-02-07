@@ -68,6 +68,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * Git submodule status
   * How are we doing?  How's it going?
   * Can we submodule libevent?  Or do we have any custom mods such that we can't just refer to an upstream hash?
+  * One negative observation: given the length of time that OMPI CI now takes (Mellanox CI takes > 74min to complete), working on the code referenced via a submodule is agonizing as you cannot directly edit it in OMPI - you have to first make a change in the upstream repo, run that thru its CI, commit it, and then update the OMPI reference pointer...and wait over an hour to see if you actually fixed the problem. Development/bug fixes are reduced to a snail's pace.
 * If it hasn't been resolved yet, what are our "common" conventions?
   * Specifically, for https://github.com/open-mpi/ompi/pull/7284
 * Do we want to use the Stale and Lock bots? (or something like them)
