@@ -121,11 +121,11 @@ $ cd ..
 
 # Make a branch in the Open MPI repo
 # (because this will turn into a pull request)
-$ git checkout -b pr/add-submodule-for-foo-bar-5.0.3
+$ git checkout -b pr/add-submodule-for-foo-bar-v5.0.3
 
 # Git add the "bar" dir to record the new commit you check out
 $ git add bar
-$ git commit -s -m 'bar: Add submodule to bar-5.0.3'
+$ git commit -s -m 'bar: Add submodule to bar v5.0.3 tag'
 ```
 
 ### Updating the commit that a submodule refers to
@@ -150,7 +150,7 @@ $ git checkout -b pr/update-hwloc-to-2.0.2
 
 # Git add the "hwloc" dir to record the new commit you check out
 $ git add hwloc
-$ git commit -s -m 'hwloc: Update submodule to hwloc-2.0.2'
+$ git commit -s -m 'hwloc: Update submodule to hwloc-2.0.2 tag'
 ```
 
 Then push the branch (`pr/update-hwloc-to-2.0.2`) to Github and make a pull request, as normal.
