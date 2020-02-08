@@ -84,3 +84,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * When someone leaves the project or no longer wants to maintain something, an assessment should be made as to the value of the option, and a volunteer must step forward to maintain it
   * Anything failing to have a clearly identified maintainer shall be removed, regardless of how "cute" or "widely used" it may be.
   * Developers working on PRs that might impact a code should make an effort to resolve any induced problems. This includes requesting assistance from the identified maintainer. If that maintainer doesn't choose to assist, then the community should consider removing the option to clear the way for progress.
+* Downside of CI
+  * Software community is becoming increasingly aware of the downside of CI - developers code to pass CI even when the CI itself contains an error
+  * OMPI CI has been found to contain errors - tests are added by getting a "signature" of current behavior vs writing a test based on a desired behavior. As a result, we are perpetuating errors by "baking them in" via CI
+  * We need to scrub our CI tests to ensure that we are testing the _correct_ behavior vs taking a "point-in-time" signature
