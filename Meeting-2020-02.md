@@ -34,6 +34,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 1. Shinji Sumimoto, Fujitsu
 1. Takafumi Nose, Fujitsu
 1. Nathan Hjelm
+1. Akshay Venkatesh, NVIDIA
 
 # Agenda
 
