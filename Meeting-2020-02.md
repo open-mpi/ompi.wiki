@@ -88,3 +88,4 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * Software community is becoming increasingly aware of the downside of CI - developers code to pass CI even when the CI itself contains an error
   * OMPI CI has been found to contain errors - tests are added by getting a "signature" of current behavior vs writing a test based on a desired behavior. As a result, we are perpetuating errors by "baking them in" via CI
   * We need to scrub our CI tests to ensure that we are testing the _correct_ behavior vs taking a "point-in-time" signature
+* Current Status of Fujitsu MPI Development 
