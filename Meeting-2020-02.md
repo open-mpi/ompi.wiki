@@ -93,4 +93,4 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * Current Status of Fujitsu MPI Development 
 * Length of CI time for a single PR -- getting far too long (75-90 minutes for Mellanox CI).
   * Can we make this shorter?
-* Current Status of Mellanox work on UCX/OMPI: Multi-Threading improvements.
+* Current Status of Mellanox work on UCX/OMPI integration.
