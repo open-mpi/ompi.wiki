@@ -106,4 +106,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * Replaces the usual device names (mlx5_0, hfi1_0, etc.) with longer names that indicate how the device is connected
   * Already identified issues in libpsm2 and UCX MTL
   * Other places? rml/oob? OFI providers?
-
+* PRRTE
+  * messaging overhead? Flagged by PMIx dynamic workflow team
+  * resilience? Waiting for UTK commit?
