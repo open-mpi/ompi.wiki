@@ -94,3 +94,12 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * Length of CI time for a single PR -- getting far too long (75-90 minutes for Mellanox CI).
   * Can we make this shorter?
 * Current Status of Mellanox work on UCX/OMPI integration.
+* Support --with-external-prrte builds?
+* Status report on "instant on" for OFI
+* Update on tool vendor support for OMPI v5
+* Update on RM support for OMPI direct launch now that PMI-1/2 is gone
+  * Slurm PMIx support - when/how will they track? Does anyone know?
+  * PBSPro?
+  * Cray?
+  * Others?
+
