@@ -30,7 +30,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 1. Austen Lauria, IBM
 1. Brice Goglin, INRIA
 1. Howard Pritchard, LANL
-1. Artem Polyakov, Mellanox
+1. Artem Polyakov, Mellanox [only Tuesday, (Feb, 18)]
 1. Shinji Sumimoto, Fujitsu
 1. Takafumi Nose, Fujitsu
 1. Nathan Hjelm
@@ -38,7 +38,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 
 # Agenda
 
-* It is assumed that v5.0 will be a major discussion point of this meeting
+* It is assumed that v5.0 will be a major discussion point of this meeting (*Artem*: can we do Tuesday?)
     * Discuss Schedule for branching, testing and release.
     * Discuss Release Managers for v5.0
         * IBM is willing to help (Geoff + Austen)
@@ -93,11 +93,11 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * Current Status of Fujitsu MPI Development 
 * Length of CI time for a single PR -- getting far too long (75-90 minutes for Mellanox CI).
   * Can we make this shorter?
-* Current Status of Mellanox work on UCX/OMPI integration.
+* Current Status of Mellanox work on UCX/OMPI integration [**Tuesday, (Feb, 18)**].
 * Support --with-external-prrte builds?
 * Status report on "instant on" for OFI
 * Update on tool vendor support for OMPI v5
-* Update on RM support for OMPI direct launch now that PMI-1/2 is gone
+* Update on RM support for OMPI direct launch now that PMI-1/2 is gone (Artem: can we do Tuesday?)
   * Slurm PMIx support - when/how will they track? Does anyone know?
   * PBSPro?
   * Cray?
