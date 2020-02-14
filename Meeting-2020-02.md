@@ -38,7 +38,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 
 # Agenda
 
-* It is assumed that v5.0 will be a major discussion point of this meeting (*Artem*: can we do Tuesday?)
+* It is assumed that v5.0 will be a major discussion point of this meeting (**Artem**: can we do Tuesday?)
     * Discuss Schedule for branching, testing and release.
     * Discuss Release Managers for v5.0
         * IBM is willing to help (Geoff + Austen)
@@ -86,7 +86,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * When someone leaves the project or no longer wants to maintain something, an assessment should be made as to the value of the option, and a volunteer must step forward to maintain it
   * Anything failing to have a clearly identified maintainer shall be removed, regardless of how "cute" or "widely used" it may be.
   * Developers working on PRs that might impact a code should make an effort to resolve any induced problems. This includes requesting assistance from the identified maintainer. If that maintainer doesn't choose to assist, then the community should consider removing the option to clear the way for progress.
-* Downside of CI
+* Downside of CI (**Artem**: can we do Tuesday?)
   * Software community is becoming increasingly aware of the downside of CI - developers code to pass CI even when the CI itself contains an error
   * OMPI CI has been found to contain errors - tests are added by getting a "signature" of current behavior vs writing a test based on a desired behavior. As a result, we are perpetuating errors by "baking them in" via CI
   * We need to scrub our CI tests to ensure that we are testing the _correct_ behavior vs taking a "point-in-time" signature
@@ -95,14 +95,14 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * Can we make this shorter?
 * Current Status of Mellanox work on UCX/OMPI integration [**Tuesday, (Feb, 18)**].
 * Support --with-external-prrte builds?
-* Status report on "instant on" for OFI
+* Status report on "instant on" for OFI (**Artem**: can we do Tuesday?)
 * Update on tool vendor support for OMPI v5
 * Update on RM support for OMPI direct launch now that PMI-1/2 is gone (Artem: can we do Tuesday?)
   * Slurm PMIx support - when/how will they track? Does anyone know?
   * PBSPro?
   * Cray?
   * Others?
-* Impact of recent Linux change for "device renaming"
+* Impact of recent Linux change for "device renaming" (**Artem**: can we do Tuesday?)
   * Replaces the usual device names (mlx5_0, hfi1_0, etc.) with longer names that indicate how the device is connected
   * Already identified issues in libpsm2 and UCX MTL
   * Other places? rml/oob? OFI providers?
