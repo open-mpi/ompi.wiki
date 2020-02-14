@@ -43,6 +43,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
     * Discuss Schedule for branching, testing and release.
     * Discuss Release Managers for v5.0
         * IBM is willing to help (Geoff + Austen)
+        * Mellanox-NVIDIA are volunteering as well (Josh L.)
     * [See the wiki page for v5.0](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
     * [Also keep v6.0 plans in mind](https://github.com/open-mpi/ompi/wiki/6.0.x-FeatureList) (because some things are planned to sunset in v6.0, ...etc.)
 * Issue about libevent and hwloc sucked up into opal statically, but pmix is linked against libopal to get these components.  Even with name shifting (under opal names) it can call down into opal.
