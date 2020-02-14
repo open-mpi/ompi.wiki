@@ -7,6 +7,7 @@ Overall dates: Feb 17-18, 2020
 
 * Open MPI
     * Mon, Feb 17: 2pm-6pm
+        * Please don't show up before 1pm.  Thanks!
     * Tue, Feb 18: 9am-2pm (or up to 6pm, if we need it)
 * MPI Forum
     * [Starting Tue Feb 18, 2pm](https://www.mpi-forum.org/meetings/)
