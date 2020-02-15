@@ -69,6 +69,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
           * allows us to add options for OMPI but cannot remove options otherwise used by PRRTE
           * example: --system-server-first
        * add ability for schizo to "prune" options from other components?
+    * Include PRRTE params in output from ompi_info [Jeff]
 * Shall we set a minimum supported version for PMIx, as we do for hwloc, libevent, and autotools?
 * From the ORTE/PRRTE work, Ralph raises a question:
     * Do we still want to claim the `mca_` prefix/"namespace"?
