@@ -111,3 +111,5 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * PRRTE
   * messaging overhead? Flagged by PMIx dynamic workflow team
   * resilience? Waiting for UTK commit?
+* PMIx
+  * Moving ownership of the Standard and OpenPMIx domains to UTK
