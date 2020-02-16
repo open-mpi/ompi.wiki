@@ -103,6 +103,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * Can we make this shorter?
 * Current Status of Mellanox work on UCX/OMPI integration [**Tuesday, (Feb, 18)**].
 * Support --with-external-prrte builds?
+* Should we remove builtin atomics? ( see: https://github.com/open-mpi/ompi/issues/5470#issuecomment-420322456 )
 * Status report on "instant on" for OFI (**Artem**: can we do Tuesday?)
 * Update on tool vendor support for OMPI v5
 * Update on RM support for OMPI direct launch now that PMI-1/2 is gone (Artem: can we do Tuesday?)
