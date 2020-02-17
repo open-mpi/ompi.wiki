@@ -157,3 +157,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
           * Create a macro that automatically creates the symbol name? (Nathan)
     * Conclusion: we should give up the `mca_` namespace and replace it with the project
     * Someone needs to track down and **document** somewhere the reason why we dlopen these libraries to GLOBAL scope
+    * Need a solid proposal for changing MCA parameter format
+      * If there is no ambiguity (i.e., all frameworks have unique names across projects), then magically make the correlation under-the-covers
+      * If there is ambiguity, generate an error explaining that the user needs to prefix it with the project name to resolve the conflict
+      * Other details? Await the proposal
