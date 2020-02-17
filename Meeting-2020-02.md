@@ -156,4 +156,4 @@ Please put your name and affiliation down so that Cisco can register you as a gu
           * `mca_btl_tcp_component`  --->  `opal_btl_tcp_component`
           * Create a macro that automatically creates the symbol name? (Nathan)
     * Conclusion: we should give up the `mca_` namespace and replace it with the project
-    * Someone needs to track down and *document* somewhere the reason why we dlopen these libraries to GLOBAL scope
+    * Someone needs to track down and **document** somewhere the reason why we dlopen these libraries to GLOBAL scope
