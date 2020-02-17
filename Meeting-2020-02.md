@@ -67,10 +67,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
        * add ability for schizo to "prune" options from other components?
        * emit deprecation warnings for old options?
     * Include PRRTE params in output from ompi_info [Jeff]
-* From the ORTE/PRRTE work, Ralph raises a question:
-    * Do we still want to claim the `mca_` prefix/"namespace"?
-    * We already claim `MPI_`, `opal_`, `orte_` (soon to die, but mentioned anyway), `ompi_`, `oshmem_`, `prrte_` -- do we really still need `mca_`?
-    * Does it cause logistical problems for projects that use parts of the OMPI code base and not others, but then are used in MPI applications?  (e.g., PRRTE had an `mca_` namespace conflict)
 * Git submodule status
   * How are we doing?  How's it going?
   * Can we submodule libevent?  Or do we have any custom mods such that we can't just refer to an upstream hash?
@@ -151,3 +147,12 @@ Please put your name and affiliation down so that Cisco can register you as a gu
      * OMPI direct launch requires PMIx v2.2 or above
         * Someone could potentially backport to v1.2 if they really want to, but may lose some MPI capabilities (defer to ask Mellanox tomorrow)
      * OMPI mpirun launch requires (TBD based on Ralph's AR to determine effort reqd to make PRRTE v2.2 compatible, but minimum of v2.2)
+* From the ORTE/PRRTE work, Ralph raises a question:
+    * Do we still want to claim the `mca_` prefix/"namespace"?
+    * We already claim `MPI_`, `opal_`, `orte_` (soon to die, but mentioned anyway), `ompi_`, `oshmem_`, `prrte_` -- do we really still need `mca_`?
+    * Does it cause logistical problems for projects that use parts of the OMPI code base and not others, but then are used in MPI applications?  (e.g., PRRTE had an `mca_` namespace conflict)
+       * Probably should prefix the `mca_` names with `opal_mca_`
+       * What about MCA component names (i.e., the symbol we look in for the MCA component libraries)?
+          * `mca_btl_tcp_component`  --->  `opal_btl_tcp_component`
+          * Create a macro that automatically creates the symbol name?
+    * Conclusion: we should give up the `mca_` namespace and replace it with the project
