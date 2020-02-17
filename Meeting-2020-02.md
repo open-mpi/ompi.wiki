@@ -124,5 +124,9 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 
 # Meeting Notes
 
+* PMIx common library triplet issue
+  * We screwed up by not changing the .so number of the common lib when we changed the number of the main lib
+  * We will get it right going forward, starting with v4.x
+  * Will not adjust it mid-stream for v3.1.5
 * Also need to discuss PRRTE vs. ORTE (e.g., proposal to effectively re-create PRRTE in ORTE ourselves)
   * Dropped - PRRTE has already replaced ORTE
