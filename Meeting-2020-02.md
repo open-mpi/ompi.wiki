@@ -36,6 +36,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 1. Takafumi Nose, Fujitsu
 1. Nathan Hjelm
 1. Akshay Venkatesh, NVIDIA
+1. George Bosilca, UTK
 
 # Agenda
 
@@ -56,7 +57,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
         * convenience libraries then just get sucked into the code.
         * Where this approach fails is that you can't link against both these convenience libraries and libopal?
     * configury - doesn't prrte need to know if we're linking embedded or external?
-* Also need to discuss PRRTE vs. ORTE (e.g., proposal to effectively re-create PRRTE in ORTE ourselves)
 * MTT Database cleanup:
     * How much history do we need to keep?
     * Archive the tables or just drop them?
@@ -121,3 +121,8 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * resilience? Waiting for UTK commit?
 * PMIx
   * Moving ownership of the Standard and OpenPMIx domains to UTK
+
+# Meeting Notes
+
+* Also need to discuss PRRTE vs. ORTE (e.g., proposal to effectively re-create PRRTE in ORTE ourselves)
+  * Dropped - PRRTE has already replaced ORTE
