@@ -57,10 +57,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
         * convenience libraries then just get sucked into the code.
         * Where this approach fails is that you can't link against both these convenience libraries and libopal?
     * configury - doesn't prrte need to know if we're linking embedded or external?
-* MTT Database cleanup:
-    * How much history do we need to keep?
-    * Archive the tables or just drop them?
-    * Python Client transition?  Current status.
 * Ralph has some PRRTE questions.
     * Here's a question about: what should the default of `mpirun` (i.e., `prun`) be w.r.t. the DVM?  Here's an image to help understand the question.
     * ![](prun-and-mpirun-question.png)
@@ -130,3 +126,13 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * Will not adjust it mid-stream for v3.1.5
 * Also need to discuss PRRTE vs. ORTE (e.g., proposal to effectively re-create PRRTE in ORTE ourselves)
   * Dropped - PRRTE has already replaced ORTE
+* MTT Database cleanup:
+    * How much history do we need to keep?
+    * Archive the tables or just drop them?
+       * Hitting storage limits on server. Currently been dropping oldest data to stay under limit.
+       * Previous proposal was to keep it around in S3, but do we really need it?
+       * Anyone wanting to keep older stuff can export it and store it on their own (few hundred Mbytes/year)
+       * Keep max of 12 months
+    * Python Client transition?  Current status.
+       * In production at Intel and LANL
+       * Lack of motivation and time for others to transition
