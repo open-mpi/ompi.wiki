@@ -154,5 +154,5 @@ Please put your name and affiliation down so that Cisco can register you as a gu
        * Probably should prefix the `mca_` names with `opal_mca_`
        * What about MCA component names (i.e., the symbol we look in for the MCA component libraries)?
           * `mca_btl_tcp_component`  --->  `opal_btl_tcp_component`
-          * Create a macro that automatically creates the symbol name?
+          * Create a macro that automatically creates the symbol name? (Nathan)
     * Conclusion: we should give up the `mca_` namespace and replace it with the project
