@@ -47,16 +47,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * Do we want to use the Stale and Lock bots? (or something like them)
   * [One possibility for configuration](https://github.com/open-mpi/ompi/pull/7260)
 * Current Status of Fujitsu MPI Development 
-* Status report on "instant on" for OFI (**Artem**: can we do Tuesday?)
-* Update on RM support for OMPI direct launch now that PMI-1/2 is gone (Artem: can we do Tuesday?)
-  * Slurm PMIx support - when/how will they track? Does anyone know?
-  * PBSPro?
-  * Cray?
-  * Others?
-* Impact of recent Linux change for "device renaming" (**Artem**: can we do Tuesday?)
-  * Replaces the usual device names (mlx5_0, hfi1_0, etc.) with longer names that indicate how the device is connected
-  * Already identified issues in libpsm2 and UCX MTL
-  * Other places? rml/oob? OFI providers?
 * PRRTE
   * messaging overhead? Flagged by PMIx dynamic workflow team
   * resilience? Waiting for UTK commit?
@@ -241,3 +231,25 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 
 * Included in the OMPI v5 wiki page: https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList
 
+> * Update on RM support for OMPI direct launch now that PMI-1/2 is gone (Artem: can we do Tuesday?)
+>   * Slurm PMIx support - when/how will they track? Does anyone know?
+>   * PBSPro?
+>   * Cray?
+>   * Others?
+
+* Ralph will create a new "ompi_deprecated_options.m4" that will include the "--with-pmi" option
+  * Use a generic "OMPI_CHECK_DEPRECATED_OPTIONS" func
+  * Output an error message and abort the config
+  * Call it early in configure.ac
+
+> * Status report on "instant on" for OFI (**Artem**: can we do Tuesday?)
+
+* Brian requesting update from Raghu
+
+> * Impact of recent Linux change for "device renaming" (**Artem**: can we do Tuesday?)
+>   * Replaces the usual device names (mlx5_0, hfi1_0, etc.) with longer names that indicate how the device is connected
+>   * Already identified issues in libpsm2 and UCX MTL
+>   * Other places? rml/oob? OFI providers?
+
+* Everything in libibverbs has been modified to conform
+* Breaks openib BTL in earlier versions - 
