@@ -107,6 +107,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
      * Definitely not going back to v1.x
      * Definitely supporting v3.x and above
      * Ralph: will build PRRTE vs PMIx v2.x to see how big a job it would be to make PRRTE work with it
+       * **Conclusion** Supporting PMIx v2.x is not possible as that version doesn't include support for IOF. Resolving this would require prun to become a PRRTE program (i.e., it would have to call prrte_init) instead of being a PMIx program, breaking one of the architectural goals. This could be changed but would require some thought/effort.
   * Slurm is a sticking point
      * 2016 only supports v1.x
      * 2017 only supports v2.x and v1.x
