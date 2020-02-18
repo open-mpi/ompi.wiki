@@ -67,10 +67,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
        * add ability for schizo to "prune" options from other components?
        * emit deprecation warnings for old options?
     * Include PRRTE params in output from ompi_info [Jeff]
-* Git submodule status
-  * How are we doing?  How's it going?
-  * Can we submodule libevent?  Or do we have any custom mods such that we can't just refer to an upstream hash?
-  * One negative observation: given the length of time that OMPI CI now takes (Mellanox CI takes > 74min to complete), working on the code referenced via a submodule is agonizing as you cannot directly edit it in OMPI - you have to first make a change in the upstream repo, run that thru its CI, commit it, and then update the OMPI reference pointer...and wait over an hour to see if you actually fixed the problem. Development/bug fixes are reduced to a snail's pace.
 * If it hasn't been resolved yet, what are our "common" conventions?
   * Specifically, for https://github.com/open-mpi/ompi/pull/7284
 * Do we want to use the Stale and Lock bots? (or something like them)
@@ -165,3 +161,9 @@ Please put your name and affiliation down so that Cisco can register you as a gu
       * Ensure broader understanding of the code to gain broader capability of support, shared understanding of how it works
       * Provide an opportunity to ensure code is properly contained into an appropriate area of the repo (i.e., don't hit all over the code, but try to keep the code modularized)
     * Action: Announce intent to go this direction later this week, give those not attending a chance to chime in
+* Git submodule status
+  * How are we doing?  How's it going?
+  * Can we submodule libevent?  Or do we have any custom mods such that we can't just refer to an upstream hash?
+  * One negative observation: given the length of time that OMPI CI now takes (Mellanox CI takes > 74min to complete), working on the code referenced via a submodule is agonizing as you cannot directly edit it in OMPI - you have to first make a change in the upstream repo, run that thru its CI, commit it, and then update the OMPI reference pointer...and wait over an hour to see if you actually fixed the problem. Development/bug fixes are reduced to a snail's pace.
+     * Look at ways to improve CI cycle time (subject of other bullet)
+     * Libevent - no real motivation to switch to submodule at this time. If someone finds a motivation, please put forward a proposal
