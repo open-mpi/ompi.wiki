@@ -179,10 +179,10 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 >     * Here's a question about: what should the default of `mpirun` (i.e., `prun`) be w.r.t. the DVM?  Here's an image to help understand the question.
 >     * ![](prun-and-mpirun-question.png)
 
-    * Have "prun" quickly check for persistent PRRTE available to this user
-       * Report and error out if multiple found
-       * Use if single one is found unless cmd line option precludes
-    * Do not have "mpirun" support connection to system environment server for launch
+* Have "prun" quickly check for persistent PRRTE available to this user
+  * Report and error out if multiple found
+  * Use if single one is found unless cmd line option precludes
+* Do not have "mpirun" support connection to system environment server for launch
 
 >     * How to deal with PRRTE vs OMPI cmd line differences
 
@@ -206,8 +206,8 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 
 >        * Single vs double-dash
 
-   * Drop notion of concatenating single char options - no longer parse "-abc" as "-a -b -c". Treat it as "-abc"
-   * Treat as deprecated cmd line option - warn and continue for now, reject later
+* Drop notion of concatenating single char options - no longer parse "-abc" as "-a -b -c". Treat it as "-abc"
+* Treat as deprecated cmd line option - warn and continue for now, reject later
 * Include PRRTE params in output from ompi_info [Jeff]
 
 > * It is assumed that v5.0 will be a major discussion point of this meeting (**Artem**: can we do Tuesday?)
