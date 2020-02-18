@@ -42,13 +42,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 
 * Webex: https://cisco.webex.com/cisco/j.php?MTID=md0c94d9cd53c22d7a207211ee8a19ebe
 
-* It is assumed that v5.0 will be a major discussion point of this meeting (**Artem**: can we do Tuesday?)
-    * Discuss Schedule for branching, testing and release.
-    * Discuss Release Managers for v5.0
-        * IBM is willing to help (Geoff + Austen)
-        * Mellanox-NVIDIA are volunteering as well (Josh L.)
-    * [See the wiki page for v5.0](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
-    * [Also keep v6.0 plans in mind](https://github.com/open-mpi/ompi/wiki/6.0.x-FeatureList) (because some things are planned to sunset in v6.0, ...etc.)
 * If it hasn't been resolved yet, what are our "common" conventions?
   * Specifically, for https://github.com/open-mpi/ompi/pull/7284
 * Do we want to use the Stale and Lock bots? (or something like them)
@@ -88,23 +81,32 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 
 # Meeting Notes
 
-* PMIx common library triplet issue
-  * We screwed up by not changing the .so number of the common lib when we changed the number of the main lib
-  * We will get it right going forward, starting with v4.x
-  * Will not adjust it mid-stream for v3.1.5
-* Also need to discuss PRRTE vs. ORTE (e.g., proposal to effectively re-create PRRTE in ORTE ourselves)
-  * Dropped - PRRTE has already replaced ORTE
-* MTT Database cleanup:
-    * How much history do we need to keep?
-    * Archive the tables or just drop them?
+> * PMIx common library triplet issue
+
+    * We screwed up by not changing the .so number of the common lib when we changed the number of the main lib
+    * We will get it right going forward, starting with v4.x
+    * Will not adjust it mid-stream for v3.1.5
+
+> * Also need to discuss PRRTE vs. ORTE (e.g., proposal to effectively re-create PRRTE in ORTE ourselves)
+
+    * Dropped - PRRTE has already replaced ORTE
+
+> * MTT Database cleanup:
+>     * How much history do we need to keep?
+>     * Archive the tables or just drop them?
+
        * Hitting storage limits on server. Currently been dropping oldest data to stay under limit.
        * Previous proposal was to keep it around in S3, but do we really need it?
        * Anyone wanting to keep older stuff can export it and store it on their own (few hundred Mbytes/year)
        * Keep max of 12 months
-    * Python Client transition?  Current status.
+
+>     * Python Client transition?  Current status.
+
        * In production at Intel and LANL
        * Lack of motivation and time for others to transition
-* Shall we set a minimum supported version for PMIx, as we do for hwloc, libevent, and autotools?
+
+> * Shall we set a minimum supported version for PMIx, as we do for hwloc, libevent, and autotools?
+
   * Kind of need to, but what is the level for v5?
      * Definitely not going back to v1.x
      * Definitely supporting v3.x and above
@@ -116,15 +118,18 @@ Please put your name and affiliation down so that Cisco can register you as a gu
      * 2018 supports v3 and above (configure issue that checked for equality fixed)
      * No option for PMI-1 or PMI-2 any more starting with OMPI v5
      * Ralph: Ask Danny about posting the Slurm 2017 patch updating PMIx plugin configure to accept PMIx v3 and above libraries, ask Slurm mailing list if anyone cares
+       * Danny: Slurm 17.02 and 17.11 are out of support. Slurm 18.02 will fall out of support this month. SchedMD only supports back two years on releases, so don't worry about the 17.x releases
      * OMPI Web page: recommend updating Slurm to 2018 or above for better PMIx support
   * Two separate limits to be identified:
      * OMPI direct launch requires PMIx v2.2 or above
         * Someone could potentially backport to v1.2 if they really want to, but may lose some MPI capabilities (defer to ask Mellanox tomorrow)
      * OMPI mpirun launch requires PMIx v3.x and above
-* From the ORTE/PRRTE work, Ralph raises a question:
-    * Do we still want to claim the `mca_` prefix/"namespace"?
-    * We already claim `MPI_`, `opal_`, `orte_` (soon to die, but mentioned anyway), `ompi_`, `oshmem_`, `prrte_` -- do we really still need `mca_`?
-    * Does it cause logistical problems for projects that use parts of the OMPI code base and not others, but then are used in MPI applications?  (e.g., PRRTE had an `mca_` namespace conflict)
+
+> * From the ORTE/PRRTE work, Ralph raises a question:
+>     * Do we still want to claim the `mca_` prefix/"namespace"?
+>     * We already claim `MPI_`, `opal_`, `orte_` (soon to die, but mentioned anyway), `ompi_`, `oshmem_`, `prrte_` -- do we really still need `mca_`?
+>     * Does it cause logistical problems for projects that use parts of the OMPI code base and not others, but then are used in MPI applications?  (e.g., PRRTE had an `mca_` namespace conflict)
+
        * Probably should prefix the `mca_` names with `opal_mca_`
        * What about MCA component names (i.e., the symbol we look in for the MCA component libraries)?
           * `mca_btl_tcp_component`  --->  `opal_btl_tcp_component`
@@ -135,43 +140,52 @@ Please put your name and affiliation down so that Cisco can register you as a gu
       * If there is no ambiguity (i.e., all frameworks have unique names across projects), then magically make the correlation under-the-covers
       * If there is ambiguity, generate an error explaining that the user needs to prefix it with the project name to resolve the conflict
       * Other details? Await the proposal
-* Stagnant command line/MCA param options
-  * Our code base is plagued with options that someone thought would be interesting a long time ago. However, the person who developed it has long departed the project, or did it in grad school and has no intention of supporting it. This legacy code is a major burden to those of us left to deal with it. It is frequently scattered over multiple places in the code base, and almost always brittle. We need a way of dealing with this stuff - something better than "well it works now, so don't break it".
-  * New code should be self-contained, not scattered over the code base.
-  * When someone leaves the project or no longer wants to maintain something, an assessment should be made as to the value of the option, and a volunteer must step forward to maintain it
-  * Anything failing to have a clearly identified maintainer shall be removed, regardless of how "cute" or "widely used" it may be.
-  * Developers working on PRs that might impact a code should make an effort to resolve any induced problems. This includes requesting assistance from the identified maintainer. If that maintainer doesn't choose to assist, then the community should consider removing the option to clear the way for progress.
+
+> * Stagnant command line/MCA param options
+>   * Our code base is plagued with options that someone thought would be interesting a long time ago. However, the person who developed it has long departed the project, or did it in grad school and has no intention of supporting it. This legacy code is a major burden to those of us left to deal with it. It is frequently scattered over multiple places in the code base, and almost always brittle. We need a way of dealing with this stuff - something better than "well it works now, so don't break it".
+>   * New code should be self-contained, not scattered over the code base.
+>   * When someone leaves the project or no longer wants to maintain something, an assessment should be made as to the value of the option, and a volunteer must step forward to maintain it
+>   * Anything failing to have a clearly identified maintainer shall be removed, regardless of how "cute" or "widely used" it may be.
+>   * Developers working on PRs that might impact a code should make an effort to resolve any induced problems. This includes requesting assistance from the identified maintainer. If that maintainer doesn't choose to assist, then the community should consider removing the option to clear the way for progress.
+
     * Proposal: PRs impacting community code shall be reviewed by at least one community (person from outside the proposing organization)
       * Ensure broader understanding of the code to gain broader capability of support, shared understanding of how it works
       * Provide an opportunity to ensure code is properly contained into an appropriate area of the repo (i.e., don't hit all over the code, but try to keep the code modularized)
     * Action: Announce intent to go this direction later this week, give those not attending a chance to chime in
-* Git submodule status
-  * How are we doing?  How's it going?
-  * Can we submodule libevent?  Or do we have any custom mods such that we can't just refer to an upstream hash?
-  * One negative observation: given the length of time that OMPI CI now takes (Mellanox CI takes > 74min to complete), working on the code referenced via a submodule is agonizing as you cannot directly edit it in OMPI - you have to first make a change in the upstream repo, run that thru its CI, commit it, and then update the OMPI reference pointer...and wait over an hour to see if you actually fixed the problem. Development/bug fixes are reduced to a snail's pace.
+
+> * Git submodule status
+>   * How are we doing?  How's it going?
+>   * Can we submodule libevent?  Or do we have any custom mods such that we can't just refer to an upstream hash?
+>   * One negative observation: given the length of time that OMPI CI now takes (Mellanox CI takes > 74min to complete), working on the code referenced via a submodule is agonizing as you cannot directly edit it in OMPI - you have to first make a change in the upstream repo, run that thru its CI, commit it, and then update the OMPI reference pointer...and wait over an hour to see if you actually fixed the problem. Development/bug fixes are reduced to a snail's pace.
+
      * Look at ways to improve CI cycle time (subject of other bullet)
      * Libevent - no real motivation to switch to submodule at this time. If someone finds a motivation, please put forward a proposal
-* Issue about libevent and hwloc sucked up into opal statically, but pmix is linked against libopal to get these components.  Even with name shifting (under opal names) it can call down into opal.
-    * Ralph noticed that in pmix_error_log, found himself in opal_output with an uninitialized hostname (SEGV).
-    * Need a way to link directly to pmix, hwloc.
-    * disable dlopen case?
-    * How should we split these out?
-        * Makelibtool convenience libraries of them?
-        * prrte rather than linking against libtool, links against convenience libraries.
-        * convenience libraries then just get sucked into the code.
-        * Where this approach fails is that you can't link against both these convenience libraries and libopal?
-    * configury - doesn't prrte need to know if we're linking embedded or external?
+
+> * Issue about libevent and hwloc sucked up into opal statically, but pmix is linked against libopal to get these components.  Even with name shifting (under opal names) it can call down into opal.
+>     * Ralph noticed that in pmix_error_log, found himself in opal_output with an uninitialized hostname (SEGV).
+>     * Need a way to link directly to pmix, hwloc.
+>     * disable dlopen case?
+>     * How should we split these out?
+>         * Makelibtool convenience libraries of them?
+>         * prrte rather than linking against libtool, links against convenience libraries.
+>         * convenience libraries then just get sucked into the code.
+>         * Where this approach fails is that you can't link against both these convenience libraries and libopal?
+>     * configury - doesn't prrte need to know if we're linking embedded or external?
+
     * Move hwloc, libevent, and PMIx to the top-level directory so they are no longer inside of MCA
     * Brian and Ralph will work out a way for each to generate a library that can be slurped up by the appropriate user (e.g., PRRTE)
-* Ralph has some PRRTE questions.
-    * Here's a question about: what should the default of `mpirun` (i.e., `prun`) be w.r.t. the DVM?  Here's an image to help understand the question.
-    * ![](prun-and-mpirun-question.png)
+
+> * Ralph has some PRRTE questions.
+>     * Here's a question about: what should the default of `mpirun` (i.e., `prun`) be w.r.t. the DVM?  Here's an image to help understand the question.
+>     * ![](prun-and-mpirun-question.png)
+
     * Have "prun" quickly check for persistent PRRTE available to this user
        * Report and error out if multiple found
        * Use if single one is found unless cmd line option precludes
     * Do not have "mpirun" support connection to system environment server for launch
 
-    * How to deal with PRRTE vs OMPI cmd line differences
+>     * How to deal with PRRTE vs OMPI cmd line differences
+
        * Schizo can only go so far
           * allows us to add options for OMPI but cannot remove options otherwise used by PRRTE
           * example: --system-server-first
@@ -189,7 +203,17 @@ Please put your name and affiliation down so that Cisco can register you as a gu
             * Decided not to go this route for now - not clear a separate dryrun program is better
          * Brian raised concern of injecting warning messages into user's output breaking their automated results parsing
          * Decided that we will warn and continue since that is what we have been doing for MCA params for quite some time without user complaint
-       * Single vs double-dash
+
+>        * Single vs double-dash
+
          * Drop notion of concatenating single char options - no longer parse "-abc" as "-a -b -c". Treat it as "-abc"
          * Treat as deprecated cmd line option - warn and continue for now, reject later
     * Include PRRTE params in output from ompi_info [Jeff]
+
+> * It is assumed that v5.0 will be a major discussion point of this meeting (**Artem**: can we do Tuesday?)
+>     * Discuss Schedule for branching, testing and release.
+>     * Discuss Release Managers for v5.0
+>         * IBM is willing to help (Geoff + Austen)
+>         * Mellanox-NVIDIA are volunteering as well (Josh L.)
+>     * [See the wiki page for v5.0](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
+>     * [Also keep v6.0 plans in mind](https://github.com/open-mpi/ompi/wiki/6.0.x-FeatureList) (because some things are planned to sunset in v6.0, ...etc.)
