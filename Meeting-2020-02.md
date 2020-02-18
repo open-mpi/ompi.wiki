@@ -47,16 +47,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
         * Mellanox-NVIDIA are volunteering as well (Josh L.)
     * [See the wiki page for v5.0](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
     * [Also keep v6.0 plans in mind](https://github.com/open-mpi/ompi/wiki/6.0.x-FeatureList) (because some things are planned to sunset in v6.0, ...etc.)
-* Ralph has some PRRTE questions.
-    * Here's a question about: what should the default of `mpirun` (i.e., `prun`) be w.r.t. the DVM?  Here's an image to help understand the question.
-    * ![](prun-and-mpirun-question.png)
-    * How to deal with PRRTE vs OMPI cmd line differences
-       * Schizo can only go so far
-          * allows us to add options for OMPI but cannot remove options otherwise used by PRRTE
-          * example: --system-server-first
-       * add ability for schizo to "prune" options from other components?
-       * emit deprecation warnings for old options?
-    * Include PRRTE params in output from ompi_info [Jeff]
 * If it hasn't been resolved yet, what are our "common" conventions?
   * Specifically, for https://github.com/open-mpi/ompi/pull/7284
 * Do we want to use the Stale and Lock bots? (or something like them)
@@ -92,6 +82,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * resilience? Waiting for UTK commit?
 * PMIx
   * Moving ownership of the Standard and OpenPMIx domains to UTK
+* Can we somehow get rid of the name "vader"?
 
 # Meeting Notes
 
@@ -169,4 +160,33 @@ Please put your name and affiliation down so that Cisco can register you as a gu
     * configury - doesn't prrte need to know if we're linking embedded or external?
     * Move hwloc, libevent, and PMIx to the top-level directory so they are no longer inside of MCA
     * Brian and Ralph will work out a way for each to generate a library that can be slurped up by the appropriate user (e.g., PRRTE)
-* Can we somehow get rid of the name "vader"?
+* Ralph has some PRRTE questions.
+    * Here's a question about: what should the default of `mpirun` (i.e., `prun`) be w.r.t. the DVM?  Here's an image to help understand the question.
+    * ![](prun-and-mpirun-question.png)
+    * Have "prun" quickly check for persistent PRRTE available to this user
+       * Report and error out if multiple found
+       * Use if single one is found unless cmd line option precludes
+    * Do not have "mpirun" support connection to system environment server for launch
+
+    * How to deal with PRRTE vs OMPI cmd line differences
+       * Schizo can only go so far
+          * allows us to add options for OMPI but cannot remove options otherwise used by PRRTE
+          * example: --system-server-first
+       * add ability for schizo to "prune" options from other components?
+         * Ralph will update schizo to ensure "mpirun" only sees OMPI-appropriate options
+       * emit deprecation warnings for old options?
+         * Really need to do this as this will be major impact to users
+         * Jeff will provide cmd-line deprecation warning infrastructure, if needed
+            * Josh/Ralph to explore implementation and determine if this is desirable
+         * Josh will cross-connect the old cmd line options with the infrastructure
+       * deprecate - output and continue? output and error out?
+         * Brian will check with ISVs about how this impacts them
+         * How to deal with someone who waits for a week to get their allocation and then immediately errors out
+            * George: add "dryrun" option to test cmd line before execution?
+            * Decided not to go this route for now - not clear a separate dryrun program is better
+         * Brian raised concern of injecting warning messages into user's output breaking their automated results parsing
+         * Decided that we will warn and continue since that is what we have been doing for MCA params for quite some time without user complaint
+       * Single vs double-dash
+         * Drop notion of concatenating single char options - no longer parse "-abc" as "-a -b -c". Treat it as "-abc"
+         * Treat as deprecated cmd line option - warn and continue for now, reject later
+    * Include PRRTE params in output from ompi_info [Jeff]
