@@ -115,12 +115,12 @@ Please put your name and affiliation down so that Cisco can register you as a gu
      * 2017 only supports v2.x and v1.x
      * 2018 supports v3 and above (configure issue that checked for equality fixed)
      * No option for PMI-1 or PMI-2 any more starting with OMPI v5
-     * Ralph: Ask Danny about posting the Slurm 2017 patch updating PMIx plugin configure to accept PMIx v3 and above libraries
+     * Ralph: Ask Danny about posting the Slurm 2017 patch updating PMIx plugin configure to accept PMIx v3 and above libraries, ask Slurm mailing list if anyone cares
      * OMPI Web page: recommend updating Slurm to 2018 or above for better PMIx support
   * Two separate limits to be identified:
      * OMPI direct launch requires PMIx v2.2 or above
         * Someone could potentially backport to v1.2 if they really want to, but may lose some MPI capabilities (defer to ask Mellanox tomorrow)
-     * OMPI mpirun launch requires (TBD based on Ralph's AR to determine effort reqd to make PRRTE v2.2 compatible, but minimum of v2.2)
+     * OMPI mpirun launch requires PMIx v3.x and above
 * From the ORTE/PRRTE work, Ralph raises a question:
     * Do we still want to claim the `mca_` prefix/"namespace"?
     * We already claim `MPI_`, `opal_`, `orte_` (soon to die, but mentioned anyway), `ompi_`, `oshmem_`, `prrte_` -- do we really still need `mca_`?
