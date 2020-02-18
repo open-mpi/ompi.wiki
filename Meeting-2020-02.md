@@ -44,8 +44,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 
 * If it hasn't been resolved yet, what are our "common" conventions?
   * Specifically, for https://github.com/open-mpi/ompi/pull/7284
-* Do we want to use the Stale and Lock bots? (or something like them)
-  * [One possibility for configuration](https://github.com/open-mpi/ompi/pull/7260)
 
 # Meeting Notes
 
@@ -272,3 +270,21 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 > * Current Status of Fujitsu MPI Development 
 
 * Presented by Shinji - to be attached
+
+> * Do we want to use the Stale and Lock bots? (or something like them)
+>  * [One possibility for configuration](https://github.com/open-mpi/ompi/pull/7260)
+
+* Put label on issues that have no activity for some defined period of time
+  * Don't apply to PRs as it might be inhospitable, passive-aggressive way of killing something
+  * Perhaps flag as something requiring review
+  * Warn of impending closure if no activity within given time
+  * Auto-close is a non-starter
+  * Thomas: quick search of "openib" turns up 70-90 issues
+    * Can be closed as "won't fix" due to moving out of service, won't back port fixes to the release branches
+  * Review issues on case-by-case basis to determine what is no longer applicable, close with polite comment
+* Lock closed issues so people don't comment on them
+  * Counter - sometimes people see their problem (or similar one) in old issue and comment on it, ask "how was this fixed or worked around"
+  * Is it better to continue an existing thread or open a new one every time?
+    * Reasonable probability of them commenting on something that isn't really relevant to the original problem
+    * However, there are times it is helpful because we see that the original fix wasn't comprehensive, missed some edge case
+  * Informal poll is to leave things as-is
