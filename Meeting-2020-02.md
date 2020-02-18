@@ -169,3 +169,4 @@ Please put your name and affiliation down so that Cisco can register you as a gu
     * configury - doesn't prrte need to know if we're linking embedded or external?
     * Move hwloc, libevent, and PMIx to the top-level directory so they are no longer inside of MCA
     * Brian and Ralph will work out a way for each to generate a library that can be slurped up by the appropriate user (e.g., PRRTE)
+* Can we somehow get rid of the name "vader"?
