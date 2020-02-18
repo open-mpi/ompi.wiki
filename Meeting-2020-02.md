@@ -47,12 +47,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * Do we want to use the Stale and Lock bots? (or something like them)
   * [One possibility for configuration](https://github.com/open-mpi/ompi/pull/7260)
 * Current Status of Fujitsu MPI Development 
-* PRRTE
-  * messaging overhead? Flagged by PMIx dynamic workflow team
-  * resilience? Waiting for UTK commit?
-* PMIx
-  * Moving ownership of the Standard and OpenPMIx domains to UTK
-* Can we somehow get rid of the name "vader"?
 
 # Meeting Notes
 
@@ -258,3 +252,20 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 > Update SPI on Ralph's status?
 
 * Yes - Ralph will send a note indicating that Jeff is now primary, Brian secondary contact
+
+> * PRRTE
+>  * messaging overhead? Flagged by PMIx dynamic workflow team
+>  * resilience? Waiting for UTK commit?
+
+* Deferred due to lack of time
+
+> * PMIx
+>   * Moving ownership of the Standard and OpenPMIx domains to UTK
+
+* Josh, George and Ralph will coordinate via email
+
+> * Can we somehow get rid of the name "vader"?
+
+* Nathan will revive his "component synonym" PR
+  * Remove sm component
+  * Rename "vader" to "sm", alias "vader" to point to it
