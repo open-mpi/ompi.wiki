@@ -47,16 +47,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
         * Mellanox-NVIDIA are volunteering as well (Josh L.)
     * [See the wiki page for v5.0](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
     * [Also keep v6.0 plans in mind](https://github.com/open-mpi/ompi/wiki/6.0.x-FeatureList) (because some things are planned to sunset in v6.0, ...etc.)
-* Issue about libevent and hwloc sucked up into opal statically, but pmix is linked against libopal to get these components.  Even with name shifting (under opal names) it can call down into opal.
-    * Ralph noticed that in pmix_error_log, found himself in opal_output with an uninitialized hostname (SEGV).
-    * Need a way to link directly to pmix, hwloc.
-    * disable dlopen case?
-    * How should we split these out?
-        * Makelibtool convenience libraries of them?
-        * prrte rather than linking against libtool, links against convenience libraries.
-        * convenience libraries then just get sucked into the code.
-        * Where this approach fails is that you can't link against both these convenience libraries and libopal?
-    * configury - doesn't prrte need to know if we're linking embedded or external?
 * Ralph has some PRRTE questions.
     * Here's a question about: what should the default of `mpirun` (i.e., `prun`) be w.r.t. the DVM?  Here's an image to help understand the question.
     * ![](prun-and-mpirun-question.png)
@@ -167,3 +157,15 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * One negative observation: given the length of time that OMPI CI now takes (Mellanox CI takes > 74min to complete), working on the code referenced via a submodule is agonizing as you cannot directly edit it in OMPI - you have to first make a change in the upstream repo, run that thru its CI, commit it, and then update the OMPI reference pointer...and wait over an hour to see if you actually fixed the problem. Development/bug fixes are reduced to a snail's pace.
      * Look at ways to improve CI cycle time (subject of other bullet)
      * Libevent - no real motivation to switch to submodule at this time. If someone finds a motivation, please put forward a proposal
+* Issue about libevent and hwloc sucked up into opal statically, but pmix is linked against libopal to get these components.  Even with name shifting (under opal names) it can call down into opal.
+    * Ralph noticed that in pmix_error_log, found himself in opal_output with an uninitialized hostname (SEGV).
+    * Need a way to link directly to pmix, hwloc.
+    * disable dlopen case?
+    * How should we split these out?
+        * Makelibtool convenience libraries of them?
+        * prrte rather than linking against libtool, links against convenience libraries.
+        * convenience libraries then just get sucked into the code.
+        * Where this approach fails is that you can't link against both these convenience libraries and libopal?
+    * configury - doesn't prrte need to know if we're linking embedded or external?
+    * Move hwloc, libevent, and PMIx to the top-level directory so they are no longer inside of MCA
+    * Brian and Ralph will work out a way for each to generate a library that can be slurped up by the appropriate user (e.g., PRRTE)
