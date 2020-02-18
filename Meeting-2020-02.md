@@ -251,5 +251,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 >   * Already identified issues in libpsm2 and UCX MTL
 >   * Other places? rml/oob? OFI providers?
 
-* Everything in libibverbs has been modified to conform
-* Breaks openib BTL in earlier versions - 
+* Everything in libibverbs has been modified to conform.
+* Will take a little time to get to downstream linux distros.
+* Doesn't seem to affect anywhere else in Open MPI.
