@@ -46,7 +46,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * Specifically, for https://github.com/open-mpi/ompi/pull/7284
 * Do we want to use the Stale and Lock bots? (or something like them)
   * [One possibility for configuration](https://github.com/open-mpi/ompi/pull/7260)
-* Current Status of Fujitsu MPI Development 
 
 # Meeting Notes
 
@@ -269,3 +268,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * Nathan will revive his "component synonym" PR
   * Remove sm component
   * Rename "vader" to "sm", alias "vader" to point to it
+
+> * Current Status of Fujitsu MPI Development 
+
+* Presented by Shinji - to be attached
