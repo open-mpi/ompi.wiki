@@ -46,20 +46,8 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * Specifically, for https://github.com/open-mpi/ompi/pull/7284
 * Do we want to use the Stale and Lock bots? (or something like them)
   * [One possibility for configuration](https://github.com/open-mpi/ompi/pull/7260)
-* Current minimum external hwloc version is v1.5 (enforced in opal/mca/hwloc/external/configure.m4).
-  * Do we want to increase it to a more recent version?  E.g., 1.10 or 1.11?
-  * There is no real technical *need* here (yet?).  It just came up in conversation on https://github.com/open-mpi/ompi/issues/7362.
-  * See https://github.com/open-mpi/ompi/pull/7367 ("Bump hwloc requirement from 1.5 to 1.11")
-     * The PR also has some info about what hwloc versions are in distros
-* Downside of CI (**Artem**: can we do Tuesday?)
-  * Software community is becoming increasingly aware of the downside of CI - developers code to pass CI even when the CI itself contains an error
-  * OMPI CI has been found to contain errors - tests are added by getting a "signature" of current behavior vs writing a test based on a desired behavior. As a result, we are perpetuating errors by "baking them in" via CI
-  * We need to scrub our CI tests to ensure that we are testing the _correct_ behavior vs taking a "point-in-time" signature
 * Current Status of Fujitsu MPI Development 
-* Length of CI time for a single PR -- getting far too long (75-90 minutes for Mellanox CI).
-  * Can we make this shorter?
 * Current Status of Mellanox work on UCX/OMPI integration [**Tuesday, (Feb, 18)**].
-* Support --with-external-prrte builds?
 * Should we remove builtin atomics? ( see: https://github.com/open-mpi/ompi/issues/5470#issuecomment-420322456 )
 * Status report on "instant on" for OFI (**Artem**: can we do Tuesday?)
 * Update on tool vendor support for OMPI v5
@@ -219,3 +207,28 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 >     * [Also keep v6.0 plans in mind](https://github.com/open-mpi/ompi/wiki/6.0.x-FeatureList) (because some things are planned to sunset in v6.0, ...etc.)
 
 * See https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList
+
+> * Downside of CI (**Artem**: can we do Tuesday?)
+>   * Software community is becoming increasingly aware of the downside of CI - developers code to pass CI even when the CI itself contains an error
+>   * OMPI CI has been found to contain errors - tests are added by getting a "signature" of current behavior vs writing a test based on a desired behavior. As a result, we are perpetuating errors by "baking them in" via CI
+>   * We need to scrub our CI tests to ensure that we are testing the _correct_ behavior vs taking a "point-in-time" signature
+> * Length of CI time for a single PR -- getting far too long (75-90 minutes for Mellanox CI).
+>   * Can we make this shorter?
+
+* Josh will send note to list setting up issue to coordinate CI operations
+  * Push non-context-sensitive testing to AWS
+  * Let vendors run tests that are hardware/environment sensitive
+* Should help reduce time as AWS can run more in parallel
+
+> * Support --with-external-prrte builds?
+
+* Consensus: not needed as you can always build PRRTE separately and run against it
+
+> * Current minimum external hwloc version is v1.5 (enforced in opal/mca/hwloc/external/configure.m4).
+>   * Do we want to increase it to a more recent version?  E.g., 1.10 or 1.11?
+>   * There is no real technical *need* here (yet?).  It just came up in conversation on https://github.com/open-mpi/ompi/issues/7362.
+>   * See https://github.com/open-mpi/ompi/pull/7367 ("Bump hwloc requirement from 1.5 to 1.11")
+>      * The PR also has some info about what hwloc versions are in distros
+
+* Will not adjust as CentOS 6 still ships HWLOC v1.5
+
