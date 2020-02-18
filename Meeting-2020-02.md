@@ -217,3 +217,5 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 >         * Mellanox-NVIDIA are volunteering as well (Josh L.)
 >     * [See the wiki page for v5.0](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
 >     * [Also keep v6.0 plans in mind](https://github.com/open-mpi/ompi/wiki/6.0.x-FeatureList) (because some things are planned to sunset in v6.0, ...etc.)
+
+* See https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList
