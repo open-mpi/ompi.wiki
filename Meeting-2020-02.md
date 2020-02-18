@@ -281,6 +281,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
   * Auto-close is a non-starter
   * Thomas: quick search of "openib" turns up 70-90 issues
     * Can be closed as "won't fix" due to moving out of service, won't back port fixes to the release branches
+  * William will go thru the 10-15 issues filed against TCP device selection
   * Review issues on case-by-case basis to determine what is no longer applicable, close with polite comment
 * Lock closed issues so people don't comment on them
   * Counter - sometimes people see their problem (or similar one) in old issue and comment on it, ask "how was this fixed or worked around"
@@ -288,3 +289,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
     * Reasonable probability of them commenting on something that isn't really relevant to the original problem
     * However, there are times it is helpful because we see that the original fix wasn't comprehensive, missed some edge case
   * Informal poll is to leave things as-is
+* Perhaps use "draft" PRs to solicit input before opening a full PR?
+* Maybe use WIP-DNM label as an option to "draft"
+  * Setup Jenkins to detect removal of WIP-DNM label and trigger CI
