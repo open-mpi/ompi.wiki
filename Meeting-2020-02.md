@@ -252,5 +252,5 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 >   * Other places? rml/oob? OFI providers?
 
 * Everything in libibverbs has been modified to conform.
-* Will take a little time to get to downstream linux distros.
+    * Example: this has already been back-ported to RHEL 7.7
 * Doesn't seem to affect anywhere else in Open MPI.
