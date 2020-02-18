@@ -42,8 +42,6 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 
 * Webex: https://cisco.webex.com/cisco/j.php?MTID=md0c94d9cd53c22d7a207211ee8a19ebe
 
-* If it hasn't been resolved yet, what are our "common" conventions?
-  * Specifically, for https://github.com/open-mpi/ompi/pull/7284
 
 # Meeting Notes
 
@@ -292,3 +290,16 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * Perhaps use "draft" PRs to solicit input before opening a full PR?
 * Maybe use WIP-DNM label as an option to "draft"
   * Setup Jenkins to detect removal of WIP-DNM label and trigger CI
+
+> * If it hasn't been resolved yet, what are our "common" conventions?
+>  * Specifically, for https://github.com/open-mpi/ompi/pull/7284
+
+* How to deal with MCA variables in the common scope - common is remove last after last usage by the components themselves, means that something can still be referencing the variable after it gets removed. Small window in race condition. See #7284
+* Nathan will investigate - should have been fixed
+
+> Revisit: "tune" command line option introduced ordering sensitivity on cmd line
+
+* Overwriting of variables results in left-to-right evaluation precedence
+* Josh: IBM relies on passing amca file and overriding specific values on cmd line
+* Mellanox: Artem will investigate their use case - do they need order-sensitive parsing?
+* Ralph: initial sense is that we should allow override, but that explicit value on cmd line should override something in file regardless of position on the cmd line
