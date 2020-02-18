@@ -47,10 +47,7 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 * Do we want to use the Stale and Lock bots? (or something like them)
   * [One possibility for configuration](https://github.com/open-mpi/ompi/pull/7260)
 * Current Status of Fujitsu MPI Development 
-* Current Status of Mellanox work on UCX/OMPI integration [**Tuesday, (Feb, 18)**].
-* Should we remove builtin atomics? ( see: https://github.com/open-mpi/ompi/issues/5470#issuecomment-420322456 )
 * Status report on "instant on" for OFI (**Artem**: can we do Tuesday?)
-* Update on tool vendor support for OMPI v5
 * Update on RM support for OMPI direct launch now that PMI-1/2 is gone (Artem: can we do Tuesday?)
   * Slurm PMIx support - when/how will they track? Does anyone know?
   * PBSPro?
@@ -231,4 +228,16 @@ Please put your name and affiliation down so that Cisco can register you as a gu
 >      * The PR also has some info about what hwloc versions are in distros
 
 * Will not adjust as CentOS 6 still ships HWLOC v1.5
+
+> * Current Status of Mellanox work on UCX/OMPI integration [**Tuesday, (Feb, 18)**].
+
+* Presented by Artem - will be attached
+
+> * Should we remove builtin atomics? ( see: https://github.com/open-mpi/ompi/issues/5470#issuecomment-420322456 )
+
+* Yes, Nathan will remove the "sync" builtin atomics (woohoo!)
+
+> * Update on tool vendor support for OMPI v5
+
+* Included in the OMPI v5 wiki page: https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList
 
