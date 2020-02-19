@@ -50,6 +50,7 @@ Generic Git information:
 * [[How to add an experimental MPI interface in Open MPI|MPIExtensions]]
 * [[Guidelines for MCA / MPI_T parameter levels|MCAParamLevels]]
 * [[Owners of each component (i.e., owner.txt file table)|ComponentOwners]]
+* [[Command Line and Envar Processing|Command-Line-Envar-Parsing]]
 
 ## Weekly Telecon Agendas / Meetings
 * [[Weekly Telecons - 2020|WeeklyTelcon-2020]]
