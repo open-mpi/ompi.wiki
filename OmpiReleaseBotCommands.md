@@ -2,6 +2,10 @@ As noted in other wiki pages, most developers cannot set the following attribute
 
 ### NOTE: AS OF SEPTEMBER 2016, THIS PAGE IS A BIT STALE; WE NO LONGER HAVE AN `ompi-release` REPO. THIS PAGE NEEDS TO BE UPDATED.  THE OMPI-RELEASE-BOT COMMANDS ARE NO LONGER NECESSARY.
 
+Instead, [you should see this page](https://github.com/open-mpi/ompi/wiki/PRJenkins).
+
+-------------
+
 * Labels
 * Milestones
 * Assignees
