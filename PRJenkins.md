@@ -5,7 +5,7 @@ Note that the Open MPI community CI testing is split across two pools:
 * Jenkins
 * Azure Pipelines
 
-Our Jenkins instances recognize the `bot:` commands listed below.  The Azure Pipelines instances do not recognize the `bot:` commands, and instead require `/azp` commands.
+Our Jenkins instances recognize the `bot:` commands listed below.  The Azure Pipelines instances do not recognize the `bot:` commands, and [instead require `/azp` commands](https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops&tabs=yaml#comment-triggers).
 
 ### Triggering a retesting by all or a subset of CI
 
