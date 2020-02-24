@@ -1,10 +1,18 @@
 ## Interacting with Jenkins CI from a PR
 
+Note that the Open MPI community CI testing is split across two pools:
+
+* Jenkins
+* Azure Pipelines
+
+Our Jenkins instances recognize the `bot:` commands listed below.  The Azure Pipelines instances do not recognize the `bot:` commands, and instead require `/azp` commands.
+
 ### Triggering a retesting by all or a subset of CI
 
 Add one of these commands to a new comment on the PR. Testing should be retriggered shortly (some sites have a few minute delay in polling).
 
- * All CI tests: `bot:retest`
+ * All Jenkins CI tests: `bot:retest`
+ * All Azure Pipeline CI tests: `/azp run`
  * Open MPI Pull Request Build Checker: `bot:ompi:retest`
  * IBM: `bot:ibm:retest`  (see section [below](#ibm-ci-fine-tuning) for fine tuning)
    - GNU only: `bot:ibm:gnu:retest`
@@ -12,7 +20,7 @@ Add one of these commands to a new comment on the PR. Testing should be retrigge
    - XL only: `bot:ibm:xl:retest`
  * Mellanox: `bot:mellanox:retest`
 
-### Request that a PR be CI tested
+### Request that a PR be CI tested (Jenkins only)
 
 To request that a PR **not** be CI tested add **both** of the following to the PR description (not a comment on the PR). This is useful when making documentation only changes (e.g., `README`)
  * `[skip ci]`
