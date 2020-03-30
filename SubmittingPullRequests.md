@@ -34,7 +34,7 @@ Developer assigns it to herself.
 1. Developer posts a PR to master, referencing the issue (ie `Refs: #1234`, it's also ok to use `Closes: #1234` here).  If the bug is only on a release branch, this step is skipped.
 1. Developer signs the git commit (via `-s` option to `git commit` to indicate that they have read and understand the Contributor's Declaration -- see [Administrative-rules](https://github.com/open-mpi/ompi/wiki/Administrative-rules) )
 1. Iterate on comments / etc.
-1. After the PR is pushed to master, Developer cherry-picks the changes from `master` to new local topic branches based off the target release branch.
+1. After the PR is pushed to master, Developer cherry-picks the changes from `master` to new local topic branches based off the target release branch.  Please use `git cherry-pick -x` when creating PRs to release branches so that we can map commits on release branches to commits on master (even if there are some merge conflicts that need to be resolved). 
 1. Developer files a Pull Request to bring the code to the relevant release branch in the `ompi` repo.  The PR should have a label for the target branch, a milestone for the next release in that series, and (if needed) the `Blocker` label.
 1. Developer / Release manager should remove the target labels on the issue when the change is pushed to the given release branch (ie, remove `Target: 3.0.x` when merged into the `v3.0.x` release branch).
 1. When changes have been merged to all the target branches, the issue can be closed (PRs will autoclose when merged).
