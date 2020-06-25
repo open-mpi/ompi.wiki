@@ -48,7 +48,7 @@
 
 ### Review v4.1.x [Milestones v4.1.0](https://github.com/open-mpi/ompi/milestone/??)       
 * Schedule:  Want to release mid-July
-  * RC1 in next couple of weeks.
+  * RC1 planned for Monday, 8 July, 2020
 * Release Engineers: 
    Brian (AWS)
    Jeff Squyres (Cisco)
