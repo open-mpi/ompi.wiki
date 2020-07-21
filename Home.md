@@ -63,7 +63,7 @@ Generic Git information:
 * [[Weekly Telecons - 2015|WeeklyTelcon-2015]]
 
 ## Engineering / developer meetings
-* [[Week of 17 Aug, 2020, Webex/Virtual|Meeting-2020-08]]
+* [[Week of 10 Aug, 2020, Webex/Virtual|Meeting-2020-08]]
 * [[Week of 17 Feb, 2020, Portland OR|Meeting-2020-02]]
 * [[September 19, 2019: Webex discussion affinity options|Webex-affinity-discussions-2019-09]]
 * [[Fall 2019 ORTE/PRRTE discussions|Face-to-face:-ORTE---PRRTE-issues]]
