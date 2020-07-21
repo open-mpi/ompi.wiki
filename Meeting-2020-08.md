@@ -11,3 +11,21 @@ The meeting will be:
     * 5-8pm CEST
 * Tuestday, August 11, 2020
     * Same time block as Monday
+
+# Webex information
+
+Link to join the webex will be posted here as we get closer.
+
+The use of video for this meeting is strongly encouraged!
+
+# Attendance
+
+Please put your name down here if you plan to attend.  Geoff Paulsen has volunteered to send two boxes of snacks to each planned participant (one for Monday, one for Tuesday -- don't cheat!):
+
+1. Jeff Squyres (Cisco)
+1. ...
+
+# Agenda items
+
+* Put topics to discuss here
+* ...
