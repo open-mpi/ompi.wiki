@@ -27,5 +27,7 @@ Please put your name down here if you plan to attend.  Geoff Paulsen has volunte
 
 # Agenda items
 
-* Put topics to discuss here
+* Make a list of v5.0.0 user-noticeable changes and a plan for how to
+    1. Document the changes
+    1. Clearly communicate this documentation to users
 * ...
