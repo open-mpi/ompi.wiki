@@ -23,6 +23,7 @@ The use of video for this meeting is strongly encouraged!
 Please put your name down here if you plan to attend.  Geoff Paulsen has volunteered to send two boxes of snacks to each planned participant (one for Monday, one for Tuesday -- don't cheat!):
 
 1. Jeff Squyres (Cisco)
+1. Christoph Niethammer (HLRS)
 1. ...
 
 # Agenda items
