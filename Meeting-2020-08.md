@@ -25,6 +25,7 @@ Please put your name down here if you plan to attend.  Geoff Paulsen has volunte
 1. Jeff Squyres (Cisco)
 1. Christoph Niethammer (HLRS)
 1. Josh Hursey (IBM)
+1. Shinji Sumimoto (Fujitsu)
 1. ...
 
 # Agenda items
