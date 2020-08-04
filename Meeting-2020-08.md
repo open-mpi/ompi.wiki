@@ -26,11 +26,11 @@ Please put your name down here if you plan to attend.  Geoff Paulsen has volunte
 1. Christoph Niethammer (HLRS)
 1. Josh Hursey (IBM)
 1. Shinji Sumimoto (Fujitsu)
-1. ...
+1. Howard Pritchard (LANL)
 
 # Agenda items
 
 * Make a list of v5.0.0 user-noticeable changes and a plan for how to
     1. Document the changes
     1. Clearly communicate this documentation to users
-* ...
+* MPI 4 new features discussion
