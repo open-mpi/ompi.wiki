@@ -33,4 +33,14 @@ Please put your name down here if you plan to attend.  Geoff Paulsen has volunte
 * Make a list of v5.0.0 user-noticeable changes and a plan for how to
     1. Document the changes
     1. Clearly communicate this documentation to users
-* MPI 4 new features discussion
+* MPI 4 new features discussion 
+    1. MPI_SIZEOF deprecated - see Section 15.3 on page 701
+    1. MPI_COMM_TYPE_HW_UNGUIDED/GUIDED added as possible value for split_type - Section 6.4.2 on page 269
+    1. Callback-driven event interface added to MPI_T - Section 14.3.8
+    1. New MPI_INFO_CREATE_ENV function - Section 10.2.1 on page 420
+    1. MPI Sessions - many places in standard touched, main additions are in Chapter 6 and Chapter 10.
+
+    Note the references above are to the MPI standard at 77c8d09481e130cfb16fad9ea7f3e007fff88fb0. 
+    Additional features will be voted in at the next Forum
+    1. Embiggenment - https://github.com/mpi-forum/mpi-issues/issues/137
+  
