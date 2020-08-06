@@ -43,4 +43,6 @@ Please put your name down here if you plan to attend.  Geoff Paulsen has volunte
     Note the references above are to the MPI standard at 77c8d09481e130cfb16fad9ea7f3e007fff88fb0. 
     Additional features will be voted in at the next Forum
     1. Embiggenment - https://github.com/mpi-forum/mpi-issues/issues/137
-  
+* ORTE support
+    1. Many issues being filed on v4.x and earlier, questions on user list, etc. - but no response
+    1. Who/how are these going to be supported?
