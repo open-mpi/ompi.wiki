@@ -27,6 +27,7 @@ Please put your name down here if you plan to attend.  Geoff Paulsen has volunte
 1. Josh Hursey (IBM)
 1. Shinji Sumimoto (Fujitsu)
 1. Howard Pritchard (LANL)
+1. Ralph Castain (Intel)
 
 # Agenda items
 
