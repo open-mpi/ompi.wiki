@@ -47,3 +47,4 @@ Please put your name down here if you plan to attend.  Geoff Paulsen has volunte
 * ORTE support
     1. Many issues being filed on v4.x and earlier, questions on user list, etc. - but no response
     1. Who/how are these going to be supported?
+* Fujitsu Status
