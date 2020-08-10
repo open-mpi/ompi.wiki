@@ -28,6 +28,8 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
 1. Shinji Sumimoto (Fujitsu)
 1. Howard Pritchard (LANL)
 1. Ralph Castain (Intel)
+1. Brian Barrett (AWS)
+1. Matthew Dosanjh (Sandia)
 
 # Agenda items
 
