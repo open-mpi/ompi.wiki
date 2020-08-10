@@ -100,7 +100,7 @@ Attendees:
         * Maybe something better...?
         --> Brian points out that making something google-able is pretty darn easy.  We just need the content that is linked to from somewhere.
 
-# To-dos
+## To-dos
 
 * Sidenotes:
     * Still need ompi_info work to see PMIx/PRRTE/etc. (???)
@@ -113,7 +113,7 @@ Attendees:
     * Did they silently enable --enable-mpi1-compatibility so that packages didn't notice?
     * Might be worth checking the community on this -- last time we talked/checked this was Oct 2018 -- see https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList
 
-# MPI-4 features
+## MPI-4 features
 
 * MPI_SIZEOF deprecated: Jeff will handle
 
@@ -163,3 +163,33 @@ Attendees:
 * MPI partitioned communication
     * Matthew/Sandia is working on a prototype implementation in Open MPI
     * It's Matthew's main focus for next few months
+
+## OFI heterogeneous memory support (e.g., CUDA/Accelerators)
+
+Raghu talked about how AWS is working to support new Libfabric APIs for "hmem" (heterogeneous memory).  Will eventually have a PR to talk about.
+
+## Public testing repo
+
+Do we want to have a public repo for Open MPI tests?
+
+* `ompi-tests` is private because of its history
+    * Mainly because we needed a way to easily share publicly-downloadable test suites all in one place back in the beginning of the project
+    * It's a different internet now (trivially easy to download tests from anywhere on the internet).  But `ompi-tests` remains.
+* What about new tests -- should they be private?
+    * At least LANL would like DOE-funded self-written tests to be in a public repo, not a private repo.
+    * This is a fair point.
+    * HLRS would like to make their test suite public, too (that's currently in `ompi-tests`).
+* Proposal:
+    * Make a new repo that is public
+    * Use same permissions that we have on main OMPI repo
+    * Use same LICENSE file that we have in the main OMPI repo
+    * Any new tests can go in there
+    * Old tests of which we are 100% sure they are Open MPI community providence can be moved to the new public repo (e.g., the HLRS test suite)
+* There was general agreement that this was a good thing.
+    * Jeff will create `ompi-tests-public` repo.
+
+# No meeting tomorrow
+
+Agenda is complete.  No need to continue this meeting tomorrow.
+
+But we still will have the "regular" Tuesday meeting tomorrow.
