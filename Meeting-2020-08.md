@@ -14,9 +14,9 @@ The meeting will be:
 
 # Webex information
 
-Link to join the webex will be posted here as we get closer.
-
 The use of video for this meeting is strongly encouraged!
+
+Monday: https://cisco.webex.com/cisco/j.php?MTID=m06d7a4360b627db598bc7578c6a63fe8
 
 # Attendance
 
