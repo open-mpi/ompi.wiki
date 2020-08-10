@@ -11,6 +11,8 @@ Attendees:
 * Joseph Schuchart
 * Josh Hursey
 * Matthew Dosanjh
+* Nysal Jan
+* Raghu Raja
 * Tom Naughton
 * Ralph Castain
 * Shinji Sumimoto
