@@ -23,6 +23,10 @@ Attendees:
 
 ## Make a list of v5.0.0 user-noticeable changes
 
+Just gather a list of all the user-noticeable changes here.
+
+Make a list here in this one place so that it's easy to find if/when we go to actually document them.
+
 * 5.0 Breaks BW compat
     * ABI / SO version change
     * mpirun command line arguments change
