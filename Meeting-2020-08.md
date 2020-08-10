@@ -57,3 +57,6 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
     1. Who/how are these going to be supported?
 * Fujitsu Status
 * AWS: Libfabric support for HMEM
+* What to do about ompi-test private repo?
+    * Can we make a public OMPI test repo?
+    * Concern was DOE-funded tests: we don't want to put these in a private repo
