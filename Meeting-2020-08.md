@@ -20,7 +20,7 @@ Monday: https://cisco.webex.com/cisco/j.php?MTID=m06d7a4360b627db598bc7578c6a63f
 
 # Attendance
 
-Please put your name down here if you plan to attend.  Geoff Paulsen has volunteered to send two boxes of snacks to each planned participant (one for Monday, one for Tuesday -- don't cheat!):
+Please put your name down here if you plan to attend.  All rumors of snacks were greatly exaggerated.
 
 1. Jeff Squyres (Cisco)
 1. Christoph Niethammer (HLRS)
