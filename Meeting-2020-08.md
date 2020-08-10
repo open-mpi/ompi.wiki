@@ -11,12 +11,11 @@ The meeting will be:
     * 5-8pm CEST
 * Tuestday, August 11, 2020
     * Same time block as Monday
+    * ***NOTE:*** All topics were covered on Monday; the Tuesday portion of this meeting is unnecessary.
 
 # Webex information
 
-The use of video for this meeting is strongly encouraged!
-
-Monday: https://cisco.webex.com/cisco/j.php?MTID=m06d7a4360b627db598bc7578c6a63fe8
+This meeting is now over.
 
 # Attendance
 
