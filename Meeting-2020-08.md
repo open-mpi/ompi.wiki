@@ -31,6 +31,7 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
 1. Brian Barrett (AWS)
 1. Matthew Dosanjh (Sandia)
 1. Todd Kordenbrock (Sandia)
+1. Thomas Naughton (ORNL)
 
 # Agenda items
 
