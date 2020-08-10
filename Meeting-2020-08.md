@@ -35,7 +35,7 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
 
 # Minutes
 
-[[Meeting-Minutes-2020-08-10.md]]
+[[Meeting minutes|Meeting-Minutes-2020-08-10]]
 
 # Agenda items
 
