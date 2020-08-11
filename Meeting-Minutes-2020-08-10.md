@@ -119,7 +119,7 @@ Make a list here in this one place so that it's easy to find if/when we go to ac
 
 ## Fujitsu status
 
-(See the Fujitsu slides)[20200810_Fujitsu-OMPI-Dev-Meeting-1.pdf].
+[See the Fujitsu slides](https://github.com/open-mpi/ompi/wiki/Meeting-2020-08-attachments/20200810_Fujitsu-OMPI-Dev-Meeting-1.pdf).
 
 ## MPI-4 features
 
