@@ -117,6 +117,10 @@ Make a list here in this one place so that it's easy to find if/when we go to ac
     * Did they silently enable --enable-mpi1-compatibility so that packages didn't notice?
     * Might be worth checking the community on this -- last time we talked/checked this was Oct 2018 -- see https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList
 
+## Fujitsu status
+
+(See the Fujitsu slides)[20200810_Fujitsu-OMPI-Dev-Meeting-1.pdf].
+
 ## MPI-4 features
 
 * MPI_SIZEOF deprecated: Jeff will handle
