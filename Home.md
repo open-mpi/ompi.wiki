@@ -19,7 +19,6 @@ Open MPI Git / Github usage:
 * [[How pull requests get processed by the Gatekeeper(s)|ProcessingPullRequests]]
 * [[How to test pull request with Jenkins (i.e., "bot:" commands)|PRJenkins]]
 * [[Cheat sheet of Github emoji|http://www.emoji-cheat-sheet.com/]] :+1: :bowtie:
-* [[Third Party Package Requirements|OMPI-Third-Party-Packages]]
 
 Generic Git information:
 
@@ -103,6 +102,7 @@ Generic Git information:
 
 ## Open MPI Portability
 
+* [[Third Party Packages in Open MPI|OMPI-Third-Party-Packages]]
 * [[General notes on writing portable code|GeneralPortability]]
 * [[Escape sequences for printf()-like functions|PrintfCodes]]
 
