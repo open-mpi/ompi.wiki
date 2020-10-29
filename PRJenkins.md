@@ -13,6 +13,7 @@ Add one of these commands to a new comment on the PR. Testing should be retrigge
 
  * All Jenkins CI tests: `bot:retest`
  * All Azure Pipeline CI tests: `/azp run`
+ * Open MPI signed-off-by and email address checked: `bot:commit:retest`
  * Open MPI Pull Request Build Checker: `bot:ompi:retest`
  * IBM: `bot:ibm:retest`  (see section [below](#ibm-ci-fine-tuning) for fine tuning)
    - GNU only: `bot:ibm:gnu:retest`
