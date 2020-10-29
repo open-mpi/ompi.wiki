@@ -17,8 +17,7 @@ Open MPI Git / Github usage:
 * [[How to submit an RFC|SubmittingRFCs]]
 * [[How bugs will be managed by the Release Managers|RMManagementOfBugs]]
 * [[How pull requests get processed by the Gatekeeper(s)|ProcessingPullRequests]]
-* [[How to test pull request with Jenkins|PRJenkins]]
-* [[How to use "bot:" commands in issues and pull requests|PRJenkins]]
+* [[How to test pull request with Jenkins (i.e., "bot:" commands)|PRJenkins]]
 * [[Cheat sheet of Github emoji|http://www.emoji-cheat-sheet.com/]] :+1: :bowtie:
 * [[Third Party Package Requirements|OmpiThirdPartyPackages]]
 
