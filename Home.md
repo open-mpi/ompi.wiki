@@ -19,7 +19,7 @@ Open MPI Git / Github usage:
 * [[How pull requests get processed by the Gatekeeper(s)|ProcessingPullRequests]]
 * [[How to test pull request with Jenkins (i.e., "bot:" commands)|PRJenkins]]
 * [[Cheat sheet of Github emoji|http://www.emoji-cheat-sheet.com/]] :+1: :bowtie:
-* [[Third Party Package Requirements|OmpiThirdPartyPackages]]
+* [[Third Party Package Requirements|OMPI-Third-Party-Packages]]
 
 Generic Git information:
 
