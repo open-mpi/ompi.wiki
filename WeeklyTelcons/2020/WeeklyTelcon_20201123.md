@@ -16,7 +16,7 @@
 * Raghu Raja (AWS)
 * Naughton III, Thomas (ORNL)
 
-
+### not there today (I keep this for easy cut-n-paste for future notes)
 * Akshay Venkatesh (NVIDIA)
 * Aurelien Bouteiller (UTK)
 * Christoph Niethammer (HLRS)
@@ -26,7 +26,6 @@
 * Josh Hursey (IBM)
 * Noah Evans (Sandia)
 
-### not there today (I keep this for easy cut-n-paste for future notes)
 * Geoffrey Paulsen (IBM)
 * Joshua Ladd (nVidia/Mellanox)
 * Artem Polyakov (nVidia/Mellanox)
