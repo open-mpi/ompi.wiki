@@ -67,6 +67,7 @@ Issue #8217: Memory leaks -
 - Would be easy for us to create the PR.
   - Howard/Geoff Paulsen will try to do this patch next week.
 - Almost all of this patch will apply to 4.1.x as well.
+
 Issue #8252:
 - Thomas Naughton found an issue with UCX in OSU benchmark. Issue opened.
 
@@ -113,3 +114,12 @@ MTT master failures:
 * Jeff/George: State of the State Of the Union
 * Howard: ROMIO issue: some problem with UCX...?
 * Howard: some other smaller random issues
+
+- ECP update
+  - George said he asked, and has not gotten an answer yet. Will re-ping.
+  - Ralph would ideally want to do PMix the same way.
+  - Not a done deal in ECP land - was querying interest. If ECP doesn't happen,
+    at worst would be a delay. No downside to trying.
+  - Don't want to go to much later than January. If we start getting to Feb/March/April,
+    makes Super Computing a little more difficult in November.
+  - If ECP decides not to go with this, can do a stand-alone OMPI webinar in January.
