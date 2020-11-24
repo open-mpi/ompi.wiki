@@ -17,7 +17,7 @@
 * Naughton III, Thomas (ORNL)
 * Michael Heinz (Intel)
 * Matthew Dosanjh (Sandia)
-* David Bernholdt(ORNL)
+* David Bernholdt (ORNL)
 
 ### not there today (I keep this for easy cut-n-paste for future notes)
 * Akshay Venkatesh (NVIDIA)
