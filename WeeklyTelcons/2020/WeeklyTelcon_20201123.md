@@ -3,25 +3,28 @@
 
 ## Attendees (on Web-ex)
 
-Did not capture attendance accurately -- this may not be fully correct.  I put a "yes" next to the people I know were there today.
-
 * Jeff Squyres (Cisco)
+* Harumi Kuno (HPE)
+* Hessam Mirsadeghi (NVIDIA)
+* Austen Lauria (IBM)
+* Howard Pritchard (LANL)
+* Ralph Castain (Intel)
+* Todd Kordenbrock (Sandia)
+* William Zhang (AWS)
+* Brendan Cunningham (Intel)
+* Matthew Dosanjh (Sandia)
+* Raghu Raja (AWS)
+* Naughton III, Thomas (ORNL)
+
+
 * Akshay Venkatesh (NVIDIA)
 * Aurelien Bouteiller (UTK)
-* Austen Lauria (IBM)
-* Brendan Cunningham (Intel)
 * Christoph Niethammer (HLRS)
 * Edgar Gabriel (UH)
 * George Bosilca (UTK)
-* Howard Pritchard (LANL)
 * Joseph Schuchart (HLRS)
 * Josh Hursey (IBM)
-* Matthew Dosanjh (Sandia)
 * Noah Evans (Sandia)
-* Ralph Castain (Intel)
-* Naughton III, Thomas (ORNL)
-* Todd Kordenbrock (Sandia)
-* William Zhang (AWS)
 
 ### not there today (I keep this for easy cut-n-paste for future notes)
 * Geoffrey Paulsen (IBM)
@@ -33,7 +36,6 @@ Did not capture attendance accurately -- this may not be fully correct.  I put a
 * David Bernhold (ORNL)
 * Erik Zeiske (HPE)
 * Geoffroy Vallee (ARM)
-* Harumi Kuno (HPE)
 * Mark Allen (IBM)
 * Matias Cabral (Intel)
 * Michael Heinz (Intel)
