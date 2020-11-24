@@ -12,7 +12,6 @@
 * Todd Kordenbrock (Sandia)
 * William Zhang (AWS)
 * Brendan Cunningham (Intel)
-* Matthew Dosanjh (Sandia)
 * Raghu Raja (AWS)
 * Naughton III, Thomas (ORNL)
 * Michael Heinz (Intel)
