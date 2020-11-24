@@ -51,6 +51,7 @@
 ### Review v4.0.x [Milestones v4.0.5](https://github.com/open-mpi/ompi/milestone/60)
 
 - No v4.0 rc this week.
+
 Issue #8246: ROMIO/Luster -
 - Thought 4.0.x was on track for an RC, but RM's now want a better idea of Luster problem.
   Need to do ROMIO refresh to 3.3.2. Lots of changes between 3.3 and 3.3.2.
@@ -61,6 +62,7 @@ Issue #8246: ROMIO/Luster -
   catch this issue earlier.
 - This is highest priority for RM's- Howard will start testing new ROMIO this week to see
   if it fixes the issue.
+
 Issue #8217: Memory leaks -
 - Do we have a PR on this?
   - Asked creator of ticket - we don't think he created a PR yet.
