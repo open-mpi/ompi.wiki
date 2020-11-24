@@ -39,7 +39,6 @@
 * Geoffroy Vallee (ARM)
 * Mark Allen (IBM)
 * Matias Cabral (Intel)
-* Michael Heinz (Intel)
 * Nathan Hjelm (Google)
 * Scott Breyer (Sandia?)
 * Shintaro iwasaki
