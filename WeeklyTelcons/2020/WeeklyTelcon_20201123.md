@@ -27,7 +27,6 @@
 * Joseph Schuchart (HLRS)
 * Josh Hursey (IBM)
 * Noah Evans (Sandia)
-
 * Geoffrey Paulsen (IBM)
 * Joshua Ladd (nVidia/Mellanox)
 * Artem Polyakov (nVidia/Mellanox)
