@@ -53,6 +53,7 @@ Generic Git information:
 * [[Command Line and Envar Processing|Command-Line-Envar-Parsing]]
 
 ## Weekly Telecon Agendas / Meetings
+* [[Weekly Telecons - 2021|WeeklyTelcon-2021]]
 * [[Weekly Telecons - 2020|WeeklyTelcon-2020]]
 * [[Weekly Telecons - 2019|WeeklyTelcon-2019]]
 * [[Weekly Telecons - 2018|WeeklyTelcon-2018]]
