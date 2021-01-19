@@ -8,8 +8,25 @@ Weekly Telcons in 2020
 
 Weekly Telcon Meeting Minutes (2020)
 ====================================
+* [[WeeklyTelcon_20201215
+* [[WeeklyTelcon_20201208
+* [[WeeklyTelcon_20201201]]
 * [[WeeklyTelcon_20201123]]
-* @gpaulsen: where's all the meeting minutes...?
+* [[WeeklyTelcon_20201117]]
+* [[WeeklyTelcon_20201110]]
+* [[WeeklyTelcon_20201103]]
+* [[WeeklyTelcon_20201027]]
+* [[WeeklyTelcon_20201020]]
+* [[WeeklyTelcon_20201006]]
+* [[WeeklyTelcon_20200930]]
+* [[WeeklyTelcon_20200927]]
+* [[WeeklyTelcon_20200922]]
+* [[WeeklyTelcon_20200915]]
+* [[WeeklyTelcon_20200908]]
+* [[WeeklyTelcon_20200901]]
+* [[WeeklyTelcon_20200825]]
+* [[WeeklyTelcon_20200818]]
+* [[WeeklyTelcon_20200811]]
 * [[WeeklyTelcon_20200804]]
 * [[WeeklyTelcon_20200728]]
 * [[WeeklyTelcon_20200721]]
@@ -21,7 +38,6 @@ Weekly Telcon Meeting Minutes (2020)
 * [[WeeklyTelcon_20200609]]
 * [[WeeklyTelcon_20200602]]
 * [[WeeklyTelcon_20200526]]
-* [[WeeklyTelcon_20200519]]
 * [[WeeklyTelcon_20200512]]
 * [[WeeklyTelcon_20200505]]
 * [[WeeklyTelcon_20200428]]
