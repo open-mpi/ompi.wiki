@@ -1,6 +1,6 @@
 # AWS Infrastructure Documentation
 
-Open MPI has two accounts on Amazon Web Services (AWS): ompi-aws-production and ompi-aws-testing.  The ompi-aws-production account is used for production services, including Jenkins testing.  The ompi-aws-testing account is used for more ad-hoc testing, such as scale testing done by Jeff and his student in 2016.  If you need access to the AWS services API for either account, contact Brian Barrett (bbarrett@amazon.com) or Mohan Gandhi (mohgan@amazon.com).  If you need a login to aws.open-mpi.org, contact Brian Barrett (bbarrett@amazon.com) or Jeff Squyres (jsquyres@cisco.com)
+Open MPI has two accounts on Amazon Web Services (AWS): ompi-aws-production and ompi-aws-testing.  The ompi-aws-production account is used for production services, including Jenkins testing.  The ompi-aws-testing account is used for more ad-hoc testing, such as scale testing done by Jeff and his student in 2016.  If you need access to the AWS services API for either account, contact Brian Barrett (bbarrett@amazon.com) or Raghu Raja (craghun@amazon.com).  If you need a login to aws.open-mpi.org, contact Brian Barrett (bbarrett@amazon.com) or Jeff Squyres (jsquyres@cisco.com)
 
 AWS supports Open MPI with a limited amount number of credits every year to cover the costs of the services currently hosted in AWS.  The credits are significant, but not unlimited, so please talk to one of the Amazon contributors before scaling up any new resources.
 
