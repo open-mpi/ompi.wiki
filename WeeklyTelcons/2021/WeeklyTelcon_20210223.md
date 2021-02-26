@@ -61,7 +61,7 @@ MPI Forum was happening at the same time as our meeting today, so a few members 
   * Should there be a VENDOR check in the PML?
   * Jeff was using UCX over TCP, where he was expecting to use the TCP BTL
     * Still a lot getting lucky 
-  * UCX over UD over EDA - want libFabric OFI MTL
+  * UCX over UD over EFA - want libFabric OFI MTL
   * on Amazon, do you build UCX, so you have both UCX and libFabric components?
     * Today no, but what we're seeing is that at least one distro plans on shipping Open MPI built against both.
     * So need better runtime checks.
