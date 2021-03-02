@@ -1,11 +1,12 @@
 ## Interacting with Jenkins CI from a PR
 
-Note that the Open MPI community CI testing is split across two pools:
+All checks are triggered when you push a commit (or commits) to a PR.
 
-* Jenkins
-* Azure Pipelines
+Note that the Open MPI community CI testing is split across three pools:
 
-Our Jenkins instances recognize the `bot:` commands listed below.  The Azure Pipelines instances do not recognize the `bot:` commands, and [instead require `/azp` commands](https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops&tabs=yaml#comment-triggers).
+1. Jenkins: recognizes `bot:` commands (see below).
+1. Azure Pipelines: recognizes `/azp` commands (see [the Azure docs for a full list](https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops&tabs=yaml#comment-triggers), but you usually just need `/azp run`).
+1. GitHub Actions: does not (yet?) recognize text commands.
 
 ### Triggering a retesting by all or a subset of CI
 
@@ -13,13 +14,12 @@ Add one of these commands to a new comment on the PR. Testing should be retrigge
 
  * All Jenkins CI tests: `bot:retest`
  * All Azure Pipeline CI tests: `/azp run`
- * Open MPI signed-off-by and email address checker: `bot:commit:retest`
+ * Git commit checker: edit the PR description (even just putting in an additional newline will work)
  * Open MPI Pull Request Build Checker: `bot:ompi:retest`
  * IBM: `bot:ibm:retest`  (see section [below](#ibm-ci-fine-tuning) for fine tuning)
    - GNU only: `bot:ibm:gnu:retest`
    - PGI only: `bot:ibm:pgi:retest`
    - XL only: `bot:ibm:xl:retest`
- * Mellanox: `bot:mellanox:retest`
 
 ### Request that a PR be CI tested (Jenkins only)
 
@@ -27,7 +27,7 @@ To request that a PR **not** be CI tested add **both** of the following to the P
  * `[skip ci]`
  * `bot:notest`
 
-### Handling the White list
+### Handling the Allow list
 
 If you see one of these comments on a PR (or similar from a CI Build Bot):
   - `Can one of the admins verify this patch?`
@@ -51,7 +51,7 @@ Test the current state and any time this PR is updated.
 Add the following to a comment on the PR:
  * `ok to test`
 
-**Option 3**: Add the author to a whitelist of users
+**Option 3**: Add the author to a allowlist of users
 
 For the current PR and future PRs. This user can post/update PRs and will be treated as if they are a whitelisted member of the GitHub Open MPI group.
 
