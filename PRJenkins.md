@@ -16,14 +16,14 @@ Add one of these commands to a new comment on the PR. Testing should be retrigge
 
  * All Jenkins CI tests: `bot:retest`
  * All Azure Pipeline CI tests: `/azp run`
- * Git commit checker can be re-triggered in multiple ways:
-    * Edit the PR description (even just putting in an additional newline will work)
-    * Click the "Actions" tab on the PR, and click the "Re-run jobs" button on the right-hand side of the page
+ * Git commit checker can be re-triggered in a few ways:
+   * Edit the PR description (even just putting in an additional newline will work), or:
+   * Click the "Actions" tab on the PR, and click the "Re-run jobs" button on the right-hand side of the page
  * Open MPI Pull Request Build Checker: `bot:ompi:retest`
  * IBM: `bot:ibm:retest`  (see section [below](#ibm-ci-fine-tuning) for fine tuning)
-   - GNU only: `bot:ibm:gnu:retest`
-   - PGI only: `bot:ibm:pgi:retest`
-   - XL only: `bot:ibm:xl:retest`
+   * GNU only: `bot:ibm:gnu:retest`
+   * PGI only: `bot:ibm:pgi:retest`
+   * XL only: `bot:ibm:xl:retest`
 
 ### Request that a PR be CI tested (Jenkins only)
 
