@@ -4,6 +4,10 @@ This wiki is intended for the developers working on the internals of Open MPI it
 
 ## Using Git and Github
 
+Extremely common topic:
+
+* [[How to test pull request with Jenkins (i.e., "bot:" commands)|PRJenkins]]
+
 Open MPI Git / Github usage:
 
 * [[Initial Git setup|InitialGitSetup]]
@@ -17,7 +21,6 @@ Open MPI Git / Github usage:
 * [[How to submit an RFC|SubmittingRFCs]]
 * [[How bugs will be managed by the Release Managers|RMManagementOfBugs]]
 * [[How pull requests get processed by the Gatekeeper(s)|ProcessingPullRequests]]
-* [[How to test pull request with Jenkins (i.e., "bot:" commands)|PRJenkins]]
 * [[Cheat sheet of Github emoji|http://www.emoji-cheat-sheet.com/]] :+1: :bowtie:
 
 Generic Git information:
