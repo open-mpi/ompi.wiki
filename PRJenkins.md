@@ -1,6 +1,8 @@
-## Interacting with Jenkins CI from a PR
+## Interacting with CI from a PR
 
-All checks are triggered when you push a commit (or commits) to a PR.
+All checks are automatically triggered when you push a commit (or commits) to a PR.
+
+### Where CI is run
 
 Note that the Open MPI community CI testing is split across three pools:
 
