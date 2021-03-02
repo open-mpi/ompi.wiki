@@ -6,7 +6,7 @@ This wiki is intended for the developers working on the internals of Open MPI it
 
 Extremely common topic:
 
-* [[How to test pull request with Jenkins (i.e., "bot:" commands)|PRJenkins]]
+* [[Github CI testing (e.g., "bot:" and "/azp" commands) | PRJenkins]]
 
 Open MPI Git / Github usage:
 
