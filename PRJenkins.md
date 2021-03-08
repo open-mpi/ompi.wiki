@@ -31,6 +31,11 @@ To request that a PR **not** be CI tested add **both** of the following to the P
  * `[skip ci]`
  * `bot:notest`
 
+### Not a Cherry-Pick
+
+The git commit checker GitHub action is triggered for all release branches. One of its checks is for proper cherry-pick references to ensure proper tracking of commits across branches. However, sometimes we cannot cherry-pick a commit and need to identify the PR as "not a cherry-pick".
+ * `bot:notacherrypick` in your PR description
+
 ### Handling the Allow list
 
 If you see one of these comments on a PR (or similar from a CI Build Bot):
