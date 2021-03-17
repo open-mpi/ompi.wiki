@@ -40,6 +40,8 @@ In the case of direct launch (i.e., launch by a host-provided launcher such as _
 
   * System daemon hosting PMIx server. This is less common in practice due to the security mismatch - the system daemon must operate at a privileged level, while the application is operating at a user level. However, there are scenarios where this may be permissible or even required. In such cases, the system daemon will expose an unfiltered view of the local topology to all applications executing on that node. This is essentially equivalent to the DVM launch mode described above, except that there is no guarantee that the host environment will provide all the information required by OMPI. Thus, it may be necessary to filter the topology in such cases.
 
+Note that direct launch in non-PMIx environments are unlikely to provide the topology to application processes. In this case, each process must discover the topology for itself - the topology discovered in this manner will be fully constrained. No further filtering is required.
+
 #### Singleton
 
 By definition, singletons execute without the support of any RTE. While technically they _could_ connect to a system-level PMIx server, OMPI initializes application processes as PMIx "clients" and not "tools". Thus, the PMIx client library does not support discovery and connection to an arbitrary PMIx server - it requires that either the server identify itself via envars or that the application provide the necessary rendezvous information. Singletons, therefore, must discover and topology for themselves. If operating under external constraints (e.g., cgroups), the discovery will yield an appropriately constrained set of resources. No filtering is therefore required.
