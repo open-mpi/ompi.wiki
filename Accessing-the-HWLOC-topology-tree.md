@@ -14,13 +14,26 @@ Should none of those be available, or if the user has specified a topology file 
 
 Once the topology has been obtained, the next question one must consider is: what does that topology represent? Is it the topology assigned to the application itself (e.g., via cgroup)? Or is it the overall topology as seen by the base OS? OMPI is designed to utilize the former - i.e., it expects to see the topology assigned to the application, and thus considers any resources present in the topology to be available for its use. It is therefore important to be able to identify the scope of the topology, and to appropriately filter it when necessary.
 
-Unfortunately, the answer to that question depends upon the method of launch, and (in the case of direct launch) on the architecture of the host environment.
+Unfortunately, the question of when to filter depends upon the method of launch, and (in the case of direct launch) on the architecture of the host environment. Let's consider the various scenarios:
 
 1. mpirun launch
+mpirun is always started at the user level. Therefore, both mpirun and its compute node daemons only "see" the topology made available to them by the base OS - i.e., whatever cgroup is being applied to the application has already been reflected in the HWLOC topology discovered by mpirun or the local compute node daemon. Thus, the topology provided by mpirun (regardless of the delivery mechanism) contains a full description of the resources available to that application.
 
+However, users can launch multiple mpirun applications in parallel within that same allocation, using an appropriate cmd line option to assign specific subsets of the overall allocation to each invocation. In this case (a _soft_ resource assignment), the topology will _not_ have been filtered to reflect the subdivision of resources. 
+
+1. DVM launch
 
 1. direct launch
-    * System daemon hosting PMIx server
-    * Per-job (step) daemon hosting PMIx server
+In the case of direct launch (i.e., launch by a host-provided launcher such as _srun_ for Slurm), the 
+    * Per-job (step) daemon hosting PMIx server. This is the most common 
+
+    * System daemon hosting PMIx server. This is less common in practice due to the security mismatch - the system daemon must operate at a privileged level, while the application is operating at a user level. However, there are scenarios where this may be permissible or even required. In such cases, the system daemon will expose an unfiltered view of the local topology to all applications executing on that node. This is essentially equivalent to the DVM launch mode described above, except that there is no guarantee that the host environment will provide all the information required by OMPI. Thus, it may be necessary to filter the topology in such cases.
 
 1. singleton
+By definition, singletons execute without the support of any RTE. While technically they _could_ connect to a system-level PMIx server, OMPI initializes application processes as PMIx "clients" and not "tools". Thus, the PMIx client library does not support discovery and connection to an arbitrary PMIx server - it requires that either the server identify itself via envars or that the application provide the necessary rendezvous information. Singletons, therefore, must discover and topology for themselves. If operating under external constraints (e.g., cgroups), the discovery will yield an appropriately constrained set of resources. 
+### Recommended practice
+While there are flags to indicate if OMPI has been launched by its own RTE (whether mpirun or DVM), this in itself is not sufficient information to determine if the topology reflects the resources assigned to the application. The best method, therefore is to:
+
+a. attempt to access the desired information directly from PMIx. In most cases, all OMPI-required information will have been provided. This includes relative process locality and device (NIC and GPU) distances between each process and their local devices. If found, this information accurately reflects the actual resource utilization/availability for the application, thereby removing the need to directly access the topology itself. **This is the recommended practice**
+
+a. if the desired information is not available from PMIx, then one must turn to the topology for the answers. 
