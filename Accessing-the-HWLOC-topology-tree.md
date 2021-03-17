@@ -40,7 +40,7 @@ In the case of direct launch (i.e., launch by a host-provided launcher such as _
 
   * System daemon hosting PMIx server. This is less common in practice due to the security mismatch - the system daemon must operate at a privileged level, while the application is operating at a user level. However, there are scenarios where this may be permissible or even required. In such cases, the system daemon will expose an unfiltered view of the local topology to all applications executing on that node. This is essentially equivalent to the DVM launch mode described above, except that there is no guarantee that the host environment will provide all the information required by OMPI. Thus, it may be necessary to filter the topology in such cases.
 
-Note that direct launch in non-PMIx environments are unlikely to provide the topology to application processes. In this case, each process must discover the topology for itself - the topology discovered in this manner will be fully constrained. No further filtering is required.
+Note that application processes are unlikely to receive topology information under direct launch in non-PMIx environments. In this case, each process must discover the topology for itself - the topology discovered in this manner will be fully constrained. No further filtering is required.
 
 #### Singleton
 
