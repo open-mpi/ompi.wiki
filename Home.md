@@ -54,6 +54,7 @@ Generic Git information:
 * [[Guidelines for MCA / MPI_T parameter levels|MCAParamLevels]]
 * [[Owners of each component (i.e., owner.txt file table)|ComponentOwners]]
 * [[Command Line and Envar Processing|Command-Line-Envar-Parsing]]
+* [[Accessing the HWLOC topology tree from inside the MPI/OPAL layers][Accessing-the-HWLOC-topology-tree]]
 
 ## Weekly Telecon Agendas / Meetings
 * [[Weekly Telecons - 2021|WeeklyTelcon-2021]]
