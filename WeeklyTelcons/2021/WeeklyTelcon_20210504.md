@@ -18,6 +18,7 @@
 * Raghu Raja
 * Sam Gutierrez (LANL)
 * Todd Kordenbrock (Sandia)
+* Tomislav Janjusic
 * William Zhang (AWS)
 
 ### not there today (I keep this for easy cut-n-paste for future notes)
@@ -41,7 +42,6 @@
 * Ralph Castain (Intel)
 * Scott Breyer (Sandia?)
 * Shintaro iwasaki
-* Tomislav Janjusic
 * Xin Zhao (nVidia/Mellanox)
 
 ---
