@@ -1,0 +1,16 @@
+# Open MPI Developer's July 2021 Virtual Meeting
+
+(due to COVID-19, this will be virtual instead of a face-to-face meeting)
+
+The meeting will be determined by most availability.  See https://doodle.com/poll/rd7szze3agmyq4m5?utm_source=poll&utm_medium=link
+
+# Webex information
+
+
+# Attendance
+
+Please put your name down here if you plan to attend.  All rumors of snacks were greatly exaggerated.
+1. Geoff Paulsen
+
+# Agenda items
+Please add Agenda items we need to discuss here.
