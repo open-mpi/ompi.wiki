@@ -81,7 +81,7 @@
 ## Master
 * No discussion.
 
-Other issues:
+## Other issues
 
 ## NAG compiler master issues (PR #6378):
 
