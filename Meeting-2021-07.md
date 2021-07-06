@@ -10,7 +10,10 @@ The meeting will be determined by most availability.  See https://doodle.com/pol
 # Attendance
 
 Please put your name down here if you plan to attend.  All rumors of snacks were greatly exaggerated.
-1. Geoff Paulsen
+1. Geoff Paulsen (IBM)
+2. Josh Hursey (IBM)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
+
+ * MPI 4.0 Compliance
