@@ -2,6 +2,7 @@
 
 ### Attendees (on Web-ex)
 * Austen Lauria (IBM)
+* Aurelien Bouteiller (UTK)
 * Brendan Cunningham (Cornelis Networks)
 * Brian Barrett (AWS)
 * Harumi Kuno (HPE)
@@ -12,14 +13,12 @@
 * Joseph Schuchart (HLRS)
 * Naughton III, Thomas (ORNL)
 * Samuel Gutierrez (LANL)
-* Sam Gutierrez (LANL)
 * Todd Kordenbrock (Sandia)
 * Tomislav Janjusic (NVIDIA)
 
 ### not there today (I keep this for easy cut-n-paste for future notes)
 * Akshay Venkatesh (NVIDIA)
 * Artem Polyakov (NVIDIA)
-* Aurelien Bouteiller (UTK)
 * Brandon Yates (Intel)
 * Charles Shereda (LLNL)
 * Christoph Niethammer (HLRS)
