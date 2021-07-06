@@ -83,7 +83,7 @@
 
 Other issues:
 
-## NAG compiler master issues (#6378):
+## NAG compiler master issues (PR #6378):
 
 * If using an older Libtool, get some warnings with the NAG
   PR on master. Appears to be calling a function that doesn't exist.
@@ -94,11 +94,9 @@ Other issues:
   should only apply this on Libtool versions v2.4.6 and
   higher.
 
-## Issue 9120
+## Issue #9120 OSC performance regression from v4.1.1 to master (OFI)
 
-* ROCE + mpi performance regression from v4.1.1
-  to master.
-  Seems strange, last checked they were identical.
+* Seems strange, last checked they were identical.
   Is it a btl problem, or an osc/rdma problem?
   Someone with portals could check to see if they see a
   similar issue. However, no available systems currently.
