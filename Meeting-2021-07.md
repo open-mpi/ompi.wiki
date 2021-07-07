@@ -13,6 +13,7 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
 1. Geoff Paulsen (IBM)
 2. Josh Hursey (IBM)
 1. Jeff Squyres (Cisco)
+1. Michael Heinz, Brendan Cunningham (Cornelis)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
