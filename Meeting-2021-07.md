@@ -12,8 +12,9 @@ The meeting will be determined by most availability.  See https://doodle.com/pol
 Please put your name down here if you plan to attend.  All rumors of snacks were greatly exaggerated.
 1. Geoff Paulsen (IBM)
 2. Josh Hursey (IBM)
-1. Jeff Squyres (Cisco)
-1. Michael Heinz, Brendan Cunningham (Cornelis)
+3. Jeff Squyres (Cisco)
+4. Michael Heinz, Brendan Cunningham (Cornelis)
+5. Raghu Raja (Enfabrica)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
