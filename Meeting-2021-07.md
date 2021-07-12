@@ -15,6 +15,7 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
 3. Jeff Squyres (Cisco)
 4. Michael Heinz, Brendan Cunningham (Cornelis)
 5. Raghu Raja (Enfabrica)
+6. Howard Pritchard (LANL)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
@@ -23,3 +24,4 @@ Please add Agenda items we need to discuss here.
 * Uniform application of OFI and UCX component selection mechanisms
     * What is the strategy that should be used for OFI and UCX components?
     * E.g., https://github.com/open-mpi/ompi/issues/9123
+* PMIx Event handling - which events do we want to handle?
