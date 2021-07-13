@@ -11,7 +11,7 @@ Meeting dates:
   * 3-5pm US Eastern time.
   * 8-10pm GMT
 * Thursday, July 29, 2021
-  * 8-10am US Eastern
+  * 8-10am US Pacific
   * 11am-1pm US Eastern
   * 4-6pm GMT
 
