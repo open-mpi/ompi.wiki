@@ -4,8 +4,22 @@
 
 The meeting will be determined by most availability.  See https://doodle.com/poll/rd7szze3agmyq4m5?utm_source=poll&utm_medium=link
 
+Meeting dates:
+
+* Thursday, July 22, 2021
+  * 12-2pm US Pacific time.
+  * 3-5pm US Eastern time.
+  * 8-10pm GMT
+* Thursday, July 29, 2021
+  * 8-10am US Eastern
+  * 11am-1pm US Eastern
+  * 4-6pm GMT
+
 # Webex information
 
+[This is a link to a non-public repo for the Webex info](https://github.com/open-mpi/ompi-tests/wiki/Webex-info) (posting Webex links publicly just invites spam; sorry folks).
+
+If you do not have access to the non-public repo, please email Jeff Squyres to get the Webex info.
 
 # Attendance
 
