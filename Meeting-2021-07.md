@@ -43,4 +43,4 @@ Please add Agenda items we need to discuss here.
     * E.g., https://github.com/open-mpi/ompi/issues/9123
 * [Jeff] Per discussion on https://github.com/open-mpi/ompi/issues/9123, we should resurrect the topic of simplifying network selection for users.
     * @jsquyres + @jjhursey should resurrect their proposal from 1.5 years ago and see if there's any useful ideas in there that can be combined with the current discussion.
-* 
+* [no particular owner] Plans for better support for GPU offload - do we have any?  How important is this to our users?
