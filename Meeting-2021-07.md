@@ -36,7 +36,7 @@ Please add Agenda items we need to discuss here.
 
 * [Owner?] MPI 4.0 Compliance
 * [Howard] PMIx Event handling - which events do we want to handle?
-  * Don't have a default error handler (blocker) - Could have hung procs
+  * Don't have a default error handler (blocker) - Could have hung procs.  Actually in the Sessions PR https://github.com/open-mpi/ompi/pull/9097 we do have a default error handler.
   * Places we could do better (instead of tearing down the job) - ASPIRE
 * [Owner?] Uniform application of OFI and UCX component selection mechanisms
     * What is the strategy that should be used for OFI and UCX components?
