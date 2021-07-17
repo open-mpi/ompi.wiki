@@ -30,6 +30,7 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
 4. Michael Heinz, Brendan Cunningham (Cornelis)
 5. Raghu Raja (Enfabrica)
 6. Howard Pritchard (LANL)
+7. Ralph Castain (Nanook) (partial attendance)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
