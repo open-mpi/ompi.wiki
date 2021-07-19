@@ -31,6 +31,7 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
 5. Raghu Raja (Enfabrica)
 6. Howard Pritchard (LANL)
 7. Ralph Castain (Nanook) (partial attendance)
+8. Austen Lauria (IBM)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
