@@ -33,6 +33,7 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
 7. Ralph Castain (Nanook) (partial attendance)
 8. Austen Lauria (IBM)
 9. William Zhang (AWS)
+10. Brian Barrett (AWS, July 22 only)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
