@@ -38,7 +38,33 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
 # Agenda items
 Please add Agenda items we need to discuss here.
 
-* [Owner?] MPI 4.0 Compliance
+* [Owner?] MPI 4.0 Compliance.
+  * MPI-4 stuff we already have (either partially or completely - from the MPI-4.0 doc changelog):
+    * 7: Persistent collectives
+    * 24: Sessions https://github.com/open-mpi/ompi/pull/9097
+  * MPI-4 stuff no one is working on yet (from the MPI-4.0 doc changelog):
+    * 3: Embiggened bindings
+    * 4: error handling (is this all done by the recent UT/FT work?)
+    * 6: MPI_ISENDRECV and MPI_ISENDRECV_REPLACE
+    * 9: Partitioned communication
+    * 10+11: MPI_COMM_TYPE_HW_[UN]GUIDED
+    * 12: Update COMM_[I]DUP w.r.t. info propagation
+    * 13: MPI_COMM_IDUP_WITH_INFO
+    * 15: new info hints
+    * 16: updated semantics of MPI_*_[GET|SET]_INFO
+    * 17: update MPI_DIMS_CREATE (this might be done?)
+    * 18: alignment requirements for windows
+    * 21: MPI_ERR_PROC_ABORTED error class (was this added by UT/FT work?)
+    * 22: Add MPI_INFO_GET_STRING
+    * 23: Deprecate MPI_INFO_GET[_VALUELEN]
+    * 25: Add MPI_INFO_CREATE_ENV
+    * 26: Error reporting before INIT / after FINALIZE (was this added by UT/FT work?)
+    * 27: Updated error handling (was this done by UT/FT work?)
+    * 28: Updated semantics in MPI_WIN_ALLOCATE_SHARED
+    * 29: Audit F08 binding for MPI_STATUS_SET_CANCELED
+    * 30: Add MPI_T_* callbacks
+    * 32: Audit: have MPI_T functions return MPI_ERR_INVALID_INDEX instead of MPI_ERR_INVALID_ITEM
+    * 33: Deprecate MPI_SIZEOF
 * [Howard] PMIx Event handling - which events do we want to handle?
   * Don't have a default error handler (blocker) - Could have hung procs.  Actually in the Sessions PR https://github.com/open-mpi/ompi/pull/9097 we do have a default error handler.
   * Places we could do better (instead of tearing down the job) - ASPIRE
