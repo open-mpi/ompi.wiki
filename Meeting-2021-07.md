@@ -34,6 +34,7 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
 8. Austen Lauria (IBM)
 9. William Zhang (AWS)
 10. Brian Barrett (AWS, July 22 only)
+11. Nathan Hjelm (Google)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
