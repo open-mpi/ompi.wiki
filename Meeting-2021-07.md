@@ -75,7 +75,12 @@ Please add Agenda items we need to discuss here.
       * Somehow the Wrong thing is happening by default in a UCX-based cluster
     * Action: Let's review what the current OFI / UCX selection mechanisms are
     * @rhc54's proposal for fabric selection: https://github.com/open-mpi/ompi/issues/9123#issuecomment-877824063
-    * @jjhursey + @jsquyres proposal from 1+ year ago: `mpirun --net TYPE` where `TYPE` is defined in a text config file somewhere (i.e., customizable by the sysadmin), and basically gets transmorgaphied into a set of MCA params+values.
+    * @jjhursey + @jsquyres proposal from 1+ year ago: `mpirun --net TYPE` where `TYPE` is defined in a text config file somewhere (i.e., customizable by the sysadmin), and basically gets transmorgaphied into a set of MCA params+values.  E.g., `mpirun --net TCP` or `mpirun --net UCX-TCP` pulls the definition of those `TYPE`s from a config file containing:
+      ```
+      # Definitions for mpirun --net TYPE
+      UCX-TCP = -mca plm ucx -x UCX_.._TLS tcp
+      TCP = -mca plm ob1 -mca tcp,vader,self
+      ```
       * Could easily amend: use `--net` CLI option as the highest priority, and then take info from PMIx as fallback if user CLI option is not specified.
     * @bosilca's [thought that we should be using `*/mca/common/*` more](https://github.com/open-mpi/ompi/issues/9123#issuecomment-879045736) (e.g., have multiple components of the same network type share common functionality for selection)
 * [no particular owner] Plans for better support for GPU offload - do we have any?  How important is this to our users?
