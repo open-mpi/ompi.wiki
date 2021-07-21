@@ -84,3 +84,5 @@ Please add Agenda items we need to discuss here.
       * Could easily amend: use `--net` CLI option as the highest priority, and then take info from PMIx as fallback if user CLI option is not specified.
     * @bosilca's [thought that we should be using `*/mca/common/*` more](https://github.com/open-mpi/ompi/issues/9123#issuecomment-879045736) (e.g., have multiple components of the same network type share common functionality for selection)
 * [no particular owner] Plans for better support for GPU offload - do we have any?  How important is this to our users?
+* [Josh] MPIR-Shim CI testing
+  * [https://github.com/openpmix/pmix-tests/pull/101](https://github.com/openpmix/pmix-tests/pull/101)
