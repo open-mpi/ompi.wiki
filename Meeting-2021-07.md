@@ -71,6 +71,11 @@ Please add Agenda items we need to discuss here.
 * [Owner?] Uniform application of OFI and UCX component selection mechanisms
     * What is the strategy that should be used for OFI and UCX components?
     * E.g., https://github.com/open-mpi/ompi/issues/9123
-* [Jeff] Per discussion on https://github.com/open-mpi/ompi/issues/9123, we should resurrect the topic of simplifying network selection for users.
-    * @jsquyres + @jjhursey should resurrect their proposal from 1.5 years ago and see if there's any useful ideas in there that can be combined with the current discussion.
+      * Summary: User builds a "universal" Open MPI to use across several different clusters, including support for both OFI and UCX.
+      * Somehow the Wrong thing is happening by default in a UCX-based cluster
+    * Action: Let's review what the current OFI / UCX selection mechanisms are
+    * @rhc54's proposal for fabric selection: https://github.com/open-mpi/ompi/issues/9123#issuecomment-877824063
+    * @jjhursey + @jsquyres proposal from 1+ year ago: `mpirun --net TYPE` where `TYPE` is defined in a text config file somewhere (i.e., customizable by the sysadmin), and basically gets transmorgaphied into a set of MCA params+values.
+      * Could easily amend: use `--net` CLI option as the highest priority, and then take info from PMIx as fallback if user CLI option is not specified.
+    * @bosilca's [thought that we should be using `*/mca/common/*` more](https://github.com/open-mpi/ompi/issues/9123#issuecomment-879045736) (e.g., have multiple components of the same network type share common functionality for selection)
 * [no particular owner] Plans for better support for GPU offload - do we have any?  How important is this to our users?
