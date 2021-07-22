@@ -35,6 +35,7 @@ Please put your name down here if you plan to attend.  All rumors of snacks were
 9. William Zhang (AWS)
 10. Brian Barrett (AWS, July 22 only)
 11. Nathan Hjelm (Google)
+12. Todd Kordenbrock (HPE/SNL)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
