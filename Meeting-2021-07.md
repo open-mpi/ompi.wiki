@@ -87,3 +87,5 @@ Please add Agenda items we need to discuss here.
 * [no particular owner] Plans for better support for GPU offload - do we have any?  How important is this to our users?
 * [Josh] MPIR-Shim CI testing
   * [https://github.com/openpmix/pmix-tests/pull/101](https://github.com/openpmix/pmix-tests/pull/101)
+* [Ralph] Overhaul "mpirun --help"
+  * Follow the Hydra model of a high-level help and then help/option (i.e., "mpirun --map-by --help"
