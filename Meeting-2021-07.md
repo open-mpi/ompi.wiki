@@ -84,6 +84,7 @@ Please add Agenda items we need to discuss here.
       ```
       * Could easily amend: use `--net` CLI option as the highest priority, and then take info from PMIx as fallback if user CLI option is not specified.
     * @bosilca's [thought that we should be using `*/mca/common/*` more](https://github.com/open-mpi/ompi/issues/9123#issuecomment-879045736) (e.g., have multiple components of the same network type share common functionality for selection)
+    * @rhc54: Word of caution. This agenda item conflates two issues - the default selection of what should happen and the user-facing method of informing OMPI on what to do. We should resolve the default selection problem first and separately as this is what is causing the current problems. Default selection *must* work correctly whether you use "mpirun" or "srun" or "prun" (with a PRRTE DVM), and it *should* work correctly out-of-the-box without anyone (user or sysadmin) providing parameters.
 * [no particular owner] Plans for better support for GPU offload - do we have any?  How important is this to our users?
 * [Josh] MPIR-Shim CI testing
   * [https://github.com/openpmix/pmix-tests/pull/101](https://github.com/openpmix/pmix-tests/pull/101)
