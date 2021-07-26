@@ -126,7 +126,7 @@ Please add Agenda items we need to discuss here.
 
     * @bosilca's [thought that we should be using `*/mca/common/*` more](https://github.com/open-mpi/ompi/issues/9123#issuecomment-879045736) (e.g., have multiple components of the same network type share common functionality for selection)
     * @rhc54: Word of caution. This agenda item conflates two issues - the default selection of what should happen and the user-facing method of informing OMPI on what to do. We should resolve the default selection problem first and separately as this is what is causing the current problems. Default selection *must* work correctly whether you use "mpirun" or "srun" or "prun" (with a PRRTE DVM), and it *should* work correctly out-of-the-box without anyone (user or sysadmin) providing parameters.
-    * A customer is trying to build a "full featured" Open-MPI with both libfabric and UCX support.
+    * A customer is trying to build a "full featured" Open MPI with both libfabric and UCX support.
       * Trying to use UCX, but something in libfabric segved.
       * Defaults or user or priorities were all designed around the concept of "one and only one right answer".  Wasn't any ambiguity, but that environment has changed.
       * libfabric and UCX are both marching towards having a superset of networks they support.
@@ -215,7 +215,7 @@ Please add Agenda items we need to discuss here.
 * [Ralph] Overhaul "mpirun --help"
   * Follow the Hydra model of a high-level help and then help/option (i.e., "mpirun --map-by --help"
 
-* [Brian] OpenMPI ABI stability
+* [Brian] Open MPI ABI stability
   * Our lack of a stable ABI across versions is very problematic for customers.
   * Customers who are still stuck on Open MPI 1.10.
   * If we go this route, the miriade of sublibraries 
@@ -250,4 +250,28 @@ Please add Agenda items we need to discuss here.
     * BUILD project also referenced.
     * Also an issue because some container archetectures are trying to pull MPI from outside of the container.
 
+  * **NOTES FROM AFTER THE MEETING**:
+    * Brian + Jeff met to discuss ABI issues.
+    * We verified that since Open MPI v4.0.x, `mpicc` and friends just
+      do `-lmpi` (and Fortran libraries).  Meaning: they do *not*
+      specifically `-lopen-pal`.
+      * `ldd` of an MPI app executable will somewhat-confusingly show
+        you `libopen-pal`, but that's because `ldd` chases down the
+        recursion.
+    * Hence, we think that ABI actually isn't an issue for v5.0 and beyond.
+    * Specifically, Brian did some testing.  We think we're ok with
+      OPAL ABI versioning issues, at least on modern linux.  Brian
+      tried Amazon Linux 2, RHEL 8, SLES 15, and Ubuntu 20.04, and all
+      passed this test:
+      * Build Open MPI master (c:r:a == 0:0:0 for all libraries) and
+        install
+      * Build MPI application against installation
+      * Bump Open PAL's c:r:a to 1:0:0 and rebuild / install
+      * Run mpi application built against original libmpi against new
+        libmpi, verify it runs
 
+    * As expected, `ldd` caught the change in library version number
+      after the c:r:a change, so the right things happened.
+    * Bottom line: I think we're ok with our current situation; no
+      need to try and do the one big library thing (e.g., for v5.0.0),
+      at least not right now.
