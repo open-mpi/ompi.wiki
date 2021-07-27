@@ -256,7 +256,7 @@ Using the framework
       [source: trunk/orte/runtime/orte_finalize.c](https://github.com/jsquyres/ompi-test/blob/master/trunk/orte/runtime/orte_finalize.c)
     * [source: trunk/ompi/runtime/ompi_mpi_init.c](https://github.com/jsquyres/ompi-test/blob/master/trunk/ompi/runtime/ompi_mpi_init.c),
       [source: trunk/ompi/runtime/ompi_mpi_finalize.c](https://github.com/jsquyres/ompi-test/blob/master/trunk/ompi/runtime/ompi_mpi_finalize.c)
- 1. Finally, you need to tell ompi_info (and possibly orte_info) about
+ 1. Finally, you need to tell ompi_info about
     your framework.  Work is in progress to make this automatic, but
     for now, you need to hand-edit the ompi_info source code as
     follows (all in the [source: trunk/ompi/tools/ompi_info](https://github.com/jsquyres/ompi-test/blob/master/trunk/ompi/tools/ompi_info)
@@ -277,5 +277,14 @@ Using the framework
       ompi_info_close_components(), add call to <project>_foo_close().
       Be sure to obey framework close order dependencies (it should
       typically be the opposite order of open).
- 1. If you are adding a framework in ORTE or OPAL, repeat
-    essentially the same steps as above in orte_info.
+
+Making MCA parameters work from the command line
+-----
+OMPI's master branch relies on the [PMIx Reference RunTime Environment](https://github.com/openpmix/prrte) or "PRRTE" project for its
+"mpirun" launcher program. The PRRTE command line accepts MCA parameters in two forms:
+
+* project-specific params. There are three projects (PMIx, PRRTE, and OMPI) active within an OMPI job, and each of them utilize the MCA infrastructure. You can specify that a particular param targets a given project by using the corresponding cmd line option. For example, PMIx params can be indicated with the "--pmixmca foo bar" syntax, while PRRTE params would utilize the "--prtemca foo bar" syntax. Likewise, OMPI params are indicated by the "--omca foo bar" option.
+
+* generic params. If the generic "--mca foo bar" syntax is used, then PRRTE will attempt to "do the right thing" by looking up the "foo" framework in its project-specific components that parse the cmd line. This is done on a per-framework basis - i.e., PRRTE will look for the "foo" framework in a lookup table in each project's component, and associate the param with the project where that framework entry is found.
+
+It is therefore important that you "register" your framework with PRRTE so that generic param references can be identified and properly supported. This is done by adding the framework name to the [schizo/ompi component](https://github.com/openpmix/prrte/blob/master/src/mca/schizo/ompi/schizo_ompi.c) - you'll find the existing frameworks already in the table, so simply adding an entry for your new framework is all that is required.
