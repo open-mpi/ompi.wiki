@@ -15,37 +15,39 @@ Meeting dates:
   * 11am-1pm US Eastern
   * 4-6pm GMT
 
-# Webex information
-
-[This is a link to a non-public repo for the Webex info](https://github.com/open-mpi/ompi-tests/wiki/Webex-info) (posting Webex links publicly just invites spam; sorry folks).
-
-If you do not have access to the non-public repo, please email Jeff Squyres to get the Webex info.
-
 # Attendance
 
-Please put your name down here if you plan to attend.  All rumors of snacks were greatly exaggerated.
-1. Geoff Paulsen (IBM)
-2. Josh Hursey (IBM)
-3. Jeff Squyres (Cisco)
-4. Michael Heinz, Brendan Cunningham (Cornelis)
-5. Raghu Raja (Enfabrica)
-6. Howard Pritchard (LANL)
-7. Ralph Castain (Nanook) (partial attendance)
-8. Austen Lauria (IBM)
-9. William Zhang (AWS)
-10. Brian Barrett (AWS, July 22 only)
-11. Nathan Hjelm (Google)
-12. Todd Kordenbrock (HPE/SNL)
-13. Thomas Naughton (ORNL)
+Austen Lauria (IBM)
+Brendan Cunningham (Cornelis)
+Brian Barrett (AWS, July 22 only)
+Gengbin Zheng (Intel)
+Geoff Paulsen (IBM)
+Howard Pritchard (LANL)
+Jeff Squyres (Cisco)
+Josh Hursey (IBM)
+Michael Heinz
+Michael Heinz (Cornelis)
+Nathan Hjelm (Google, July 22 only)
+Nysal (IBM)
+Raghu Raja (Enfabrica)
+Ralph Castain (Nanook) (July 22 only)
+Samuel Gutierrez (LANL)
+Srirpaul
+Thomas Naughton (ORNL)
+Todd Kordenbrock (HPE/SNL)
+William Zhang (AWS, July 22 only?)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
 
-* [Owner?] MPI 4.0 Compliance.
+* MPI 4.0 Compliance.
   * MPI-4 stuff we already have (either partially or completely - from the MPI-4.0 doc changelog):
     * 7: Persistent collectives
+       * Have Giles Draft PR 9065
+         * [Geoff will take a look]
        * Fujitsu did this in MPIX_ and has been moved to MPI_ on master
        * [ACTION: Geoff go ensure on v5.0.x]
+         * [Done] Yes, All made it to v5.0.x branch
     * 24: Sessions https://github.com/open-mpi/ompi/pull/9097
        * Status: Howard is planning to squash many of the commits down (especially newest ones)
        * Has been making progress in hpc/ompi fork
@@ -60,28 +62,65 @@ Please add Agenda items we need to discuss here.
       * Howard has been testing.  Found some issues and fixed.
 
   * MPI-4 stuff no one is working on yet (from the MPI-4.0 doc changelog):
-    * 3: Embiggened bindings
+    * This is a list of changes from the MPI-4.0 standard doc that would need code-changes.  This is what Jeff thought might need changes
+    * Using MPI-4.0 Tag on github issues
+    * Some PRs have already gone in.
+
+    * 3: Embiggened bindings [Issue 9194]
+      * Good beginner project, since almost all bindings.
+      * Extra bonus points, can use MPI forum pythonization effort work.
+      * MPICH did this.
+        * They scraped python code themselves a year ago
+        * But at MPI Forum level, they're generating python code to dump JSON, and we can just USE this.
     * 4: error handling (is this all done by the recent UT/FT work?)
-    * 6: MPI_ISENDRECV and MPI_ISENDRECV_REPLACE
+    * 6: MPI_ISENDRECV and MPI_ISENDRECV_REPLACE [Issue 9193]
     * 9: Partitioned communication
+      * PR 8641 - Got merged in this summer.  Is it complete?
+        * YES in terms of MPI 4.0
+      * There were some changes late in MPI-4.0 standard, Howard is pinging on PR if this covers that.
+      * Also progress changes that came out of this.
+        * Whenever user dips into MPI, it's correct to expect progress to occur???
+        * Maybe it's parive function - see text there.
+        * Any call into MPI library, (ex: MPI_Info_set) should now cause progress.
+        * There's now an implication of progress - came out of discussion.
     * 10+11: MPI_COMM_TYPE_HW_[UN]GUIDED
+      * Nothing yet.  Anyone working on a prototype? Didn't they have a prototype written on top of MPI ?
+      * Jeff will ping author, Howard will open an issue
     * 12: Update COMM_[I]DUP w.r.t. info propagation
-    * 13: MPI_COMM_IDUP_WITH_INFO
+      * Someone needs to check
     * 15: new info hints
-    * 16: updated semantics of MPI_*_[GET|SET]_INFO
+      * If search for MPI-4.0 tag, and closed.  You'll see code for this
+      * Might still need some work to propagate to network backends.
+        * OFI can take advantage of these hints.
+    * 16: updated semantics of `MPI_*_[GET|SET]_INFO` [Issue 9192]
+    * 13: MPI_COMM_IDUP_WITH_INFO
+      * Someone needs to check
+    * 15: new info hints
+      * If search for MPI-4.0 tag, and closed.  You'll see code for this
+      * Might still need some work to propagate to network backends.
+        * OFI can take advantage of these hints.
+    * 16: updated semantics of `MPI_*_[GET|SET]_INFO` [Issue 9192]
+      * Opal info layer we may support, just need to get into MPI layer
     * 17: update MPI_DIMS_CREATE (this might be done?)
     * 18: alignment requirements for windows
     * 21: MPI_ERR_PROC_ABORTED error class (was this added by UT/FT work?)
-    * 22: Add MPI_INFO_GET_STRING
-    * 23: Deprecate MPI_INFO_GET[_VALUELEN]
-    * 25: Add MPI_INFO_CREATE_ENV
+    * 22: Add MPI_INFO_GET_STRING [Issue 9192]
+    * 23: Deprecate `MPI_INFO_GET[_VALUELEN]` [Issue 9192]
+    * 25: Add MPI_INFO_CREATE_ENV [Issue 9192]
     * 26: Error reporting before INIT / after FINALIZE (was this added by UT/FT work?)
     * 27: Updated error handling (was this done by UT/FT work?)
     * 28: Updated semantics in MPI_WIN_ALLOCATE_SHARED
     * 29: Audit F08 binding for MPI_STATUS_SET_CANCELED
+      * We should be good for this.  By looking at .h.in code.
     * 30: Add MPI_T_* callbacks
+      * A large PR 8057 that's still waiting on reviews.
+      * Has conflicts, needs rebasing as well.
     * 32: Audit: have MPI_T functions return MPI_ERR_INVALID_INDEX instead of MPI_ERR_INVALID_ITEM
     * 33: Deprecate MPI_SIZEOF
+      * Is there a Fortran pragma to mark something as deprecated?
+      * Would we be happy if it only worked for certain compilers?
+        * Yes.
+    * We can NOW use projects to manage issues.
 
 * [Howard] PMIx Event handling - which events do we want to handle?
   * Don't have a default error handler (blocker) - Could have hung procs.  Actually in the Sessions PR https://github.com/open-mpi/ompi/pull/9097 we do have a default error handler.
@@ -207,13 +246,83 @@ Please add Agenda items we need to discuss here.
        * How does Opal decide provider selection, how does it know if it needs tag matching or not.
        * In many ways this is worse with OPAL/MPI split.
     * VendorID (is the pci device id) is the same for Mellanox RoCE vs RDMA cards.
+    * Update - Jeff and Ralph have discussed for 2 hours, and have a few half-baked ideas, they'll bring back to community "soon"
 
+* July 29 [Josh] MPIR-Shim CI testing
+  * No MPIR support in Open MPI v5.0.x
+  * So, MPIR provides MPIR for tools, and converts to PMIx Tools interface
+  * [https://github.com/openpmix/pmix-tests/pull/101](https://github.com/openpmix/pmix-tests/pull/101)
+  * SHIM also has it's own CI if anyone makes changes to SHIM
+  * CI has been running well.  Part of CI for PMIx, so we'll know if this breaks.
+    * There are tests in pmix-tests in addition to ibm tests
+    * HUGE step up rather than waiting for customer to report that the tools are broken.
+    * Tests launch and attach cases.
+    * It's one of the existing ibm test cases, so will be included
+  * HOPE that we won't have to make more changes to SHIM (should be stable)
+    * But because PMIx Tools interface changes, might need SHIM changes. 
+  * Open MPI v5.0.0 docs need to document this well
+  * How to Integrate
+    * This is a seperate github repository in openpmix ORG
+    * User has to build it and user has to explicitly call it
+    * Now that Open MPI has it's own mpirun _COULD_ link it in.  Then if you just mpirun a.out the magic is "just there"
+      * Also have this standalone mode, where you mpirshim mpirun <blah>
+      * MPIR does not have a direct launch mechanism, only indirect mechanism
+      * What is we don't include it in Open MPI packaging, but include configure option --path-to-mpir-shim
+        * External dependency, Don't include the code at all.
+    * Practical side is that no tools that we know of use PMIx_Tools interface.
+    * Options:
+      1. Do nothing, and shim is a completely seperate thing
+      2. Do not bundle shim package, but we provide a configure option to search for it, and if found, link it into mpirun
+      3. We bundle the shim package, don't build it by default, on config flag build it into mpirun and command line stays the same
+      4. We bundle the shim package, and autobuild it and mpirun command line stays the same
+      * Is there an element of PMIx versioning that makes one of these better?
+        * This is a real problem, since Totalview did this, but pmix tools interface changed underneath it.
+        * This argues for NOT bundling it with Open MPI
+        * COULD make configury more complex.
+      * Leaning towards number 2, providing that the mpir shim is using a compatible PMIx library.
+        * Nice thing about this, is a step towards transparency, but without us taking on all of the due-diligence we'd want to do.
+        * We could add it to end of configure output, and show up in ompi_info output.
+      * Number 2 along with a good doc will go a long way.
+        * https://github.com/openpmix/mpir-to-pmix-guide
+    * Library interface is VERY simple, so might need to be enchanced.
+      * Few hours of work.
+      * HELP NEEDED for v5.0.0 !!!
+  * Who owns MPIR shim?
+    * openpmix is not interested in supporting a legacy interface.
+    * They are still willing to host the repo
+    * LICENSE?  - BSD similar to Open MPI and PMIx
+    * Does Open MPI want to own it?
+    * Good reasons not to host in Open MPI organization
+    * Those products who use it, should watch the mpir shim, and help with issues that come up.
+    * Could add mpir-shim testing to Open MPI CI (or MTT)
 
 * July 29 [no particular owner] Plans for better support for GPU offload - do we have any?  How important is this to our users?
-* [Josh] MPIR-Shim CI testing
-  * [https://github.com/openpmix/pmix-tests/pull/101](https://github.com/openpmix/pmix-tests/pull/101)
+  * Intel has been working on Intel GPU support in OFI MTL
+    * Has it mostly working for Contiguous buffers, except for some gpu buffer lookup caching mechanism.
+  * Some draft PR about this and abstract at the datatype level (This is using CUDA only)
+    * Look at converter code, and may be able to abstract that out.
+    * Intel [Gengbin Zheng] is intereated in this code, and abstracting this out to work for Intel GPU as well.
+  * Consider posting a patch, to solicit input.
+    * George Bosilica is primary owner, and would be good to get input from.
+  * It's unclear who is the OFI-MTL maintainers in Open MPI
+    * It's a collective effort.
+  * Schedule?
+    * What's v5.0 timeframe?  maybe fall?  Unsure
+    * CUDA support is only in OFI MTL, and crashes without PR 8822
+    * Could get aligned with CUDA support in MTL by fall, but not sure about BTL support.
+    * If BTL doesn't support it, does it fallback?  Yes, to a copy-mechnaism in OB1?
+    * Can provide OSU benchmark with GPU extention testing.
+
 * [Ralph] Overhaul "mpirun --help"
   * Follow the Hydra model of a high-level help and then help/option (i.e., "mpirun --map-by --help"
+  * Ralph not here July 29th to discuss further.
+  * More online docs would be great.
+  * A little more complex because of Prrte side of it.
+
+* Discussed MPI Language bindings
+  * https://arxiv.org/pdf/2107.10566.pdf
+  * MPI Forum has a language bindings working group.
+  * Pythonization of the MPI Forum document can enable this.
 
 * [Brian] Open MPI ABI stability
   * Our lack of a stable ABI across versions is very problematic for customers.
@@ -275,3 +384,35 @@ Please add Agenda items we need to discuss here.
     * Bottom line: I think we're ok with our current situation; no
       need to try and do the one big library thing (e.g., for v5.0.0),
       at least not right now.
+
+  * From July 29
+    * How to TEST this?
+    * Some tests to compile with version X and run with version Y
+    * Also some tests to dump sizeof external MPI structures and compare.
+    * Goal initially should be not to break the ABI.
+    * Don't need to have them be CALLED, just need to have the runtime linker to resolve the symbols.
+    * Could auto-generate this test from the Language bindings.
+      * For C, mpif.h, use mpi, and mpiF08
+      * Geoff to write up the issue.  Good test for New to MPI
+      * NEED THIS.
+    * Open MPI v5.0 will have one set of MPI APIs
+      * Lets say that in v5.1 we add some more MPI 4.0 stuff
+      * So would need to be able to exclude these from ABI.
+      * But will want to check this new stuff in future.
+      * To be solved in future.
+    * It's going to be very hard to promice much for Fortran Modulefiles
+      * This is because Fortran compilers often change the format of
+        their modulefiles, which are compiler version depend?nt
+      * We should be very careful to test Fortran Modfiles
+        with exact Fortran compiler version.
+    * Nysal posted this to chat:
+      * glibc uses this https://lvc.github.io/abi-compliance-checker/
+      * This Looks pretty great.  Might prevent us needing to write
+        This test with calls to every MPI function, and allocate
+        every type of struct.
+      * This supports just C / C++, so might still need to cover
+        Fortran with some tests.
+    * We've been talking about this around Open MPI ABI, but this
+      Might come up to the MPI Forum, and it would be either our
+      API or MPICH's.
+      * What would we do?  Might be a massive change to our source base
