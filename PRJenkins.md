@@ -113,3 +113,6 @@ bot:ibm:scale:42:test
    - Minmum: `0` nodes (disabled)
      - Special Value of `0` to disable scale testing
    - Maximum: `160` nodes
+
+### Link to our sister project openpmix's CI triggers
+* openpmix also maintains [a list of their CI triggers](https://github.com/openpmix/openpmix/wiki/CI-Bots-Information-Page#ibm-ci-triggers)
