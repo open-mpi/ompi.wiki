@@ -8,6 +8,7 @@ Weekly Telcons in 2021
 
 Weekly Telcon Meeting Minutes (2021)
 ====================================
+* [[WeeklyTelcon_20210928]]
 * [[WeeklyTelcon_20210921]]
 * [[WeeklyTelcon_20210914]]
 * [[WeeklyTelcon_20210907]]
