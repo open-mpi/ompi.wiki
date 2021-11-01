@@ -15,7 +15,7 @@ Note that the Open MPI community CI testing is split across three pools:
 Add one of these commands to a new comment on the PR. Testing should be retriggered shortly (some sites have a few minute delay in polling).
 
  * All Jenkins CI tests: `bot:retest`
- * All Azure Pipeline CI tests: `/azp run`
+ * All Azure Pipeline CI tests: `/azp run` (Including Mellanox)
  * Git commit checker can be re-triggered in a few ways:
    * Edit the PR description (even just putting in an additional newline will work), or:
    * Click the "Actions" tab on the PR, and click the "Re-run jobs" button on the right-hand side of the page
