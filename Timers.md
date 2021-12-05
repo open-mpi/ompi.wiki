@@ -99,7 +99,7 @@ Software-managed timers may be affected by a system time correction, like one by
 
 The `clock_gettime` function returns the current time and the `clock_getres` returns the resolution (precision). The first argument `clock_id` is used to select a type of a clock. For example, `CLOCK_REALTIME` represents the clock measuring real time for the system since the Epoch. This clock is affected by discontinuous jumps in the system time. `CLOCK_MONOTONIC` represents the monotonic clock for the system since an unspecified point in the past. This clock is not affected by discontinuous jumps in the system time.
 
-The `clock_gettime` and the `clock_getres` functions are defined in POSIX.1-2001 and later. [OS X has problem with `clock_gettime`?](https://github.com/open-mpi/ompi/pull/3184#issuecomment-287052427)
+The `clock_gettime` and the `clock_getres` functions are defined in POSIX.1-2001 and later. [OS X has problem with `clock_gettime`?](https://github.com/open-mpi/ompi/pull/3184#issuecomment-287052427) Amended in Dec 2021: macOS `CLOCK_MONOTONIC` can actually go backwards; see https://github.com/mobile-shell/mosh/pull/1124, for example (and the corresponding darwin implementation of `clock_gettime()`, which confirms the discussion that `CLOCK_MONOTONTIC` can go backwards on macOS, but `CLOCK_MONOTONIC_RAW` will not](https://opensource.apple.com/source/Libc/Libc-1353.41.1/gen/clock_gettime.c.auto.html).
 
 Some OSes implement these functions as system calls and therefore they are high overhead. GNU/Linux implements these functions using vDSO on some architectures to avoid the overhead.
 
