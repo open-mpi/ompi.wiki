@@ -1,0 +1,11 @@
+Weekly Telcons in 2022
+==============================
+* [[Weekly Telcon Template|WeeklyTelconTemplate]]
+
+1. Taking the Minutes right in the same wiki page as the Agenda.
+   * Send out Agenda URL and WebEx info to devel-core the day before the meeting.
+1. If Anyone outside of devel-core would like to attend, please contact Jeff Squyres.
+
+Weekly Telcon Meeting Minutes (2022)
+====================================
+* [[WeeklyTelcon_20220104]]

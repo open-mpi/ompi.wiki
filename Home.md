@@ -57,6 +57,7 @@ Generic Git information:
 * [[Accessing the HWLOC topology tree from inside the MPI/OPAL layers|Accessing-the-HWLOC-topology-tree]]
 
 ## Weekly Telecon Agendas / Meetings
+* [[Weekly Telecons - 2022|WeeklyTelcon-2022]]
 * [[Weekly Telecons - 2021|WeeklyTelcon-2021]]
 * [[Weekly Telecons - 2020|WeeklyTelcon-2020]]
 * [[Weekly Telecons - 2019|WeeklyTelcon-2019]]
