@@ -26,4 +26,5 @@ Please add Agenda items we need to discuss here.
     - This can get quite large if `count x datatype` and be challenging to support internally.
   * Do we need to check the payload against the supported payload limit and error out early?
   * Big Count Collective Test Suite: [link](https://github.com/open-mpi/ompi-tests-public/pull/15)
-* ...
+* GPU support
+  * there was some discussion on the mailing list whether we need to abstract out GPU support into a separate framework and have CUDA/ROCm/OneAPI etc. be just components in that framework. 
