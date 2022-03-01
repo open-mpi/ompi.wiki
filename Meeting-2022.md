@@ -1,0 +1,29 @@
+# Open MPI Developer's TBD 2022 Virtual Meeting
+
+The meeting will be determined by most availability.
+
+Meeting dates:
+
+* TBD
+
+# Webex information
+
+[This is a link to a non-public repo for the Webex info](https://github.com/open-mpi/ompi-tests/wiki/Webex-info) (posting Webex links publicly just invites spam; sorry folks).
+
+If you do not have access to the non-public repo, please email Jeff Squyres to get the Webex info.
+
+# Attendance
+
+Please put your name down here if you plan to attend.  All rumors of snacks were greatly exaggerated.
+1. ...
+
+# Agenda items
+Please add Agenda items we need to discuss here.
+
+* Big Payload operations
+  * What should we set `MPI_Count` to?
+  * What is the maximum payload we claim to support in Open MPI for collectives (and other MPI operations)
+    - This can get quite large if `count x datatype` and be challenging to support internally.
+  * Do we need to check the payload against the supported payload limit and error out early?
+  * Big Count Collective Test Suite: [link](https://github.com/open-mpi/ompi-tests-public/pull/15)
+* ...
