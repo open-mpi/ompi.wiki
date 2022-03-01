@@ -67,6 +67,7 @@ Generic Git information:
 * [[Weekly Telecons - 2015|WeeklyTelcon-2015]]
 
 ## Engineering / developer meetings
+* [[2022 Developer Meeting|https://github.com/open-mpi/ompi/wiki/Meeting-2022]] (Date TBD)
 * [[July 2021 Developer Meeting|https://github.com/open-mpi/ompi/wiki/Meeting-2021-07]]
   * [[Meeting Minutes|Meeting-2021-07_Minutes]]
 * [[Week of 10 Aug, 2020, Webex/Virtual|Meeting-2020-08]]
