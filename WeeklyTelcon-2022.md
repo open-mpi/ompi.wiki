@@ -16,3 +16,4 @@ Weekly Telcon Meeting Minutes (2022)
 * [[WeeklyTelcon_20220201]]
 * [[WeeklyTelcon_20220208]]
 * [[WeeklyTelcon_20220215]]
+* [[WeeklyTelcon_20220222]]
