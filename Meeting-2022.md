@@ -28,3 +28,4 @@ Please add Agenda items we need to discuss here.
   * Big Count Collective Test Suite: [link](https://github.com/open-mpi/ompi-tests-public/pull/15)
 * GPU support
   * there was some discussion on the mailing list whether we need to abstract out GPU support into a separate framework and have CUDA/ROCm/OneAPI etc. be just components in that framework. 
+* Need RMs for v5.1.x
