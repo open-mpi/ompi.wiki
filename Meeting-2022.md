@@ -28,6 +28,15 @@ Please add Agenda items we need to discuss here.
   * Big Count Collective Test Suite: [link](https://github.com/open-mpi/ompi-tests-public/pull/15)
   * Bug reports:
     - [coll/adapt](https://github.com/open-mpi/ompi/issues/10186)
+    - [coll/han](https://github.com/open-mpi/ompi/issues/10187)
+  * Fixes already in place:
+    - `coll/libnbc`:
+      - https://github.com/open-mpi/ompi/pull/9606 
+      - https://github.com/open-mpi/ompi/pull/9616
+    - `coll/inter`:
+      - https://github.com/open-mpi/ompi/pull/9942
+    - `coll/basic`:
+      - https://github.com/open-mpi/ompi/pull/9956
 * GPU support
   * there was some discussion on the mailing list whether we need to abstract out GPU support into a separate framework and have CUDA/ROCm/OneAPI etc. be just components in that framework. 
 * Need RMs for v5.1.x
