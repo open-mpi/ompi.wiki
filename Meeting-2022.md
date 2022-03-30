@@ -29,6 +29,7 @@ Please add Agenda items we need to discuss here.
   * Bug reports:
     - [coll/adapt](https://github.com/open-mpi/ompi/issues/10186)
     - [coll/han](https://github.com/open-mpi/ompi/issues/10187)
+    - [coll/tuned](https://github.com/open-mpi/ompi/issues/10190)
   * Fixes already in place:
     - `coll/libnbc`:
       - https://github.com/open-mpi/ompi/pull/9606 
