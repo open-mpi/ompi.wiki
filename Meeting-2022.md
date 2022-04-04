@@ -31,6 +31,7 @@ Please add Agenda items we need to discuss here.
     - [coll/han](https://github.com/open-mpi/ompi/issues/10187)
     - [coll/tuned](https://github.com/open-mpi/ompi/issues/10190)
     - [coll/ftagree](https://github.com/open-mpi/ompi/issues/10191)
+    - [coll/basic](https://github.com/open-mpi/ompi/issues/10214)
   * Fixes already in place:
     - `coll/libnbc`:
       - https://github.com/open-mpi/ompi/pull/9606 
