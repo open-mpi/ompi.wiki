@@ -27,11 +27,11 @@ Please add Agenda items we need to discuss here.
   * Do we need to check the payload against the supported payload limit and error out early?
   * Big Count Collective Test Suite: [link](https://github.com/open-mpi/ompi-tests-public/pull/15)
   * Bug reports:
-    - [coll/adapt](https://github.com/open-mpi/ompi/issues/10186)
-    - [coll/han](https://github.com/open-mpi/ompi/issues/10187)
-    - [coll/tuned](https://github.com/open-mpi/ompi/issues/10190)
+    - coll/basic [main](https://github.com/open-mpi/ompi/issues/10214) [v4.1](https://github.com/open-mpi/ompi/issues/10220)
+    - coll/adapt [main](https://github.com/open-mpi/ompi/issues/10186) [v4.1](https://github.com/open-mpi/ompi/issues/10221)
+    - coll/han [main](https://github.com/open-mpi/ompi/issues/10187) [v4.1](https://github.com/open-mpi/ompi/issues/10220)
+    - coll/tuned [main](https://github.com/open-mpi/ompi/issues/10190) [v4.1](https://github.com/open-mpi/ompi/issues/10220)
     - [coll/ftagree](https://github.com/open-mpi/ompi/issues/10191)
-    - [coll/basic](https://github.com/open-mpi/ompi/issues/10214)
   * Fixes already in place:
     - `coll/libnbc`:
       - https://github.com/open-mpi/ompi/pull/9606 
