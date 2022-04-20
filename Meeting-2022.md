@@ -42,4 +42,6 @@ Please add Agenda items we need to discuss here.
       - https://github.com/open-mpi/ompi/pull/9956
 * GPU support
   * there was some discussion on the mailing list whether we need to abstract out GPU support into a separate framework and have CUDA/ROCm/OneAPI etc. be just components in that framework. 
+* Fortran 2018 ISO_Fortran_binding.h support and implications
+  - https://github.com/open-mpi/ompi/pull/10302
 * Need RMs for v5.1.x
