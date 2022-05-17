@@ -1,4 +1,4 @@
-# Open MPI Weekly Telecon ---
+# Open MPI Weekly Telecon
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees (on Web-ex)
@@ -20,31 +20,23 @@
 ### not there today (I keep this for easy cut-n-paste for future notes)
 * Geoffrey Paulsen (IBM)
 * Brendan Cunningham (Cornelis Networks)
-* Hessam Mirsadeghi (UCX/nVidia)
-* Tommy Janjusic (nVidia)
+* Hessam Mirsadeghi (UCX/NVIDIA)
+* Tommy Janjusic (NVIDIA)
 * Akshay Venkatesh (NVIDIA)
-* Artem Polyakov (nVidia)
+* Artem Polyakov (NVIDIA)
 * Aurelien Bouteiller (UTK)
 * Brandon Yates (Intel)
 * Charles Shereda (LLNL)
 * Christoph Niethammer (HLRS)
-* Erik Zeiske
-* Geoffroy Vallee (ARM)
 * George Bosilca (UTK)
 * Harumi Kuno (HPE)
-* Joshua Ladd (nVidia)
-* Marisa Roman (Cornelius)
+* Joshua Ladd (NVIDIA)
+* Marisa Roman (Cornelius Networks)
 * Mark Allen (IBM)
-* Matias Cabral (Intel)
 * Michael Heinz (Cornelis Networks)
 * Nathan Hjelm (Google)
-* Noah Evans (Sandia)
-* Raghu Raja (AWS)
-* Ralph Castain (Intel)
 * Sam Gutierrez (LLNL)
-* Scott Breyer (Sandia?)
-* Shintaro iwasaki
-* Xin Zhao (nVidia)
+* Xin Zhao (NVIDIA)
 
 ---
 
