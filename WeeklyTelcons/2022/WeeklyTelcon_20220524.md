@@ -99,7 +99,9 @@
 Per last week's discussion, we have now decided what the minimum
 versions are for OMPI v5.0.x:
 
-* PMIx 4.0
+* PMIx 4.1
+  * We initially said 4.0, but later in the call (after most people
+    had dropped) this was updated to 4.1.
 * PRTE 2.1
 
 There is a pending PR to change our configury.
