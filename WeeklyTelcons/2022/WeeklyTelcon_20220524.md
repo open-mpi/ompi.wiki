@@ -42,6 +42,9 @@
 ## v4.1.x
 * 4.1.4
   * Will do today!
+    * Actually, after the call, we realized we forgot to merge a PR we
+      intended to be included in v4.1.x.  Will merge that and let MTT
+      run on it tonight.
   * We'll do 4.1.5 whenever is relevant
 * Open question about COMM_SPLIT_TYPE from user
   * George is investigating.  Could be a PMIx issue...?
