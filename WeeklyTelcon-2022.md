@@ -9,6 +9,7 @@ Weekly Telcons in 2022
 
 Weekly Telcon Meeting Minutes (2022)
 ====================================
+* [[WeeklyTelcon_20220621]]
 * [[WeeklyTelcon_20220614]]
 * [[WeeklyTelcon_20220607]]
 * [[WeeklyTelcon_20220531]]
