@@ -71,7 +71,6 @@ Add the following to a comment on the PR:
    - Triggers a parallel build with the following configurations:
      - GNU Compiler on 5 nodes (adjustable via `bot:ibm:nodes:#:test`)
      - XL Compiler on 3 nodes
-     - PGI Compiler on 3 nodes
  * `bot:ibm:nodes:#:test` : Increase the number of nodes used for GNU Compiler test
    - Must also specify `bot:ibm:retest`
    - Default: `5` nodes
