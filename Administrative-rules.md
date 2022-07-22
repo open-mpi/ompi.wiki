@@ -101,34 +101,20 @@ The Administrative Steering Committee has the right to assemble and authorize Te
 License
 =====
 
-Open MPI is distributed under the New BSD license, listed below.
-Note that the phrase "above copyright notice" in the license text
-refers to the current list of copyrights that appear above the
-license text in the [license](https://github.com/open-mpi/ompi/blob/master/LICENSE) file of the Open MPI main source code
-repository.
+Open MPI is distributed under the New BSD license.  Note that the
+phrase "above copyright notice" in the license text refers to the
+current list of copyrights that appear above the license text in the
+[license](https://github.com/open-mpi/ompi/blob/master/LICENSE) file
+of the Open MPI main source code repository.
 
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are
-met:
-
-  * Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
-  * Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer listed in this license in the documentation and/or other materials provided with the distribution.
-  * Neither the name of the copyright holders nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
-
-The copyright holders provide no reassurances that the source code provided does not infringe any patent, copyright, or any other intellectual property rights of third parties.  The copyright holders disclaim any liability to any recipient for claims brought against recipient by any third party for infringement of that parties intellectual property rights.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+[See this page](https://docs.open-mpi.org/en/main/license/index.html)
+for a full listing of copyrights and the full text of Open MPI's license.
 
 Contributor's Declaration
 ===
 
-Open MPI has adopted requirements based on the signed-off-by process as described in Section 11 of the Linux kernel document on [Submitting Patches](https://www.kernel.org/doc/html/latest/process/submitting-patches.html). Each proposed contribution to the Open MPI code base must include the text "Signed-off-by:" followed by the contributor's name and either email address or Github ID. This is a developer's certification that he or she has the right to submit the patch for inclusion into the project, and indicates agreement to the Developer's Certificate of Origin:
+All contributions to Open MPI must adhere to the Open MPI Contributors
+Declaration.
 
-"By making a contribution to this project, I certify that:
-
-   1.  The contribution was created in whole or in part by me and I have the right to submit it under the Open MPI open source [license](https://github.com/open-mpi/ompi/blob/master/LICENSE); or
-   1. The contribution is based upon previous work that, to the best of my knowledge, is covered under an appropriate open source license and I have the right under that license to submit that work with modifications, whether created in whole or in part by me, under the Open MPI open source [license](https://github.com/open-mpi/ompi/blob/master/LICENSE) (unless I am permitted to submit under a different license); or
-   1. The contribution was provided directly to me by some other person who certified (1) or (2) and I have not modified it.
-   1. I understand and agree that this project and the contribution are public and that a record of the contribution (including all personal information I submit with it, including my sign-off) is maintained indefinitely and may be redistributed consistent with this project and the open source license(s) involved."
-
-Proposed contributions failing to include the "Signed-off-by:" certification will _not_ be accepted into any Open MPI code repository. The community reserves the right to revert any commit inadvertently made without the required certification.
+[See this page](https://docs.open-mpi.org/en/main/contributing.html)
+for more details.
