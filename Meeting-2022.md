@@ -44,6 +44,9 @@ Please add Agenda items we need to discuss here.
   * there was some discussion on the mailing list whether we need to abstract out GPU support into a separate framework and have CUDA/ROCm/OneAPI etc. be just components in that framework. 
 * Fortran 2018 ISO_Fortran_binding.h support and implications
   - https://github.com/open-mpi/ompi/pull/10302
+* Review and revise the Open MPI Administrative rules
+  - See https://github.com/open-mpi/ompi/wiki/Administrative-rules
+  - For example, we haven't needed/used the Administrative Steering Committee in years
 * Need RMs for v5.1.x
 * Missing MPI 4.0 features [project](https://github.com/open-mpi/ompi/projects/2)
   - Large counts (Embiggenment) : https://github.com/mpi-forum/mpi-issues/issues/137
