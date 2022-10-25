@@ -2,34 +2,34 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees (on Web-ex)
-* Geoffrey Paulsen (IBM)
-* Jeff Squyres (Cisco)
 * Austen Lauria (IBM)
 * Brendan Cunningham (Cornelis Networks)
+* Brian Barrett (AWS)
 * Christoph Niethammer (HLRS)
+* David Bernhold (ORNL)
 * Edgar Gabriel (UoH)
-* Harumi Kuno (HPE)
-* Howard Pritchard (LANL)
-* Jan (Sandia)
-* Joseph Schuchart
-* Thomas Naughton (ORNL)
+* Geoffrey Paulsen (IBM)
+* Josh Fisher (Cornelis Networks)
 * Todd Kordenbrock (Sandia)
 * Tommy Janjusic (nVidia)
 * William Zhang (AWS)
 
+
 ### not there today (I keep this for easy cut-n-paste for future notes)
 * Akshay Venkatesh (NVIDIA)
-* Brian Barrett (AWS)
-* David Bernhold (ORNL)
-* Josh Fisher (Cornelis Networks)
 * Artem Polyakov (nVidia)
 * Aurelien Bouteiller (UTK)
 * Brandon Yates (Intel)
 * Charles Shereda (LLNL)
 * Erik Zeiske
 * George Bosilca (UTK)
+* Harumi Kuno (HPE)
 * Hessam Mirsadeghi (UCX/nVidia)
+* Howard Pritchard (LANL)
+* Jan (Sandia)
+* Jeff Squyres (Cisco)
 * Jingyin Tang
+* Joseph Schuchart
 * Josh Hursey (IBM)
 * Marisa Roman (Cornelius)
 * Mark Allen (IBM)
@@ -43,6 +43,7 @@
 * Sam Gutierrez (LLNL)10513
 * Scott Breyer (Sandia?)
 * Shintaro iwasaki
+* Thomas Naughton (ORNL)
 * Xin Zhao (nVidia)
 
 
