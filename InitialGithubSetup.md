@@ -55,7 +55,7 @@ Then:
 ```sh
 $ brew install hub
 ...
-
+```
 
 OPTIONAL: Installing `hub` On RHEL
 ----------------------------------
