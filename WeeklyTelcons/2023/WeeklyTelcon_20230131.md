@@ -2,9 +2,6 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees (on Web-ex)
-* Oops, didn't capture attendee list this week.
-
----
 * Geoffrey Paulsen (IBM)
 * Jeff Squyres (Cisco)
 * Brendan Cunningham (Cornelis Networks)
