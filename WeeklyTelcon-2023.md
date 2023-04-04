@@ -9,11 +9,11 @@ Weekly Telcons in 2023
 
 Weekly Telcon Meeting Minutes (2023)
 ====================================
-* [[WeeklyTelcon_20230321.md]]
-* [[WeeklyTelcon_20230307.md]]
-* [[WeeklyTelcon_20230221.md]]
-* [[WeeklyTelcon_20230214.md]]
-* [[WeeklyTelcon_20230207.md]]
-* [[WeeklyTelcon_20230131.md]]
-* [[WeeklyTelcon_20230124.md]]
-* [[WeeklyTelcon_20230110.md]]
+* [[WeeklyTelcon_20230321]]
+* [[WeeklyTelcon_20230307]]
+* [[WeeklyTelcon_20230221]]
+* [[WeeklyTelcon_20230214]]
+* [[WeeklyTelcon_20230207]]
+* [[WeeklyTelcon_20230131]]
+* [[WeeklyTelcon_20230124]]
+* [[WeeklyTelcon_20230110]]
