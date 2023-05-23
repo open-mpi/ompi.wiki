@@ -9,7 +9,6 @@
 * Thomas Naughton (ORNL)
 * Tommy Janjusic (nVidia)
 * Amir (ORNL)
-* 
 
 # New Issues:
 * Accelerator aware (OFI) NIC selection: https://github.com/open-mpi/ompi/issues/11696
