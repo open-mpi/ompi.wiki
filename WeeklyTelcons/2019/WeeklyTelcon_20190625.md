@@ -7,7 +7,7 @@
 * David Bernholdt
 * Edgar Gabriel (UT)
 * Geoff Paulsen (IBM)
-* Howard Pritchard (LLNL)
+* Howard Pritchard (LANL)
 * Jeff Squyres (Cisco)
 * Josh Hursey (IBM)
 * Joshua Ladd (Mellanox)

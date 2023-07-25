@@ -203,7 +203,7 @@
 
 
 ## ORTE/PRRTE
-* Howard has someone coming onboard in LLNL next month.
+* Howard has someone coming onboard in LANL next month.
 * Tom filed a PRTE PR recently, so making some progress.
 * Open-MPI would like the mpirun launch versus the lam-boot 2 command approach
 * Aug 7th - web-ex meeting.

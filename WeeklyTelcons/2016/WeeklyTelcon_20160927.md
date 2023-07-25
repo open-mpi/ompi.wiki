@@ -55,7 +55,7 @@
         - Hard deadline of Friday on PMIx PR _____.  
         - Then will pull into ompi master.  Test. then PR it to v2.1.0.
      - In Master can use PMIx 2.0 with external.  In Master, internal component has already upgraded to 3.0.
-     - IBM and Mellanox, along with Nathan and Howard (LLNL) will meet to discuss getting this work done quickly for OMPI 2.1.0.
+     - IBM and Mellanox, along with Nathan and Howard (LANL) will meet to discuss getting this work done quickly for OMPI 2.1.0.
    * Looked at a prototype of the merged GITHUB repo called [[ompi-all-the-branches|https://github.com/open-mpi/ompi-all-the-branches]]
      - Review mechanism is web-only.
      - Blocking on OSHMEM - needs rebasing.

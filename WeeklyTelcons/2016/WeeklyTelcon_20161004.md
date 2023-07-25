@@ -54,7 +54,7 @@
         - If you have multiple routes, you need sequencing.
         - What to do in multiple thread case... needs to be pushed to a redesign.
      - In Master can use PMIx 2.0 with external.  In Master, internal component has already upgraded to 3.0.
-     - IBM and Mellanox, along with Nathan and Howard (LLNL) will meet to discuss getting this work done quickly for OMPI 2.1.0.
+     - IBM and Mellanox, along with Nathan and Howard (LANL) will meet to discuss getting this work done quickly for OMPI 2.1.0.
 * GITHUB Tags / Milestones - not well documented in wiki.
    * push-back tag - means it's gone back to the author.
    * Other tags have changed meanings over time.
