@@ -4,7 +4,7 @@
 ## Attendees (on Web-ex)
 
 * Geoff Paulsen (IBM)
-* Howard Pritchard (LLNL)
+* Howard Pritchard (LANL)
 * Edgar Gabriel (AMD)
 * Luke Robison (Amazon)
 * Joseph Schuchart

@@ -8,7 +8,7 @@
 * Thomas Huber
 * Todd Kordenbrock
 * Amir (ORNL)
-* Howard Pritchard (LLNL)
+* Howard Pritchard (LANL)
 * Ralph Castain
 * David Bernholdt (ORNL)
 
