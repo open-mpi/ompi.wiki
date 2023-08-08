@@ -10,7 +10,7 @@ Weekly Telcons in 2023
 Weekly Telcon Meeting Minutes (2023)
 ====================================
 * [[WeeklyTelcon_20230801]]
-* [[WeeklyTelcon_20230723]]
+* [[WeeklyTelcon_20230725]]
 * [[WeeklyTelcon_20230711]]
 * [[WeeklyTelcon_20230627]]
 * [[WeeklyTelcon_20230620]]
