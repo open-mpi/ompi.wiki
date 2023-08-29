@@ -1,16 +1,17 @@
-Luke Robison [AWS]
-Jeff Squyres [Cisco]
-Quincey Koziol [AWS]
-David Bernholdt [ORNL]
-Edgar Gabriel [AMD]
-Joseph Schuart
-Matthew Dosanjh
-Pedram Alidazeh [AMD]
-Thomas Huber [Cornelis]
-Thomas Naughton
-Todd Kordenbrock
-Wenduo Wang [AWS]
-Tommy Janjusic [NVIDIA]
+## Attendees (on Web-ex)
+* Luke Robison [AWS]
+* Jeff Squyres [Cisco]
+* Quincey Koziol [AWS]
+* David Bernholdt [ORNL]
+* Edgar Gabriel [AMD]
+* Joseph Schuart
+* Matthew Dosanjh
+* Pedram Alidazeh [AMD]
+* Thomas Huber [Cornelis]
+* Thomas Naughton
+* Todd Kordenbrock
+* Wenduo Wang [AWS]
+* Tommy Janjusic [NVIDIA]
 
 ## v4.1
 * Merged a pair of Fortran related PRs
