@@ -23,4 +23,4 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Additional Agenda Items
-* Any other items to discuss? Add it here.
+* MTT updates - who can access server running SQL database, adding new tables, etc. see https://github.com/open-mpi/mtt/wiki/Database
