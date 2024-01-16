@@ -31,6 +31,7 @@
 
 # Additional Agenda Items
 * Maybe this? [Issue 12228](https://github.com/open-mpi/ompi/issues/12228)
+* Discuss the MPI4PY PR and advancing the prrte/pmix shas to fix the regression on main introduced by the last sha advance
 
 # Misc.
 * Moving forward we'll close issues which haven't received user responses in a while. Using bots to remove tagged issues with "awatting user info". Look into [1](https://github.com/marketplace/actions/close-issues-after-no-reply) or [2](https://docs.github.com/en/github-ae@latest/actions/managing-issues-and-pull-requests/closing-inactive-issues)
