@@ -30,7 +30,7 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Additional Agenda Items
-* Maybe this? [Issue 12228](https://github.com/open-mpi/ompi/issues/12228)
+* Maybe this? [Issue 12228](https://github.com/open-mpi/ompi/issues/12228) "Proposal: provide mpiacc wrapper script"
 * Discuss the MPI4PY PR and advancing the prrte/pmix shas to fix the regression on main introduced by the last sha advance
 
 # Misc.
