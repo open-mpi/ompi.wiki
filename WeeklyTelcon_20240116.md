@@ -2,7 +2,16 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees (on Web-ex)
-* TBA
+* Tommy Janjusic (NVIDIA)
+* Howard Pritchard (LANL)
+* Christoph Niethammer (HLRS)
+* Jeff Squyres (CISCO)
+* Jacob Tronge (LANL)
+* Todd Kordenbrock 
+* Edgar Gabriel (AMD)
+* Thomas Huber (Cornelis)
+* Thomas Naughton (ORNL)
+* Luke Robison (AWS)
 
 ---
 # v4.1.x
@@ -13,10 +22,11 @@
 
 # v5.0.x
 * [New issues since v5.0.1](https://github.com/open-mpi/ompi/issues?q=is%3Aissue+is%3Aopen+created%3A%3E%3D2023-12-20+label%3A%22Target%3A+v5.0.x%22)
+    * [12233](https://github.com/open-mpi/ompi/issues/12233) Fixed in main
     * [Eror handler issue](https://github.com/open-mpi/ompi/issues/12201), [fixed in PRRTE](https://github.com/openpmix/prrte/pull/1905)
     * [Indexed types slow on IB](https://github.com/open-mpi/ompi/issues/12202), probably a feature for a later release, being worked on
 * [v5.0.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v5.0.x%22)
-    * [12135](https://github.com/open-mpi/ompi/pull/12135), awaiting review on main, then go to merge
+    * [12135](https://github.com/open-mpi/ompi/pull/12135), awaiting review on main, then good to merge
 * [v5.0.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+-label%3Aquestion+); [v5.0.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+label%3Aquestion)
     * [12090](https://github.com/open-mpi/ompi/issues/12090) Check if this was ported over
 
@@ -31,7 +41,12 @@
 
 # Additional Agenda Items
 * Maybe this? [Issue 12228](https://github.com/open-mpi/ompi/issues/12228) "Proposal: provide mpiacc wrapper script"
+
+Likely a moot point - need Gonzalo to provide a clearer justification and how-to for this.
+
 * Discuss the MPI4PY PR and advancing the prrte/pmix shas to fix the regression on main introduced by the last sha advance
+
+Will advance ptrs, should be good to go then.
 
 # Misc.
 * Moving forward we'll close issues which haven't received user responses in a while. Using bots to remove tagged issues with "awatting user info". Look into [1](https://github.com/marketplace/actions/close-issues-after-no-reply) or [2](https://docs.github.com/en/github-ae@latest/actions/managing-issues-and-pull-requests/closing-inactive-issues)
@@ -39,4 +54,6 @@
 
 # TODO
 * [ ] Need to discuss MPI 4.1
-* [ ] Need to discuss MPI 4.0 
+* [ ] Need to discuss MPI 4.0
+* [ ] Discuss set v5.0.2 timeline
+* [ ] Discuss v5.1.x feature list and timeline
