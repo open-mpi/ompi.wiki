@@ -19,7 +19,7 @@
 * [Open PRs since v5.0.1](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aopen+created%3A%3E%3D2023-12-20+label%3A%22Target%3A+v5.0.x%22)
 * [Closed/Merged PRs since v5.0.1](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aclosed+created%3A%3E%3D2023-12-20+label%3A%22Target%3A+v5.0.x%22+)
 * [v5.0.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v5.0.x%22)
-    * [12135](https://github.com/open-mpi/ompi/pull/12135), awaiting review on main, then good to merge
+    * [12135](https://github.com/open-mpi/ompi/pull/12135), will merge after 5.0.2.
 * [v5.0.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+-label%3Aquestion+); [v5.0.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+label%3Aquestion)
 * v5.0.2rc1 Scheduled for Wed. 1/24, with v5.0.2 the week after.
 
