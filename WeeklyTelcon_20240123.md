@@ -16,8 +16,8 @@
     * [12233](https://github.com/open-mpi/ompi/issues/12233) Fixed in main
     * [Eror handler issue](https://github.com/open-mpi/ompi/issues/12201), [fixed in PRRTE](https://github.com/openpmix/prrte/pull/1905)
     * [Indexed types slow on IB](https://github.com/open-mpi/ompi/issues/12202), probably a feature for a later release, being worked on
-* [Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aopen+created%3A%3E%3D2023-12-20+label%3A%22Target%3A+v5.0.x%22)
-* [Closed/Merged PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aclosed+created%3A%3E%3D2023-12-20+label%3A%22Target%3A+v5.0.x%22+)
+* [Open PRs since v5.0.1](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aopen+created%3A%3E%3D2023-12-20+label%3A%22Target%3A+v5.0.x%22)
+* [Closed/Merged PRs since v5.0.1](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aclosed+created%3A%3E%3D2023-12-20+label%3A%22Target%3A+v5.0.x%22+)
 * [v5.0.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v5.0.x%22)
     * [12135](https://github.com/open-mpi/ompi/pull/12135), awaiting review on main, then good to merge
 * [v5.0.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+-label%3Aquestion+); [v5.0.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+label%3Aquestion)
