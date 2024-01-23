@@ -13,6 +13,7 @@
 * Luke Robison (AWS)
 * Quincey Koziol (AWS)
 * Joseph Schuchart (UTK)
+* David Bernholdt (ORNL)
 
 ---
 # v4.1.x
