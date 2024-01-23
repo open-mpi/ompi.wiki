@@ -2,7 +2,17 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees (on Web-ex)
-* TBA
+* Tommy Janjusic (NVIDIA)
+* Jeff Squyres (CISCO)
+* Jacob Tronge (LANL)
+* Howard Pritchard (LANL)
+* Todd Kordenbrock 
+* Thomas Huber (Cornelis)
+* Edgar Gabriel (AMD)
+* Wenduo Wang (AWS)
+* Luke Robison (AWS)
+* Quincey Koziol (AWS)
+* Joseph Schuchart (UTK)
 
 ---
 # v4.1.x
