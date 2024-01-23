@@ -33,10 +33,8 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Additional Agenda Items
-* Put it here...
-
-# Misc.
-* Moving forward we'll close issues which haven't received user responses in a while. Using bots to remove tagged issues with "awatting user info". Look into [1](https://github.com/marketplace/actions/close-issues-after-no-reply) or [2](https://docs.github.com/en/github-ae@latest/actions/managing-issues-and-pull-requests/closing-inactive-issues)
+* Jeff: Discuss using a label to auto-close Github issues after a timeout.
+    * Moving forward we'll close issues which haven't received user responses in a while. Using bots to remove tagged issues with "awatting user info". Look into [1](https://github.com/marketplace/actions/close-issues-after-no-reply) or [2](https://docs.github.com/en/github-ae@latest/actions/managing-issues-and-pull-requests/closing-inactive-issues)
 
 
 # TODO
