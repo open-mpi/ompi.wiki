@@ -18,14 +18,14 @@
 ---
 # v4.1.x
 * [v4.1.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v4.1.x%22+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+main%22+-label%3Aquestion); [v4.1.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v4.1.x%22+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+main%22+label%3Aquestion+)
-    * [12005](https://github.com/open-mpi/ompi/pull/12005), Luke: maybe missing memory barrier, awaiting reproducer, likely to affect main, and v5.0.x
+    * [12005](https://github.com/open-mpi/ompi/pull/12005), Luke: maybe missing memory barrier, awaiting reproducer, likely to affect main, and v5.0.x. We should first finalize the main PR #11999.
 * [v4.1.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v4.1.x%22)
 * Next release end of Q1.
 
 # v5.0.x
 * [New issues since v5.0.1](https://github.com/open-mpi/ompi/issues?q=is%3Aissue+is%3Aopen+created%3A%3E%3D2023-12-20+label%3A%22Target%3A+v5.0.x%22)
-    * [12233](https://github.com/open-mpi/ompi/issues/12233) Fixed in main
-    * [Eror handler issue](https://github.com/open-mpi/ompi/issues/12201), [fixed in PRRTE](https://github.com/openpmix/prrte/pull/1905)
+    * [12233](https://github.com/open-mpi/ompi/issues/12233) Fixed in main and backported to v5.0.x.
+    * [Eror handler issue](https://github.com/open-mpi/ompi/issues/12201), [fixed in PRRTE](https://github.com/openpmix/prrte/pull/1905). Will be released in 5.0.2.
     * [Indexed types slow on IB](https://github.com/open-mpi/ompi/issues/12202), probably a feature for a later release, being worked on
 * [Open PRs since v5.0.1](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aopen+created%3A%3E%3D2023-12-20+label%3A%22Target%3A+v5.0.x%22)
 * [Closed/Merged PRs since v5.0.1](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aclosed+created%3A%3E%3D2023-12-20+label%3A%22Target%3A+v5.0.x%22+)
