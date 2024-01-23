@@ -54,3 +54,4 @@
 * [X] Discuss set v5.0.2 timeline
 * [ ] Discuss v5.1.x feature list and timeline
 * [ ] Dig into libcudadir
+* [ ] F2F
