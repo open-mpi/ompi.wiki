@@ -28,8 +28,19 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Additional Agenda Items
-* Jeff: Discuss using a label to auto-close Github issues after a timeout.
-    * Moving forward we'll close issues which haven't received user responses in a while. Using bots to remove tagged issues with "awatting user info". Look into [1](https://github.com/marketplace/actions/close-issues-after-no-reply) or [2](https://docs.github.com/en/github-ae@latest/actions/managing-issues-and-pull-requests/closing-inactive-issues)
+* Jeff: Progress on testing using automation to close tickets where we need user to reply, but they don't reply
+   * Use two different bots:
+     * https://github.com/marketplace/actions/close-stale-issues
+     * https://github.com/marketplace/actions/close-issues-after-no-reply
+   * Requirements:
+     * Only do this automation on github issues where we apply a specific label (e.g., "needs-reply")
+     * If anyone replies who does not have write perms to the repo, automation remotes the "needs-reply" label
+     * If X time goes by with no replies, bot adds a polite comment "We're still waiting for a reply; if Y more time goes by with no reply, we'll close this issue"
+     * If Y more time goes by with no replies, bot adds a polite comment "We're assuming this issue has been abandoned, and will close it", and then actually closes the issue.
+   * Testing on Jeff's fork.
+     * [Issue with no label, so it won't go stale/close](https://github.com/jsquyres/ompi/issues/16)
+     * [Issue with label, so it should get stale and eventually close](https://github.com/jsquyres/ompi/issues/19)
+     * [Issue showing automation remove the label when user replied to the issue](https://github.com/jsquyres/ompi/issues/20) -- should go stale/auto-close because I **re-applied** the `needs-reply` label
 * Luke: Looking for ideas on how we can cache SMSC endpoints for use in hierarchy-aware collectives. [Draft PR](https://github.com/open-mpi/ompi/pull/12272)
 
 
