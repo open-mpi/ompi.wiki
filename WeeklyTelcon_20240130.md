@@ -30,6 +30,7 @@
 # Additional Agenda Items
 * Jeff: Discuss using a label to auto-close Github issues after a timeout.
     * Moving forward we'll close issues which haven't received user responses in a while. Using bots to remove tagged issues with "awatting user info". Look into [1](https://github.com/marketplace/actions/close-issues-after-no-reply) or [2](https://docs.github.com/en/github-ae@latest/actions/managing-issues-and-pull-requests/closing-inactive-issues)
+* Luke: Looking for ideas on how we can cache SMSC endpoints for use in hierarchy-aware collectives. [Draft PR](https://github.com/open-mpi/ompi/pull/12272)
 
 
 # TODO
