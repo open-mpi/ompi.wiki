@@ -42,7 +42,7 @@
      * [Issue with label, so it should get stale and eventually close](https://github.com/jsquyres/ompi/issues/19)
      * [Issue showing automation remove the label when user replied to the issue](https://github.com/jsquyres/ompi/issues/20) -- should go stale/auto-close because I **re-applied** the `needs-reply` label
 * Luke: Looking for ideas on how we can cache SMSC endpoints for use in hierarchy-aware collectives. [Draft PR](https://github.com/open-mpi/ompi/pull/12272)
-
+* Edgar: face-to-face engineering meeting in Spring in Austin?
 
 # TODO
 * [ ] Need to discuss MPI 4.1
