@@ -61,3 +61,22 @@
 * [ ] Discuss v5.1.x feature list and timeline
 * [ ] Dig into libcudadir
 * [ ] F2F
+
+# Notes
+[Slow MPI_Group_difference · Issue #12286 · open-mpi/ompi (github.com)](https://github.com/open-mpi/ompi/issues/12286)
+Short explanation no promises
+
+V4.1 btl_smcuda hang - reproduce in main? Luke is looking into it next week
+Maybe Edgar can also reproduce, will check
+
+[[v4.1.x] fix atomic operations opal_atomic_compare_exchange_strong_ in arm64 by yuncliu · Pull Request #12005 · open-mpi/ompi (github.com)](https://github.com/open-mpi/ompi/pull/12005) keep open until resolution on main
+
+^ critical, but not marked as blocker yet
+
+[Newer versions of OpenMPI are unable to locate CUDA support. · Issue #12264 · open-mpi/ompi (github.com)](https://github.com/open-mpi/ompi/issues/12264)
+
+Config/opal_check_cuda check for with-cuda-libdir
+
+[smsc/xpmem: Refactor reg-cache to use tree's find() instead of iterate() by gkatev · Pull Request #11358 · open-mpi/ompi (github.com)](https://github.com/open-mpi/ompi/pull/11358)
+Probably needs merged, and maybe solve: [WIP: Add smsc endpoints to HAN by lrbison · Pull Request #12272 · open-mpi/ompi (github.com)](https://github.com/open-mpi/ompi/pull/12272)
+Luke will take a look at smsc reg
