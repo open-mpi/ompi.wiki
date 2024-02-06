@@ -30,6 +30,7 @@
 # Additional Agenda Items
 * 5.1.x: BigCount plus new PMIx branch?
 * Jeff still investigating Github auto-close bots -- haven't gotten the config right yet
+* Edgar: please fill out a possible attendance for a face-to-face this week: https://docs.google.com/forms/d/e/1FAIpQLSe-r4f8yaYTyfhcUi8jZU8uJCZSmB6QFptslOUetj2kKsxS7g/viewform?usp=sf_link
 
 # TODO
 * [ ] Need to discuss MPI 4.1
