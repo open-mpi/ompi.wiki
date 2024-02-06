@@ -39,5 +39,6 @@
 * [ ] Discuss v5.1.x feature list and timeline
 * [ ] Dig into libcudadir
 * [ ] F2F
+* [ ] 5.1.x: BigCount 
 
 # Notes
