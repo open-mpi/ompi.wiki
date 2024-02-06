@@ -28,7 +28,8 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Additional Agenda Items
-
+* 5.1.x: BigCount plus new PMIx branch?
+* Jeff still investigating Github auto-close bots -- haven't gotten the config right yet
 
 # TODO
 * [ ] Need to discuss MPI 4.1
