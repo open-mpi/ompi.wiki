@@ -36,7 +36,7 @@
     * https://github.com/open-mpi/ompi/pull/12329
     * Mark issues stale after 14 days
     * Auto-close issues 14 days after going stale
-* F2F tentative dates: Wednesday, April 24 - Friday, April 26
+* F2F tentative dates: Wednesday, April 24 - Friday, April 26 at Austin (AMD)
 
 # TODO
 * [ ] Need to discuss MPI 4.1
