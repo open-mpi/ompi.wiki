@@ -32,6 +32,7 @@
   * Ignored by the bot / can stay open forever: https://github.com/jsquyres/ompi/issues/16
   * Opened by me, eventually stale and then closed: https://github.com/jsquyres/ompi/issues/19
   * Opened by someone else, stale, un-stale, and then stale again, and then closed: https://github.com/jsquyres/ompi/issues/20
+* F2F tentative dates: Wednesday, April 24 - Friday, April 26
 
 # TODO
 * [ ] Need to discuss MPI 4.1
