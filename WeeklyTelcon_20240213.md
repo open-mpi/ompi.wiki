@@ -28,7 +28,10 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Additional Agenda Items
-* 
+* Jeff: auto-close issues bot should be ready.  Example issues, where they went "stale" after 1 day, and "closed" 2 days after that:
+  * Ignored by the bot / can stay open forever: https://github.com/jsquyres/ompi/issues/16
+  * Opened by me, eventually stale and then closed: https://github.com/jsquyres/ompi/issues/19
+  * Opened by someone else, stale, un-stale, and then stale again, and then closed: https://github.com/jsquyres/ompi/issues/20
 
 # TODO
 * [ ] Need to discuss MPI 4.1
