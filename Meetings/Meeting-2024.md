@@ -1,7 +1,7 @@
 # Open MPI Developer's 2024 Meeting
 
 Meeting logistics:
-* Tentative dates: April 24 - 26
+* Date: April 24 - 26
 * Location: AMD Austin
             7171 Southwest Pkwy 
             Austin, TX 78735
