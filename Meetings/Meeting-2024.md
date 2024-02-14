@@ -19,13 +19,13 @@ Please add Agenda items we need to discuss here.
 
 * Support for MPI 4.0 compliance (https://github.com/open-mpi/ompi/projects/2)
   * Big count 
-    - PR [main](https://github.com/open-mpi/ompi/pull/12226)
-    - PR [main](https://github.com/open-mpi/ompi/pull/12003)
-    - issue [main](https://github.com/open-mpi/ompi/issues/12336)
-    - Big Count Collective Test Suite: [link](https://github.com/open-mpi/ompi-tests-public/pull/15)
+    - Generate bigcount interfaces for Fortran and C - PR (https://github.com/open-mpi/ompi/pull/12226)
+    - Standard ABI generation code and library refactor - PR (https://github.com/open-mpi/ompi/pull/12003)
+    - COLL framework needs work to support MPI Bigcount issue (https://github.com/open-mpi/ompi/issues/12336)
+    - Big Count Collective Test Suite: PR (https://github.com/open-mpi/ompi-tests-public/pull/15)
   * MPI_T events 
-    - PR [main] (https://github.com/open-mpi/ompi/pull/9606)
+    - PR (https://github.com/open-mpi/ompi/pull/9606)
 
-* Support for MPI 4.2(?) ABI
+* Support for MPI 4.2(?) ABI (https://github.com/mpi-forum/mpi-issues/issues/751)
 
 * [[Proposed v5.1.x feature list|5.1.x-Feature-List]]
