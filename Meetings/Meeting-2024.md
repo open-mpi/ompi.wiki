@@ -18,7 +18,8 @@ If you do not have access to the non-public repo, please email Jeff Squyres to g
 # Attendance
 
 Please put your name down here if you plan to attend.
-1. ...
+1. Edgar Gabriel (AMD)
+2. ...
 
 # Agenda items
 Please add Agenda items we need to discuss here.
