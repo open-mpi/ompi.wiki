@@ -1,7 +1,11 @@
 # Open MPI Developer's 2024 Meeting
 
 Meeting logistics:
-
+* Tentative dates: April 24 - 26
+* Location: AMD Austin
+            7171 Southwest Pkwy 
+            Austin, TX 78735
+* further details t.b.d
 
 # Webex information
 
@@ -25,6 +29,8 @@ Please add Agenda items we need to discuss here.
     - Big Count Collective Test Suite: (https://github.com/open-mpi/ompi-tests-public/pull/15)
   * MPI_T events 
     -  (https://github.com/open-mpi/ompi/pull/9606)
+* Support for MPI 4.1 compliance
+  * Memory kind info objects
 
 * Support for MPI 4.2(?) ABI (https://github.com/mpi-forum/mpi-issues/issues/751)
 
