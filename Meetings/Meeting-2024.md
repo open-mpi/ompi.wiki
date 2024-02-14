@@ -36,6 +36,14 @@ Please add Agenda items we need to discuss here.
 
 * Support for MPI 4.2(?) ABI (https://github.com/mpi-forum/mpi-issues/issues/751)
 
+* Collective Operations
+  * xhc/shared memory collectives
+  * GPU collectives
+
+* Accelerator support
+  * shared memory plans for 5.1 and beyond
+  * one-sided operations
+
 * [[Proposed v5.1.x feature list|5.1.x-Feature-List]]
 
 * For OFI group - should we consider using the libfabric 2.0 API?
