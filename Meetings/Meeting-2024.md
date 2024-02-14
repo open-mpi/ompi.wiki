@@ -2,11 +2,11 @@
 
 Meeting logistics:
 * Date: April 24 - 26
-* Location: 
-      * AMD Austin
-      * 7171 Southwest Pkwy 
-      * Austin, TX 78735
-      * Meeting Room B500 1A.340.Peony
+* Location: \
+   AMD Austin \
+   7171 Southwest Pkwy\
+   Austin, TX 78735\
+   Meeting Room B500 1A.340.Peony
 * further details t.b.d
 
 # Webex information
