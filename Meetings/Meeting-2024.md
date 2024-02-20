@@ -7,7 +7,11 @@ Meeting logistics:
    7171 Southwest Pkwy\
    Austin, TX 78735\
    Meeting Room B500 1A.340.Peony
-* further details t.b.d
+* Some nearby hotels:
+  * AC Hotel Austin Hill Country \
+    https://www.marriott.com/en-us/hotels/ausat-ac-hotel-austin-hill-country/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0 \
+  * Hampton Inn Austin/Oak Hill \
+    https://www.hilton.com/en/hotels/ausohhx-hampton-austin-oak-hill/?SEO_id=GMB-AMER-HX-AUSOHHX&y_source=1_MjA4NDc0MC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D
 
 # Webex information
 
