@@ -2,7 +2,17 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees (on Web-ex)
-* TBA
+* Tommy Janjusic (NVIDIA)
+* Jeff Squyres (CISCO)
+* Christoph Niethammer (HLRS)
+* David Bernholdt (ORNL)
+* Edgar Gabriel (AMD)
+* Howard Pritchard (LANL)
+* Jacob Tronge (LANL)
+* Josheph Schuhart (UTK)
+* Ralph
+* Thomas Huber (Cornelis)
+* Wendua Wang (Amazon)
 
 ---
 # v4.1.x
