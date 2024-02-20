@@ -2,7 +2,16 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees (on Web-ex)
-* TBA
+* Tommy Janjusic (NVIDIA)
+* Jeff Squyres (CISCO)
+* Aurelien Bouteiller (UTK)
+* Christoph Niethammer (HLRS)
+* David Bernholdt (ORNL)
+* Luke Robison (AWS)
+* Matthew Dosanjih
+* Thomas Huber (Cornelis)
+* Todd Kordenbrock
+* Wendua Wang (AWS)
 
 ---
 # v4.1.x
