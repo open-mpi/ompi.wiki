@@ -3,6 +3,7 @@
 
 ## Attendees (on Web-ex)
 * Tommy Janjusic (NVIDIA)
+* Amir Shehata (ORNL)
 * Jeff Squyres (CISCO)
 * Christoph Niethammer (HLRS)
 * David Bernholdt (ORNL)
