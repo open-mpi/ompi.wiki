@@ -3,11 +3,10 @@
 Meeting logistics:
 * Date: April 24 - 26
 * Location: \
-   AMD Austin \
-   7171 Southwest Pkwy\
-   Austin, TX 78735\
+   [AMD Austin](https://www.google.com/maps/place/AMD/@30.2506667,-97.8635992,17z/data=!3m1!4b1!4m6!3m5!1s0x8644b40b9d65b055:0x3d461a296ac71c48!8m2!3d30.2506667!4d-97.8610243!16s%2Fg%2F1tj73_64?entry=ttu) \
+   7171 Southwest Pkwy, Austin, TX 78735 \
    Meeting Room B500 1A.340.Peony
-* Some nearby hotels: \
+* Some nearby hotels:
   * [AC Hotel Austin Hill Country](
     https://www.marriott.com/en-us/hotels/ausat-ac-hotel-austin-hill-country/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0)
   * [Hampton Inn Austin/Oak Hill](
