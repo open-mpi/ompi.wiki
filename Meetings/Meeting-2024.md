@@ -22,7 +22,7 @@ If you do not have access to the non-public repo, please email Jeff Squyres to g
 
 Please put your name down here if you plan to attend.
 1. Edgar Gabriel (AMD)
-2. ...
+2. Howard Pritchard (LANL)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
