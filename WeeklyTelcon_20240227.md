@@ -23,6 +23,7 @@
 
 # Additional Agenda Items
 * F2F tentative dates: Wednesday, April 24 - Friday, April 26 at Austin (AMD)
+* OPAL_PREFIX vs. LD_LIBRARY_PATH (#12363)
 * Feel free to add topics (Carryover for next call)
 
 # TODO
