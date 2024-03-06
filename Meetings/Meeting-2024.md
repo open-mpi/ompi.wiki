@@ -24,6 +24,7 @@ Please put your name down here if you plan to attend.
 1. Edgar Gabriel (AMD)
 2. Howard Pritchard (LANL)
 3. Thomas Naughton (ORNL)
+4. George Bosilca (NVidia)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
