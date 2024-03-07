@@ -25,6 +25,7 @@ Please put your name down here if you plan to attend.
 2. Howard Pritchard (LANL)
 3. Thomas Naughton (ORNL)
 4. George Bosilca (NVidia)
+5. Joseph Schuchart (UTK)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
