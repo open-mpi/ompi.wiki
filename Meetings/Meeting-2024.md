@@ -53,4 +53,6 @@ Please add Agenda items we need to discuss here.
 
 * [[Proposed v5.1.x feature list|5.1.x-Feature-List]]
 
-* For OFI group - should we consider using the libfabric 2.0 API?
+* For OFI group
+  * Adopt libfabric 2.0 API?
+  * Adopt [dma-buf API](https://github.com/ofiwg/libfabric/blob/main/man/fi_mr.3.md#dmabuf) 
