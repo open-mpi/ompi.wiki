@@ -22,7 +22,7 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Additional Agenda Items
-* F2F dates: Wednesday, April 24 - Friday, April 26 at Austin (AMD)
+* F2F dates: Wednesday, April 24 - Friday, April 26 at Austin (AMD) [wiki](https://github.com/open-mpi/ompi/wiki/Meeting-2024)
 * OPAL_PREFIX vs. LD_LIBRARY_PATH ([#12363](https://github.com/open-mpi/ompi/pull/12363))
 * [Stream operations for accelerator components](https://github.com/open-mpi/ompi/pull/12356)
 
