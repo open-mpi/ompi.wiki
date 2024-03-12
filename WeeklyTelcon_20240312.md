@@ -1,8 +1,17 @@
 # Open MPI Weekly Telecon ---
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
+
 ## Attendees (on Web-ex)
-* TBA
+* Tommy Janjusic (NVIDIA)
+* Jeff Squyres (CISCO)
+* Wenduo Wang (Amazon)
+* Todd Kordenbrock
+* Edgar Gabriel (AMD)
+* Jacob Tronge (LANL)
+* Thomas Huber (Cornelis)
+* Howard Pritchard (LANL)
+* Joseph Schuchart (UTK)
 
 ---
 # v4.1.x
