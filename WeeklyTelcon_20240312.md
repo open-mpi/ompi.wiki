@@ -24,6 +24,7 @@
 # Additional Agenda Items
 * F2F dates: Wednesday, April 24 - Friday, April 26 at Austin (AMD)
 * OPAL_PREFIX vs. LD_LIBRARY_PATH ([#12363](https://github.com/open-mpi/ompi/pull/12363))
+* [Stream operations for accelerator components](https://github.com/open-mpi/ompi/pull/12356)
 
 # TODO
 * [ ] Need to discuss MPI 4.1
