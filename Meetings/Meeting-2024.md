@@ -26,6 +26,7 @@ Please put your name down here if you plan to attend.
 3. Thomas Naughton (ORNL)
 4. George Bosilca (NVidia)
 5. Joseph Schuchart (UTK)
+6. Kawthar Shafie Khorassani (AMD)
 
 # Agenda items
 Please add Agenda items we need to discuss here.
