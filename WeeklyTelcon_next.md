@@ -23,7 +23,8 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Additional Agenda Items
-* TBD
+* [mpi4py: run the spawn and dynamic process tests](https://github.com/open-mpi/ompi/pull/12421) - discussion
+    * Corresponding [PR](https://github.com/open-mpi/ompi/pull/12421)
 
 
 # TODO
