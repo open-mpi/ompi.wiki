@@ -27,8 +27,12 @@ Please put your name down here if you plan to attend.
 4. George Bosilca (NVidia)
 5. Joseph Schuchart (UTK)
 6. Kawthar Shafie Khorassani (AMD)
+7. Manu Shantharam (AMD)
 
 # Agenda items
+
+The meeting is tentatively scheduled to start on April 24 around 1pm, and is expected to finish on April 26 around lunch time.
+
 Please add Agenda items we need to discuss here.
 
 * Support for MPI 4.0 compliance (https://github.com/open-mpi/ompi/projects/2)
