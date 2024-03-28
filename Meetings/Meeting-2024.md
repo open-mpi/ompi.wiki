@@ -30,6 +30,7 @@ Please put your name down here if you plan to attend.
 1. Manu Shantharam (AMD)
 1. Luke Robison (AWS)
 1. Jun Tang (AWS)
+1. Wenduo Wang (AWS)
 
 # Agenda items
 
