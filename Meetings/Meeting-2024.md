@@ -29,6 +29,7 @@ Please put your name down here if you plan to attend.
 1. Kawthar Shafie Khorassani (AMD)
 1. Manu Shantharam (AMD)
 1. Luke Robison (AWS)
+1. Jun Tang (AWS)
 
 # Agenda items
 
