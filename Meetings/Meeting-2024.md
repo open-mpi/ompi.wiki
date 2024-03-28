@@ -22,12 +22,13 @@ If you do not have access to the non-public repo, please email Jeff Squyres to g
 
 Please put your name down here if you plan to attend.
 1. Edgar Gabriel (AMD)
-2. Howard Pritchard (LANL)
-3. Thomas Naughton (ORNL)
-4. George Bosilca (NVidia)
-5. Joseph Schuchart (UTK)
-6. Kawthar Shafie Khorassani (AMD)
-7. Manu Shantharam (AMD)
+1. Howard Pritchard (LANL)
+1. Thomas Naughton (ORNL)
+1. George Bosilca (NVidia)
+1. Joseph Schuchart (UTK)
+1. Kawthar Shafie Khorassani (AMD)
+1. Manu Shantharam (AMD)
+1. Luke Robison (AWS)
 
 # Agenda items
 
