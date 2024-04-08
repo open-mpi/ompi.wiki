@@ -54,6 +54,8 @@ Please add Agenda items we need to discuss here.
 * Collective Operations
   * xhc/shared memory collectives
   * GPU collectives
+  * Collective configuration file
+  * Memory allocation caching
 
 * Accelerator support
   * shared memory plans for 5.1 and beyond
