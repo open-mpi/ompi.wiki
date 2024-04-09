@@ -3,13 +3,24 @@
 
 
 ## Attendees (on Web-ex)
-* TBA
+* Tommy Janjusic (NVIDIA)
+* Jeff Squyres (CISCO)
+* Luke Robison (Amazo)
+* David Bernholdt (ORNL)
+* Thomas Huber (Cornelis)
+* Edgar Gabriel (AMD)
+* Todd Kordenbrock
+* Wenduo Wang (Amazon)
+* Thomas Huber (Cornelis)
+* Thomas Naughton (ORNL)
+* Ralph
+
 
 ---
 # v4.1.x
 * [v4.1.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v4.1.x%22+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+main%22+-label%3Aquestion); [v4.1.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v4.1.x%22+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+main%22+label%3Aquestion+)
 * [v4.1.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v4.1.x%22)
-* Next release end of Q1.
+* Next release end of Q1. Jeff and Brian will take it on a as-needed basis.
 
 # v5.0.x
 * [New issues since v5.0.2](https://github.com/open-mpi/ompi/issues?q=is%3Aissue+is%3Aopen+created%3A%3E%3D2024-02-06+label%3A%22Target%3A+v5.0.x%22+)
