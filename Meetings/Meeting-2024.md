@@ -31,6 +31,7 @@ Please put your name down here if you plan to attend.
 1. Luke Robison (AWS)
 1. Jun Tang (AWS)
 1. Wenduo Wang (AWS)
+1. Tommy Janjusic (Nvidia)
 
 # Agenda items
 
