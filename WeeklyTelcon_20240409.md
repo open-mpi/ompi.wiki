@@ -40,9 +40,8 @@
 # TODO
 * [ ] Need to discuss MPI 4.1
 * [ ] Need to discuss MPI 4.0
-* [ ] Discuss set v5.0.3 timeline
+* [ ] Discuss set v5.0.4 timeline
 * [ ] Discuss v5.1.x feature list and timeline
-* [X] F2F
 * [ ] 5.1.x: BigCount 
 
 # Notes
