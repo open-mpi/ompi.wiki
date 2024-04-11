@@ -26,7 +26,7 @@ Two different paths:
          * Remove `schizo` and only have an OMPI personality
          * Remove other parts of PRRTE that Open MPI is not using
          * Move the code out of the `open-mpi/prrte` repo into the main `open-mpi/ompi` repo (i.e., eventually, there will be no need for a git submodule)
-         * ... etc.
+         * [Wenduo Wang] More on the "remove other unused PRRTE parts": In the meeting I asked about removing the binaries `prun` `psched`, and I still think this is an easy and important thing to do from the get-go. This prevents people from mistakenly building dependencies on top of those tools, which we have no intention to maintain.
 1. Open MPI `v5.0.x` branch
     * Note: The PRRTE submodule in the OMPI `v5.0.x` branch is currently tracking the upstream PRRTE `3.0.x` branch
     * We can re-orient the Open MPI PRRTE submodule to point to the OMPI PRRTE, on the same `3.0.x` branch
