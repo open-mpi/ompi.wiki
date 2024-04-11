@@ -28,13 +28,13 @@ Two different paths:
          * Move the code out of the `open-mpi/prrte` repo into the main `open-mpi/ompi` repo (i.e., eventually, there will be no need for a git submodule)
          * [Wenduo Wang] More on the "remove other unused PRRTE parts": In the meeting I asked about removing the binaries `prun` `psched`, and I still think this is an easy and important thing to do from the get-go. This prevents people from mistakenly building dependencies on top of those tools, which we have no intention to maintain.
 1. Open MPI `v5.0.x` branch
-    * Note: The PRRTE submodule in the OMPI `v5.0.x` branch is currently tracking the upstream PRRTE `3.0.x` branch
-    * We can re-orient the Open MPI PRRTE submodule to point to the OMPI PRRTE, on the same `3.0.x` branch
-    * We can change the version number on the OMPI PRRTE `3.0.x` branch (e.g., add `ompi` to the `greek` field in `VERSION) to make it clear that this is the OMPI PRRTE
-    * **NOTE:** There will *never* be a standalone OMPI PRRTE `3.0.x` release.  All releases will *always* be through the main Open MPI release.
-    * At any time / as we see fit, we can cherry-pick any commits that end up on the upstream PRRTE `3.0.x` branch down to the OMPI fork
+    * Note: The PRRTE submodule in the OMPI `v5.0.x` branch is currently tracking the upstream PRRTE `v3.0` branch
+    * We can re-orient the Open MPI PRRTE submodule to point to the OMPI PRRTE, on the same `v3.0` branch
+    * We can change the version number on the OMPI PRRTE `v3.0` branch (e.g., add `ompi` to the `greek` field in `VERSION) to make it clear that this is the OMPI PRRTE
+    * **NOTE:** There will *never* be a standalone OMPI PRRTE `v3.0.x` release.  All releases will *always* be through the main Open MPI release.
+    * At any time / as we see fit, we can cherry-pick any commits that end up on the upstream PRRTE `v3.0` branch down to the OMPI fork
     * This actually frees us to release Open MPI v5.0.x *at any time*, because we can control the version number that it is released in it -- i.e., that "PRRTE" is uniquely identified.  We don't have to bug Ralph for a release.
-    * We don't know exactly how the community PRRTE `3.0.x` series is going to progress -- i.e., how many more commits and/or releases there will be on it.
-    * It is unlikely we that will ever do anything unique on the OMPI PRRTE `3.0.x` branch: its purpose is to act as a staging ground and unique version identifier to be bundled in Open MPI v5.0.x releases
-    * If activity stops on the upstream PRRTE `3.0.x` branch, we *can* put unique bug fix commits on the OMPI PRRTE `3.0.x` branch (i.e., that aren't on the upstream PRRTE `3.0.x` branch).
-    * The hope is that the Open MPI v5.0.x series will be replaced by the v6.0.x series in the "near future" so that we move forward and the maintenance of the OMPI PRRTE `3.0.x` branch becomes less of an issue over time
+    * We don't know exactly how the community PRRTE `v3.0.x` series is going to progress -- i.e., how many more commits and/or releases there will be on it.
+    * It is unlikely we that will ever do anything unique on the OMPI PRRTE `v3.0` branch: its purpose is to act as a staging ground and unique version identifier to be bundled in Open MPI v5.0.x releases
+    * If activity stops on the upstream PRRTE `v3.0` branch, we *can* put unique bug fix commits on the OMPI PRRTE `v3.0` branch (i.e., that aren't on the upstream PRRTE `v3.0` branch).
+    * The hope is that the Open MPI v5.0.x series will be replaced by the v6.0.x series in the "near future" so that we move forward and the maintenance of the OMPI PRRTE `v3.0` branch becomes less of an issue over time
