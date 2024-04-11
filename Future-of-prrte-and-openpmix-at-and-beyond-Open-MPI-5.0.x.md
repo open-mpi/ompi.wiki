@@ -38,3 +38,6 @@ Two different paths:
     * It is unlikely we that will ever do anything unique on the OMPI PRRTE `v3.0` branch: its purpose is to act as a staging ground and unique version identifier to be bundled in Open MPI v5.0.x releases
     * If activity stops on the upstream PRRTE `v3.0` branch, we *can* put unique bug fix commits on the OMPI PRRTE `v3.0` branch (i.e., that aren't on the upstream PRRTE `v3.0` branch).
     * The hope is that the Open MPI v5.0.x series will be replaced by the v6.0.x series in the "near future" so that we move forward and the maintenance of the OMPI PRRTE `v3.0` branch becomes less of an issue over time
+
+Comments:
+ - Q: Would it be useful to explicitly change package name for forked "ompi prrte" version so that it never escapes and causes confusion? I'm thinking specifically about change to `AC_INIT` that would result in something like "prrte-oe" (PRRTE Open MPI Edition) or the like. This could be in addition to change of the `GREEK` change for version.
