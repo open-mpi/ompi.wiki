@@ -23,5 +23,12 @@ Two different paths:
          * Rename all PRRTE executables and/or libraries so that we don't conflict with an actual PRRTE install
          * Make it so `mpirun` doesn't have to fork/exec a 2nd executable
          * Integrate the PRRTE docs/man pages into OMPI docs/man pages
+         * Move the code out of the `open-mpi/prrte` repo into the main `open-mpi/ompi` repo (i.e., eventually, there will be no need for a git submodule)
          * ... etc.
 1. Open MPI `v5.0.x` branch
+    * Note: The PRRTE submodule in the OMPI `v5.0.x` branch is currently tracking the upstream PRRTE `3.0.x` branch
+    * We can re-orient the Open MPI PRRTE submodule to point to the OMPI PRRTE, on the same `3.0.x` branch
+    * We can change the version number on the OMPI PRRTE `3.0.x` branch (e.g., add `ompi` to the `greek` field in `VERSION) to make it clear that this is the OMPI PRRTE
+    * We can keep cherry-picking any commits that end up on the upstream PRRTE `3.0.x` branch down to the OMPI fork
+    * **NOTE:** There will *never* be a standalone OMPI PRRTE `3.0.x` release.  All releases will *always* be through the main Open MPI release.
+    * This actually frees us to release Open MPI v5.0.x *at any time*, because we can control the version number that it is released it.
