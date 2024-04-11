@@ -62,6 +62,8 @@ Please add Agenda items we need to discuss here.
   * shared memory plans for 5.1 and beyond
   * one-sided operations
 
+* PRRTe future topic
+
 * [[Proposed v5.1.x feature list|5.1.x-Feature-List]]
 
 * For OFI group
