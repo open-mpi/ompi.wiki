@@ -41,3 +41,4 @@ Two different paths:
 
 Comments:
  - Q: Would it be useful to explicitly change package name for forked "ompi prrte" version so that it never escapes and causes confusion? I'm thinking specifically about change to `AC_INIT` that would result in something like "prrte-oe" (PRRTE Open MPI Edition) or the like. This could be in addition to change of the `GREEK` change for version.
+   - This might also help for executables that we need to install for RTE info,  e.g., `prte_info` would become `prte-oe_info`.
