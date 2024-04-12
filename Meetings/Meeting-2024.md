@@ -12,11 +12,12 @@ Meeting logistics:
   * [Hampton Inn Austin/Oak Hill](
     https://www.hilton.com/en/hotels/ausohhx-hampton-austin-oak-hill/?SEO_id=GMB-AMER-HX-AUSOHHX&y_source=1_MjA4NDc0MC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D)
 
-# Webex information
+# Remote attendance information
 
-[This is a link to a non-public repo for the Webex info](https://github.com/open-mpi/ompi-tests/wiki/Webex-info) (posting Webex links publicly just invites spam; sorry folks).
+The meeting rooms are integrated with MSTeams, there will be separate link for every day to attend the meeting for remote participants. 
+[This is a link to a non-public repo for the info](https://github.com/open-mpi/ompi-tests/wiki/Webex-info) (posting links publicly just invites spam; sorry folks).
 
-If you do not have access to the non-public repo, please email Jeff Squyres to get the Webex info.
+If you do not have access to the non-public repo, please email Jeff Squyres.
 
 # Attendance
 
