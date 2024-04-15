@@ -13,9 +13,9 @@
 * Next release end of Q1. Jeff and Brian will take it on a as-needed basis.
 
 # v5.0.x
-* [New issues since v5.0.2](https://github.com/open-mpi/ompi/issues?q=is%3Aissue+is%3Aopen+created%3A%3E%3D2024-02-06+label%3A%22Target%3A+v5.0.x%22+)
-* [Open PRs since v5.0.2](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aopen+created%3A%3E%3D2024-02-06+label%3A%22Target%3A+v5.0.x%22+)
-* [Closed/Merged PRs since v5.0.2](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aclosed+created%3A%3E%3D2024-02-07+label%3A%22Target%3A+v5.0.x%22+)
+* [New issues since v5.0.3](https://github.com/open-mpi/ompi/issues?q=is%3Aissue+is%3Aopen+created%3A%3E%3D2024-04-09+label%3A%22Target%3A+v5.0.x%22+)
+* [Open PRs since v5.0.3](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aopen+created%3A%3E%3D2024-04-09+label%3A%22Target%3A+v5.0.x%22+)
+* [Closed/Merged PRs since v5.0.3](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aclosed+created%3A%3E%3D2024-04-09+label%3A%22Target%3A+v5.0.x%22+)
 * [v5.0.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v5.0.x%22)
 * [v5.0.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+-label%3Aquestion+); [v5.0.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+label%3Aquestion)
 
