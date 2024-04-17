@@ -18,25 +18,30 @@ Below, we'll go through each separately.
      * We'll never build against an external PRRTE
      * We'll always build our internal OMPI PRRTE
      * Open MPI's `mpirun` will always use our internal OMPI PRTE
-     * Any bugs that are found are viewed as bugs in `mpirun` -- the fact that it used a fork of the community PRRTE is just an implementation detail.  It will be up to us / the OMPI community to fix the problem (not the PRRTE community).  We have options on how to fix such things: e.g., 
+     * Any bugs that are found are viewed as bugs in `mpirun` -- the fact that it used a fork of the community PRRTE is just an implementation detail.  It will be up to us / the OMPI community to fix the problem (not the PRRTE community).  We have options on how to fix such things: e.g.,
          * fix them in the upstream/community and cherry-pick or back-port the change back to the OMPI PRRTE, or
          * fix them directly in the OMPI PRRTE
 * Over time, we can improve the integration of the OMPI PRRTE into OMPI, for example (but not limited to):
+     * Move the code out of the `open-mpi/prrte` repo into the main `open-mpi/ompi` repo (i.e., eventually, there will be no need for a git submodule)
      * Move it out of the `3rd-party` tree
      * No longer build unnecessary PRRTE executables and/or libraries
+       (e.g., `prun` and `psched` and `pprte_info`)
+          * Might be a good idea to do this sooner rather than later (it's also pretty easy to do)
      * Rename all PRRTE executables and/or libraries so that we don't conflict with an actual PRRTE install
      * Make it so `mpirun` doesn't have to fork/exec a 2nd executable
      * Integrate the PRRTE docs/man pages into OMPI docs/man pages
      * Remove `schizo` and only have an OMPI personality
      * Remove other parts of PRRTE that Open MPI is not using
-          * An obvious/easy win would be to remove the PRTE binaries `prun` and `psched`.
-     * Move the code out of the `open-mpi/prrte` repo into the main `open-mpi/ompi` repo (i.e., eventually, there will be no need for a git submodule)
+     * Deprecate PRRTE MCA params
+         * Probably need to alias them for at least a few versions so
+           that they keep working for a while
+         * But we should eventually get rid of them (v7.0.x?)
 
 # Open MPI `v5.0.x` branch
 
 * Note: The PRRTE submodule in the OMPI `v5.0.x` branch is currently tracking the upstream PRRTE `v3.0` branch
 * We can re-orient the Open MPI PRRTE submodule to point to the OMPI PRRTE, on the same `v3.0` branch
-* We can change the version number on the OMPI PRRTE `v3.0` branch (e.g., add `ompi` to the `greek` field in `VERSION) to make it clear that this is the OMPI PRRTE
+* We can change the version number on the OMPI PRRTE `v3.0` branch (e.g., add `ompi` to the `greek` field in `VERSION`) to make it clear that this is the OMPI PRRTE
 * **NOTE:** There will *never* be a standalone OMPI PRRTE `v3.0.x` release.  All releases will *always* be through the main Open MPI release.
 * At any time / as we see fit, we can cherry-pick any commits that end up on the upstream PRRTE `v3.0` branch down to the OMPI fork
 * This actually frees us to release Open MPI v5.0.x *at any time*, because we can control the version number that it is released in it -- i.e., that "PRRTE" is uniquely identified.  We don't have to bug Ralph for a release.
@@ -49,3 +54,16 @@ Below, we'll go through each separately.
 
 * Q: Would it be useful to explicitly change package name for forked "ompi prrte" version so that it never escapes and causes confusion? I'm thinking specifically about change to `AC_INIT` that would result in something like "prrte-oe" (PRRTE Open MPI Edition) or the like. This could be in addition to change of the `GREEK` change for version.
    - This might also help for executables that we need to install for RTE info,  e.g., `prte_info` would become `prte-oe_info`.
+   - [Jeff] FWIW, I'm not too worried about this.  As PRRTE becomes an
+     internal implementation detail, I think it'll get harder to
+     actually extract it and use it separately.  As we fold the code
+     back into Open MPI, it'll cease to be a separate entity, anyway.
+
+     Meaning: I think that adding `ompi` to the `greek` in PRRTE's
+     `VERSION` file is sufficient to differentiate this PRRTE from the
+     upstream PRRTE.  At least in the beginning, we'll really just be
+     shipping a slightly patched version of PRTE, and the `ompi`
+     designation in the version number is sufficient, IMHO.
+
+     That being said, I won't object if someone wants to do a more
+     significant rename, but I'm not sure it's worth the effort.
