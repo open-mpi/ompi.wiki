@@ -72,6 +72,10 @@ Please add Agenda items we need to discuss here.
   * [[Proposed v5.1.x feature list|5.1.x-Feature-List]]
   * [[Proposed v6.0.x feature list|6.0.x-FeatureList]]
 
+* What to do about SLURM?
+  * See https://github.com/open-mpi/ompi/issues/12471
+  * Ralph can attend via dialup to help with this discussion
+
 * For OFI group
   * Adopt libfabric 2.0 API?
   * Adopt [dma-buf API](https://github.com/ofiwg/libfabric/blob/main/man/fi_mr.3.md#dmabuf) 
