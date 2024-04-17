@@ -52,6 +52,7 @@ Please add Agenda items we need to discuss here.
   * Memory kind info objects
 
 * Support for MPI 4.2(?) ABI (https://github.com/mpi-forum/mpi-issues/issues/751)
+  * Operative question: when is MPI v4.2 expected to be ratified?
 
 * Collective Operations
   * xhc/shared memory collectives
