@@ -64,8 +64,12 @@ Please add Agenda items we need to discuss here.
   * one-sided operations
 
 * PRRTe future topic
+  * [[Notes from PRRTE logistics discussion|Future-of-prrte-and-openpmix-at-and-beyond-Open-MPI-5.0.x]]
 
-* [[Proposed v5.1.x feature list|5.1.x-Feature-List]]
+* Review previously-created wiki pages for 5.1.x and 6.0.x
+  * These were made a long time ago; it would probably be good to re-evaluate, see which items are realistic, which will actually happen, etc.  Timing / version numbers may change / consolidate, too, if we re-integrate PRRTE for v6.0.x (e.g., is doing a v5.1.x worth it at all?).
+  * [[Proposed v5.1.x feature list|5.1.x-Feature-List]]
+  * [[Proposed v6.0.x feature list|6.0.x-FeatureList]]
 
 * For OFI group
   * Adopt libfabric 2.0 API?
