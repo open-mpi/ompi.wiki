@@ -79,3 +79,6 @@ Please add Agenda items we need to discuss here.
 * For OFI group
   * Adopt libfabric 2.0 API?
   * Adopt [dma-buf API](https://github.com/ofiwg/libfabric/blob/main/man/fi_mr.3.md#dmabuf) 
+
+* Misc
+  * MPI_Info_set handling https://github.com/open-mpi/ompi/pull/11823
