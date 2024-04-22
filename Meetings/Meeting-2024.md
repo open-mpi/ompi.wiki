@@ -87,3 +87,4 @@ Please add Agenda items we need to discuss here.
      * For v5.0.x, we have md5, sha1, and sha256 checksums in the HTML on the download page.
      * Should we have these values in (more easily) machine-readable formats somewhere?
      * Should we be to cryptographically signing releases somehow?  (tarballs do not support signatures)
+     * What do others do (e.g., GNU projects)?
