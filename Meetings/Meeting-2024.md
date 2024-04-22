@@ -82,3 +82,4 @@ Please add Agenda items we need to discuss here.
 
 * Misc
   * MPI_Info_set handling https://github.com/open-mpi/ompi/pull/11823
+  * What is the bar for merging something into main ? Just a successful CI pass ? What if there are complains from the rest of the community ? What is the solution is known to be partial and incomplete ?
