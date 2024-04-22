@@ -83,3 +83,7 @@ Please add Agenda items we need to discuss here.
 * Misc
   * MPI_Info_set handling https://github.com/open-mpi/ompi/pull/11823
   * What is the bar for merging something into main ? Just a successful CI pass ? What if there are complains from the rest of the community ? What is the solution is known to be partial and incomplete ?
+  * Should we enable better downstream build pipeline security for those downloading from open-mpi.org?
+     * For v5.0.x, we have md5, sha1, and sha256 checksums in the HTML on the download page.
+     * Should we have these values in (more easily) machine-readable formats somewhere?
+     * Should we be to cryptographically signing releases somehow?  (tarballs do not support signatures)
