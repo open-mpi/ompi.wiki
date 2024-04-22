@@ -44,7 +44,7 @@ Please add Agenda items we need to discuss here.
   * Big count 
     - Generate bigcount interfaces for Fortran and C - (https://github.com/open-mpi/ompi/pull/12226)
     - Standard ABI generation code and library refactor - (https://github.com/open-mpi/ompi/pull/12003)
-    - COLL framework needs work to support MPI Bigcount (https://github.com/open-mpi/ompi/issues/12336)
+    - COLL framework needs work to support MPI Bigcount - (https://github.com/open-mpi/ompi/pull/12478) 
     - Big Count Collective Test Suite: (https://github.com/open-mpi/ompi-tests-public/pull/15)
   * MPI_T events 
     -  (https://github.com/open-mpi/ompi/pull/9606)
