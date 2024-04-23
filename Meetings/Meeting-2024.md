@@ -79,7 +79,6 @@ Please add Agenda items we need to discuss here.
 * For OFI group
   * Adopt libfabric 2.0 API?
   * Adopt [dma-buf API](https://github.com/ofiwg/libfabric/blob/main/man/fi_mr.3.md#dmabuf) 
-  * process to NIC affinity issue
   * mtl/ofi vs. btl/ofi performance differences
 
 * Misc
