@@ -78,6 +78,8 @@ Please add Agenda items we need to discuss here.
 
   _IPC support in accelerators for 5.1.  In main no components outside of accelerator framework make cuda calls.  We do need IPC support in accelerator/cuda component._
 
+  _GMAC parameter support?  PMIx may have something similar.  Idea would be to change priorities for accelerator related components without having to set multiple MCA parameters._
+
 * PRRTe future topic
   * [[Notes from PRRTE logistics discussion|Future-of-prrte-and-openpmix-at-and-beyond-Open-MPI-5.0.x]]
 
