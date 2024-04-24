@@ -49,7 +49,8 @@ Please add Agenda items we need to discuss here.
     - Related datatype PR - (https://github.com/open-mpi/ompi/pull/12351)
   * MPI_T events 
     -  (https://github.com/open-mpi/ompi/pull/9606)
-* Support for MPI 4.1 compliance
+
+* Support for MPI 4.1 compliance (https://github.com/open-mpi/ompi/projects/4)
   * Memory kind info objects
 
 * Support for MPI 4.2(?) ABI (https://github.com/mpi-forum/mpi-issues/issues/751)
