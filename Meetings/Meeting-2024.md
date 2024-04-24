@@ -74,6 +74,8 @@ Please add Agenda items we need to discuss here.
   * Collective configuration file
   * Memory allocation caching
 
+  _Possibly drop HCOLL in 6.0.  Could we combine/migrate some of adapt algorithms to libnbc?  No not really, they use different approaches to non-blocking collectives.  Coll framework has many components - can we possibly remove some of them?  sm?_
+
 * Accelerator support
   * shared memory plans for 5.1 and beyond
   * one-sided operations
@@ -83,6 +85,8 @@ Please add Agenda items we need to discuss here.
   _GMAC parameter support?  PMIx may have something similar.  Idea would be to change priorities for accelerator related components without having to set multiple MCA parameters._
 
   _Joseph working on PR 12356 - https://github.com/open-mpi/ompi/pull/12356 and 12318 - https://github.com/open-mpi/ompi/pull/12318 related to accelerator support._
+
+  _Did not discuss one-sided operations._
 
 * PRRTe future topic
   * [[Notes from PRRTE logistics discussion|Future-of-prrte-and-openpmix-at-and-beyond-Open-MPI-5.0.x]]
