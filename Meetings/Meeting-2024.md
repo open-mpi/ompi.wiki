@@ -57,6 +57,7 @@ Please add Agenda items we need to discuss here.
     - ROMIO refresh
   * MPI_T events 
     -  (https://github.com/open-mpi/ompi/pull/8057)
+    _How important is this feature?  Joseph will ping scorep folks to see if they are planning MPI_T events._
 
 * Support for MPI 4.1 compliance (https://github.com/open-mpi/ompi/projects/4)
   * Memory kind info objects
