@@ -48,7 +48,7 @@ Please add Agenda items we need to discuss here.
     - Standard ABI generation code and library refactor - (https://github.com/open-mpi/ompi/pull/12003)
     - COLL framework needs work to support MPI Bigcount - (https://github.com/open-mpi/ompi/pull/12478)
 
-      _Group consensus was to go with extending mca_coll_base_comm_coll_t to add '\_c' entry points for functions that involve vector arguments of count/displacements.  May be some outstanding issues with datatype convertor functions._
+      _Group consensus was to go with extending mca_coll_base_comm_coll_t to add '\_c' entry points for functions that involve vector arguments of count/displacements.  May be some outstanding issues with datatype convertor functions.  Discussed having a partial PR which only changes signatures of non v/w collectives._
     - Big Count Collective Test Suite: (https://github.com/open-mpi/ompi-tests-public/pull/15)
     - Related datatype PR - (https://github.com/open-mpi/ompi/pull/12351)
     - ROMIO refresh
