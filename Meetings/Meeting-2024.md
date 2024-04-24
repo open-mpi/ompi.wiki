@@ -49,7 +49,7 @@ Please add Agenda items we need to discuss here.
     - Related datatype PR - (https://github.com/open-mpi/ompi/pull/12351)
     - ROMIO refresh
   * MPI_T events 
-    -  (https://github.com/open-mpi/ompi/pull/9606)
+    -  (https://github.com/open-mpi/ompi/pull/8057)
 
 * Support for MPI 4.1 compliance (https://github.com/open-mpi/ompi/projects/4)
   * Memory kind info objects
