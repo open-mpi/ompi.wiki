@@ -82,6 +82,8 @@ Please add Agenda items we need to discuss here.
 
   _GMAC parameter support?  PMIx may have something similar.  Idea would be to change priorities for accelerator related components without having to set multiple MCA parameters._
 
+  _Joseph working on PR 12356 - https://github.com/open-mpi/ompi/pull/12356 and 12318 - https://github.com/open-mpi/ompi/pull/12318 related to accelerator support._
+
 * PRRTe future topic
   * [[Notes from PRRTE logistics discussion|Future-of-prrte-and-openpmix-at-and-beyond-Open-MPI-5.0.x]]
 
