@@ -47,6 +47,7 @@ Please add Agenda items we need to discuss here.
     - COLL framework needs work to support MPI Bigcount - (https://github.com/open-mpi/ompi/pull/12478) 
     - Big Count Collective Test Suite: (https://github.com/open-mpi/ompi-tests-public/pull/15)
     - Related datatype PR - (https://github.com/open-mpi/ompi/pull/12351)
+    - ROMIO refresh
   * MPI_T events 
     -  (https://github.com/open-mpi/ompi/pull/9606)
 
