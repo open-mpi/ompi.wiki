@@ -62,7 +62,7 @@ Please add Agenda items we need to discuss here.
 * Support for MPI 4.1 compliance (https://github.com/open-mpi/ompi/projects/4)
   * Memory kind info objects
 
-  _Edgar presents some slides summarizing this MPI 4.1 feature.  Discussion of mpi\_assert\_memory\_alloc\_kinds.  How would we actually use this with Open MPI?  Slides also show work items.  Some work required in prrte._
+  _Edgar presents some slides summarizing this MPI 4.1 feature.  Discussion of mpi\_assert\_memory\_alloc\_kinds.  How would we actually use this with Open MPI?  Slides also show work items.  Some work required in prrte.  Discuss lazy init of cuda, etc.  We may not be able to do that much optimization based on memory kinds anyway out side of ptr check.  Some discussion of the complications of restrictors and how that may complicate actually using this kind info for Open MPI internally.  Also Open MPI can be configured with multiple device type support.  Do we need to support different device types concurrently?  Accelerator framework currently not set up to deal with this, it allows only one component to be active.  Discuss multiple devices of a single type.   Right now cuda and rocm not making use of APIs that use device IDs, but could, at least for cuda.  Maybe items for a 6.0 release?_
 
 * Support for MPI 4.2(?) ABI (https://github.com/mpi-forum/mpi-issues/issues/751)
   * Operative question: when is MPI v4.2 expected to be ratified?
