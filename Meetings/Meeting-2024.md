@@ -62,6 +62,8 @@ Please add Agenda items we need to discuss here.
 * Support for MPI 4.1 compliance (https://github.com/open-mpi/ompi/projects/4)
   * Memory kind info objects
 
+  _Edgar presents some slides summarizing this MPI 4.1 feature.  Discussion of mpi\_assert\_memory\_alloc\_kinds.  How would we actually use this with Open MPI?  Slides also show work items.  Some work required in prrte._
+
 * Support for MPI 4.2(?) ABI (https://github.com/mpi-forum/mpi-issues/issues/751)
   * Operative question: when is MPI v4.2 expected to be ratified?
   * related PR (https://github.com/open-mpi/ompi/pull/12033)
@@ -105,3 +107,6 @@ Please add Agenda items we need to discuss here.
      * Should we have these values in (more easily) machine-readable formats somewhere?
      * Should we be to cryptographically signing releases somehow?  (tarballs do not support signatures)
      * What do others do (e.g., GNU projects)?
+
+* Action items
+  * Joseph will ping scorep folks about interest in MPI_T events.
