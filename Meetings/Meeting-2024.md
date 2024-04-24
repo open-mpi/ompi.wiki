@@ -56,6 +56,7 @@ Please add Agenda items we need to discuss here.
 
 * Support for MPI 4.2(?) ABI (https://github.com/mpi-forum/mpi-issues/issues/751)
   * Operative question: when is MPI v4.2 expected to be ratified?
+  * related PR (https://github.com/open-mpi/ompi/pull/12033)
 
 * Collective Operations
   * xhc/shared memory collectives
