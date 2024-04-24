@@ -46,6 +46,7 @@ Please add Agenda items we need to discuss here.
     - Standard ABI generation code and library refactor - (https://github.com/open-mpi/ompi/pull/12003)
     - COLL framework needs work to support MPI Bigcount - (https://github.com/open-mpi/ompi/pull/12478) 
     - Big Count Collective Test Suite: (https://github.com/open-mpi/ompi-tests-public/pull/15)
+    - Related datatype PR - (https://github.com/open-mpi/ompi/pull/12351)
   * MPI_T events 
     -  (https://github.com/open-mpi/ompi/pull/9606)
 * Support for MPI 4.1 compliance
