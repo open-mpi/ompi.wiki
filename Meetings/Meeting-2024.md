@@ -125,6 +125,7 @@ Please add Agenda items we need to discuss here.
   * Adopt libfabric 2.0 API?
   * Adopt [dma-buf API](https://github.com/ofiwg/libfabric/blob/main/man/fi_mr.3.md#dmabuf) 
   * mtl/ofi vs. btl/ofi performance differences
+  _Edgar looking at the CXI provider and noticing the BTL/OFI pt2pt inter-node performance._
 
 * Misc
   * MPI_Info_set handling https://github.com/open-mpi/ompi/pull/11823
