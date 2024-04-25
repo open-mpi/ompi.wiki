@@ -88,6 +88,10 @@ Please add Agenda items we need to discuss here.
 
   _Could use an easy to report way to determine what component/algorithm is being used for a collective op - maybe targeted for debugging case._
 
+  _Do we still need smdirect PR - https://github.com/open-mpi/ompi/pull/10470?_
+
+  _Agree to remove coll/sm component._
+
 * Accelerator support
   * shared memory plans for 5.1 and beyond
   * one-sided operations
