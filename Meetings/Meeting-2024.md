@@ -78,7 +78,7 @@ Please add Agenda items we need to discuss here.
 
 _AWS focusing on optimizing collectives for EFA libfabric provider.  Using MTL.  Focus on HAN optimization - alltoall/alltoallv.  Focus on Tuned/base - allreduce, allgather, reduce. Also working on a selection algorithm.  Also considering a decision file based approach.  PRs open for many of these._
 
-_Quite a few PRs open right now for various collective algorithms: XHC, smdirect, acoll, coll/am.  Should we start merging some of these in?  _
+_Quite a few PRs open right now for various collective algorithms: XHC, smdirect, acoll, coll/am.  Should we start merging some of these in?_
 
 * Accelerator support
   * shared memory plans for 5.1 and beyond
