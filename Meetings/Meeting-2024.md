@@ -86,6 +86,8 @@ Please add Agenda items we need to discuss here.
 
   _Joseph working on PR 12356 - https://github.com/open-mpi/ompi/pull/12356 and 12318 - https://github.com/open-mpi/ompi/pull/12318 related to accelerator support._
 
+  _Discuss implications of RDMA BUF method of memory registration._
+
   _Did not discuss one-sided operations._
 
 * PRRTe future topic
