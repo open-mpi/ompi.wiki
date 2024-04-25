@@ -119,4 +119,4 @@ Please add Agenda items we need to discuss here.
      * What do others do (e.g., GNU projects)?
 
 * Action items
-  * Joseph will ping scorep folks about interest in MPI_T events.
+  * Joseph will ping scorep folks about interest in MPI_T events. (**DONE**).  Marc Andre says on the list for ScoreP.  Tau using it and some unreleased version of MPI Advisor.  
