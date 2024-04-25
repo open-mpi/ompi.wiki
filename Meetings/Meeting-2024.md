@@ -82,7 +82,7 @@ Please add Agenda items we need to discuss here.
 
   _Lots of discussion about selection and priority of components._ 
 
-  _Discuss whether to merge in https://github.com/open-mpi/ompi/pull/11418._
+  _Discuss whether to merge in https://github.com/open-mpi/ompi/pull/11418.  George will ping PR author to see about level of commitment and if author or his org will support, go ahead with merge._
 
 * Accelerator support
   * shared memory plans for 5.1 and beyond
@@ -128,3 +128,4 @@ Please add Agenda items we need to discuss here.
 
 * Action items
   * Joseph will ping scorep folks about interest in MPI_T events. (**DONE**).  Marc Andre says on the list for ScoreP.  Tau using it and some unreleased version of MPI Advisor.  
+  * George will ping author of PR 11418 about level of commitment to determine whether to merge this PR into main.
