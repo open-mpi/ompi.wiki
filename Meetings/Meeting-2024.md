@@ -114,6 +114,8 @@ Please add Agenda items we need to discuss here.
 * Review previously-created wiki pages for 5.1.x and 6.0.x in the context of planning for Open MPI vNEXT
   * These were made a long time ago; it would probably be good to re-evaluate, see which items are realistic, which will actually happen, etc.  Timing / version numbers may change / consolidate, too, if we re-integrate PRRTE for v6.0.x (e.g., is doing a v5.1.x worth it at all?).
   * [[Proposed v6.0.x feature list|6.0.x-Feature-List]]
+  
+  _Following PRRTE discussion it was decided that releasing a 5.1.x is unlikely and so discussed features targeting a 6.0.x release._
 
 * What to do about SLURM?
   * See https://github.com/open-mpi/ompi/issues/12471
@@ -139,3 +141,4 @@ Please add Agenda items we need to discuss here.
 * Action items
   * Joseph will ping scorep folks about interest in MPI_T events. (**DONE**).  Marc Andre says on the list for ScoreP.  Tau using it and some unreleased version of MPI Advisor.  
   * George will ping author of PR 11418 about level of commitment to determine whether to merge this PR into main.
+  * Howard will work with Edgar on OFI BTL performance issues.
