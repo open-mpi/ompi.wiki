@@ -82,6 +82,8 @@ Please add Agenda items we need to discuss here.
 
   _Lots of discussion about selection and priority of components._ 
 
+  _Discuss whether to merge in https://github.com/open-mpi/ompi/pull/11418._
+
 * Accelerator support
   * shared memory plans for 5.1 and beyond
   * one-sided operations
