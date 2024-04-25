@@ -32,8 +32,7 @@ Generic Git information:
 ## Development Documents
 * [[Future - Proposed v6.0.x feature list|6.0.x-Feature-List]]
 * [[Proposed v5.0.x feature list|5.0.x-FeatureList]]
-* [[Pproposed v5.0.x feature list|5.0.x-FeatureList]]
-* [[Pproposed v4.1.x feature list|4.1.x-FeatureList]]
+* [[Proposed v4.1.x feature list|4.1.x-FeatureList]]
 * [[Old proposed v4.0.x feature list|4.0.x-FeatureList]]
 * [[Are you a new developer to the Open MPI project?|NewDeveloper]]
 * [[Open MPI project infrastructure|infrastructure]]
