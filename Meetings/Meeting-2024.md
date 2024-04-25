@@ -86,7 +86,7 @@ Please add Agenda items we need to discuss here.
 
   _Joseph working on PR 12356 - https://github.com/open-mpi/ompi/pull/12356 and 12318 - https://github.com/open-mpi/ompi/pull/12318 related to accelerator support._
 
-  _Discuss implications of RDMA BUF method of memory registration._
+  _Discuss implications of RDMABUF method of memory registration.  Currently this is being used within some Libfabric providers and UCX.  At this point it does not appear that we need to handle dmabuf registration within Open MPI itself.  This might change if network providers require using dmabuf methods for memory registration._
 
   _Did not discuss one-sided operations._
 
