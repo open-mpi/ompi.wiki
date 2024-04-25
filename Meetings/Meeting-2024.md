@@ -84,6 +84,10 @@ Please add Agenda items we need to discuss here.
 
   _Discuss whether to merge in https://github.com/open-mpi/ompi/pull/11418.  George will ping PR author to see about level of commitment and if author or his org will support, go ahead with merge._
 
+  _Agree to merge in the acoll PR https://github.com/open-mpi/ompi/pull/12484 once it passes CI._
+
+  _Could use an easy to report way to determine what component/algorithm is being used for a collective op - maybe targeted for debugging case._
+
 * Accelerator support
   * shared memory plans for 5.1 and beyond
   * one-sided operations
