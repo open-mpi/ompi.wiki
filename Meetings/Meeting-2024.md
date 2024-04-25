@@ -109,6 +109,8 @@ Please add Agenda items we need to discuss here.
 * PRRTe future topic
   * [[Notes from PRRTE logistics discussion|Future-of-prrte-and-openpmix-at-and-beyond-Open-MPI-5.0.x]]
 
+  _Jeff reviews where we are at with this.  Idea is to switch over to a forked/modified slightly PRRTE for a 6.0.x branch/release.  Ralph points out changing launcher (even if just switch to using a PRRTE fork) would be ill advised for the 5.0.x or even 5.1.x branch as packagers will be very unhappy.  They only want to do packaging changes at major version number changes.   So we would only do this if absolutely necessary. Discussion of debugger support.  Ralph thinks this should be okay as these tools use(or should be using) the PMIx tools interface._
+
 * Review previously-created wiki pages for 5.1.x and 6.0.x in the context of planning for Open MPI vNEXT
   * These were made a long time ago; it would probably be good to re-evaluate, see which items are realistic, which will actually happen, etc.  Timing / version numbers may change / consolidate, too, if we re-integrate PRRTE for v6.0.x (e.g., is doing a v5.1.x worth it at all?).
   * [[Proposed v5.1.x feature list|5.1.x-Feature-List]]
