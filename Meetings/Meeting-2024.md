@@ -76,9 +76,11 @@ Please add Agenda items we need to discuss here.
 
   _Possibly drop HCOLL in 6.0.  Could we combine/migrate some of adapt algorithms to libnbc?  No not really, they use different approaches to non-blocking collectives.  Coll framework has many components - can we possibly remove some of them?  sm?_
 
-_AWS focusing on optimizing collectives for EFA libfabric provider.  Using MTL.  Focus on HAN optimization - alltoall/alltoallv.  Focus on Tuned/base - allreduce, allgather, reduce. Also working on a selection algorithm.  Also considering a decision file based approach.  PRs open for many of these._
+   _AWS focusing on optimizing collectives for EFA libfabric provider.  Using MTL.  Focus on HAN optimization - alltoall/alltoallv.  Focus on Tuned/base - allreduce, allgather, reduce. Also working on a selection algorithm.  Also considering a decision file based approach.  PRs open for many of these._
 
-_Quite a few PRs open right now for various collective algorithms: XHC, smdirect, acoll, coll/am.  Should we start merging some of these in?_
+   _Quite a few PRs open right now for various collective algorithms: XHC, smdirect, acoll, coll/am.  Should we start merging some of these in?_
+
+  _Lots of discussion about selection and priority of components._ 
 
 * Accelerator support
   * shared memory plans for 5.1 and beyond
