@@ -100,6 +100,8 @@ Please add Agenda items we need to discuss here.
   * See https://github.com/open-mpi/ompi/issues/12471
   * Ralph can attend via dialup to help with this discussion
 
+  _The problem starts with SLURM release 23.11.  SchedMD made changes both to the environment variables describing job id, etc.  that impact the PRRTE RAS system's discovery mechanism._
+
 * For OFI group
   * Adopt libfabric 2.0 API?
   * Adopt [dma-buf API](https://github.com/ofiwg/libfabric/blob/main/man/fi_mr.3.md#dmabuf) 
