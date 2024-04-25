@@ -98,7 +98,7 @@ Please add Agenda items we need to discuss here.
 
   _IPC support in accelerators for 5.1.  In main no components outside of accelerator framework make cuda calls.  We do need IPC support in accelerator/cuda component._
 
-  _GMAC parameter support?  PMIx may have something similar.  Idea would be to change priorities for accelerator related components without having to set multiple MCA parameters._
+  _GAMAC parameter support?  PMIx may have something similar.  Idea would be to change priorities for accelerator related components without having to set multiple MCA parameters._
 
   _Joseph working on PR 12356 - https://github.com/open-mpi/ompi/pull/12356 and 12318 - https://github.com/open-mpi/ompi/pull/12318 related to accelerator support._
 
