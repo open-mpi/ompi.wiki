@@ -120,7 +120,7 @@ Please add Agenda items we need to discuss here.
   * See https://github.com/open-mpi/ompi/issues/12471
   * Ralph can attend via dialup to help with this discussion
 
-  _The problem starts with SLURM release 23.11.  SchedMD made changes both to the environment variables describing job id, etc.  that impact the PRRTE RAS system's discovery mechanism._
+  _The problem starts with SLURM release 23.11.  SchedMD made changes both to the environment variables describing job id, etc.  that impact the PRRTE RAS system's discovery mechanism.  Ralph has been engaging SchedMD about ways to fix this recurring problem.  Current plan is SchedMD is going to supply a supplementary library that PRRTE ras and plm components can use for allocation discovery and daemon launch._
 
 * For OFI group
   * Adopt libfabric 2.0 API?
