@@ -25,7 +25,7 @@ Below, we'll go through each separately.
      * Move the code out of the `open-mpi/prrte` repo into the main `open-mpi/ompi` repo (i.e., eventually, there will be no need for a git submodule)
      * Move it out of the `3rd-party` tree
      * No longer build unnecessary PRRTE executables and/or libraries
-       (e.g., `prun` and `psched` and `pprte_info`)
+       (e.g., `prun` and `psched` and `prte_info`)
           * Might be a good idea to do this sooner rather than later (it's also pretty easy to do)
      * Rename all PRRTE executables and/or libraries so that we don't conflict with an actual PRRTE install
      * Make it so `mpirun` doesn't have to fork/exec a 2nd executable
