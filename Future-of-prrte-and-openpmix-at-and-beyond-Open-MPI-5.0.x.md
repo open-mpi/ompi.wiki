@@ -37,7 +37,7 @@ Below, we'll go through each separately.
            that they keep working for a while
          * But we should eventually get rid of them (v7.0.x?)
 
-# Open MPI `v5.0.x` branch
+# Open MPI `v5.x` release stream
 
 * Note: The PRRTE submodule in the OMPI `v5.0.x` branch is currently tracking the upstream PRRTE `v3.0` branch
 * We can re-orient the Open MPI PRRTE submodule to point to the OMPI PRRTE, on the same `v3.0` branch
