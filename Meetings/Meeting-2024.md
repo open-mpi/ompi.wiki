@@ -137,6 +137,9 @@ Maybe a native version is more important to MPICH community?  Or maybe we have t
 
 * For OFI group
   * Adopt libfabric 2.0 API?
+
+  _way too soon to worry about this._
+
   * Adopt [dma-buf API](https://github.com/ofiwg/libfabric/blob/main/man/fi_mr.3.md#dmabuf) 
 
    _Discussed.  At this point this is being handled internally in UCX and OFI providers of interest - certainly for CUDA, ROCM, and ZE devices now.  May need to reconsider if long term path is to require OFI?/UCX consumers to manage rdmabuf registrations._
