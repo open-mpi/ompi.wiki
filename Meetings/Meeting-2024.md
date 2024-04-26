@@ -100,7 +100,7 @@ Maybe a native version is more important to MPICH community?  Or maybe we have t
 
   _Could use an easy to report way to determine what component/algorithm is being used for a collective op - maybe targeted for debugging case._
 
-  _Do we still need smdirect PR - https://github.com/open-mpi/ompi/pull/10470?_
+  _Do we still need smdirect PR - https://github.com/open-mpi/ompi/pull/10470? (decided to leave open for now so it can be salvaged)._
 
   _Agree to remove coll/sm component._
 
