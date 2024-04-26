@@ -46,18 +46,21 @@ Please add Agenda items we need to discuss here.
 
       _Jake reviewed this PR_
     - Standard ABI generation code and library refactor - (https://github.com/open-mpi/ompi/pull/12003)
+
+      _Jake reviewed this PR_
+      
     - COLL framework needs work to support MPI Bigcount - (https://github.com/open-mpi/ompi/pull/12478)
 
       _Group consensus was to go with extending mca_coll_base_comm_coll_t to add '\_c' entry points for functions that involve vector arguments of count/displacements.  There are some issues with datatype convertor functions for big count.  Discussed having a partial PR which only changes signatures of non v/w collectives._
 
-      _Would like to get big count feature in to a 5.1 release.  Discussed possible ABI break concerns.  Consensus is that it should not break ABI backward compatibility._
+      _Would like to get big count feature into the major release.  Discussed possible ABI break concerns.  Consensus is that it should not break ABI backward compatibility._
 
     - Big Count Collective Test Suite: (https://github.com/open-mpi/ompi-tests-public/pull/15)
     - Related datatype PR - (https://github.com/open-mpi/ompi/pull/12351)
     - ROMIO refresh
   * MPI_T events 
     -  (https://github.com/open-mpi/ompi/pull/8057)
-    _How important is this feature?  Joseph will ping scorep folks to see if they are planning MPI_T events._
+    _How important is this feature?  Joseph will ping ScoreP folks to see if they are planning MPI_T events._
 
 * Support for MPI 4.1 compliance (https://github.com/open-mpi/ompi/projects/4)
   * Memory kind info objects
@@ -98,7 +101,7 @@ Please add Agenda items we need to discuss here.
 
   _IPC support in accelerators for 5.1.  In main no components outside of accelerator framework make cuda calls.  We do need IPC support in accelerator/cuda component._
 
-  _GAMAC parameter support?  PMIx may have something similar.  Idea would be to change priorities for accelerator related components without having to set multiple MCA parameters._
+  _GMCA parameter support?  PMIx may have something similar.  Idea would be to change priorities for accelerator related components without having to set multiple MCA parameters._
 
   _Joseph working on PR 12356 - https://github.com/open-mpi/ompi/pull/12356 and 12318 - https://github.com/open-mpi/ompi/pull/12318 related to accelerator support._
 
@@ -126,6 +129,9 @@ Please add Agenda items we need to discuss here.
 * For OFI group
   * Adopt libfabric 2.0 API?
   * Adopt [dma-buf API](https://github.com/ofiwg/libfabric/blob/main/man/fi_mr.3.md#dmabuf) 
+
+   _Discussed.  At this point this is being handled internally in UCX and OFI providers of interest - certainly for CUDA, ROCM, and ZE devices now.  May need to reconsider if long term path is to require OFI?/UCX consumers to manage rdmabuf registrations._
+
   * mtl/ofi vs. btl/ofi performance differences
   _Edgar looking at the CXI provider and noticing the BTL/OFI pt2pt inter-node performance._
 
