@@ -133,6 +133,7 @@ Please add Agenda items we need to discuss here.
    _Discussed.  At this point this is being handled internally in UCX and OFI providers of interest - certainly for CUDA, ROCM, and ZE devices now.  May need to reconsider if long term path is to require OFI?/UCX consumers to manage rdmabuf registrations._
 
   * mtl/ofi vs. btl/ofi performance differences
+
   _Edgar looking at the CXI provider and noticing the BTL/OFI pt2pt inter-node performance._
 
 * Misc
@@ -145,6 +146,6 @@ Please add Agenda items we need to discuss here.
      * What do others do (e.g., GNU projects)?
 
 * Action items
-  * Joseph will ping scorep folks about interest in MPI_T events. (**DONE**).  Marc Andre says on the list for ScoreP.  Tau using it and some unreleased version of MPI Advisor.  
+  * Joseph will ping ScoreP folks about interest in MPI_T events. (**DONE**).  Marc Andre says on the list for ScoreP.  Tau using it and some unreleased version of MPI Advisor.  
   * George will ping author of PR 11418 about level of commitment to determine whether to merge this PR into main.
-  * Howard will work with Edgar on OFI BTL performance issues.
+  * Howard will work with Edgar on OFI BTL performance issues.  
