@@ -47,7 +47,7 @@ Please add Agenda items we need to discuss here.
       _Jake reviewed this PR_
     - Standard ABI generation code and library refactor - (https://github.com/open-mpi/ompi/pull/12003)
 
-      _Jake reviewed this PR_
+      _Jake reviewed this PR.  George pointed out that the 'c' code now looks very similar to the 'c' code for f77 entry points._
       
     - COLL framework needs work to support MPI Bigcount - (https://github.com/open-mpi/ompi/pull/12478)
 
@@ -56,6 +56,9 @@ Please add Agenda items we need to discuss here.
       _Would like to get big count feature into the major release.  Discussed possible ABI break concerns.  Consensus is that it should not break ABI backward compatibility._
 
     - Big Count Collective Test Suite: (https://github.com/open-mpi/ompi-tests-public/pull/15)
+
+     _these tests were merged into the public tests repo quite a while ago_
+
     - Related datatype PR - (https://github.com/open-mpi/ompi/pull/12351)
     - ROMIO refresh
   * MPI_T events 
@@ -69,7 +72,13 @@ Please add Agenda items we need to discuss here.
 
 * Support for MPI 4.2(?) ABI (https://github.com/mpi-forum/mpi-issues/issues/751)
   * Operative question: when is MPI v4.2 expected to be ratified?
+
+  _Consensus was that Forum was probably being optimistic to think v4.2 could be turned around in a year.  Don't think a release by SC24 is realistic._
+
   * related PR (https://github.com/open-mpi/ompi/pull/12033)
+
+      _Jake reviewed this PR.  George pointed out that the 'c' code now looks very similar to the 'c' code for f77 entry points.  Howard explained current way we would support ABI version and 'native' Open MPI version.  Should we just switch to ABI - only George suggested?
+Maybe a native version is more important to MPICH community?  Or maybe we have the same ISV support issues too?_
 
 * Collective Operations
   * xhc/shared memory collectives
