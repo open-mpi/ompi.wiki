@@ -35,5 +35,6 @@
 * [ ] Discuss v6.0 feature list and timeline
 * [X] Discuss 6.0: BigCount
 * [ ] Explore cherry-pick bots
+* [ ] Explore an MTT alternative
 
 # Notes
