@@ -10,7 +10,7 @@
 * Todd Kordenbrock
 * Wenduo Wang (Amazon)
 * Josheph Schuhart (UTK)
-* Manu (AMD)
+* Manu Shantharam (AMD)
 
 ---
 # v4.1.x
