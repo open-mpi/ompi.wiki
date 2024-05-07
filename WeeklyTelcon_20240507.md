@@ -3,8 +3,14 @@
 
 
 ## Attendees (on Web-ex)
-* TBA
-
+* Tommy Janjusic (NVIDIA)
+* Jeff Squyres (CISCO)
+* Luke Robison (Amazo)
+* Edgar Gabriel (AMD)
+* Todd Kordenbrock
+* Wenduo Wang (Amazon)
+* Josheph Schuhart (UTK)
+* Manu (AMD)
 
 ---
 # v4.1.x
