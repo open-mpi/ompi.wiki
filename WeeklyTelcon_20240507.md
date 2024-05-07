@@ -33,6 +33,7 @@
 * [X] Need to discuss MPI 4.0
 * [X] Discuss set v5.0.4 timeline
 * [ ] Discuss v6.0 feature list and timeline
-* [X] Discuss 6.0: BigCount 
+* [X] Discuss 6.0: BigCount
+* [ ] Explore cherry-pick bots
 
 # Notes
