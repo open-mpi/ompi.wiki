@@ -29,10 +29,10 @@
 
 
 # TODO
-* [ ] Need to discuss MPI 4.1
-* [ ] Need to discuss MPI 4.0
-* [ ] Discuss set v5.0.4 timeline
-* [ ] Discuss v5.1.x feature list and timeline
-* [ ] 5.1.x: BigCount 
+* [X] Need to discuss MPI 4.1
+* [X] Need to discuss MPI 4.0
+* [X] Discuss set v5.0.4 timeline
+* [ ] Discuss v6.0 feature list and timeline
+* [X] 5.1.x: BigCount 
 
 # Notes
