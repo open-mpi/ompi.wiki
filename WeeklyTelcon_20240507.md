@@ -25,6 +25,7 @@
 
 # Additional Agenda Items
 * Disable devel checks for PRRTE/PMIx to prevent spurious build breaks: https://github.com/open-mpi/ompi/pull/12523
+* Now we have our own PRRTE. People should watch out for pull requests https://github.com/open-mpi/prrte/pulls
 
 
 # TODO
