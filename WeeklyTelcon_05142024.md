@@ -23,7 +23,6 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Additional Agenda Items
-* Disable devel checks for PRRTE/PMIx to prevent spurious build breaks: https://github.com/open-mpi/ompi/pull/12523
 * Now we have our own PRRTE. People should watch out for pull requests https://github.com/open-mpi/prrte/pulls
 
 
