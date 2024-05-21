@@ -17,6 +17,14 @@
 * [Closed/Merged PRs since v5.0.3](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aclosed+created%3A%3E%3D2024-04-09+label%3A%22Target%3A+v5.0.x%22+)
 * [v5.0.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v5.0.x%22)
 * [v5.0.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+-label%3Aquestion+); [v5.0.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+label%3Aquestion)
+* PRTE issue if PMIx upgrades from v4.x to v5.x without also rebuilding PRTE
+    * PMIx changed some internal data structures between v4.x and v5.x (specifically, they are not part of the PMIx public API).
+    * The PMIx public API did not change between v4.x and v5.x, so the libpmix .so number did not change to reflect an incompatibility.
+    * PRTE uses the internal PMIx data structures, however, and is affected by the changes between PMIx v4.x and v5.x.
+    * Meaning: if you build+install PRTE against PMIx v4.x and then upgrade to PMIx v5.x without also re-building PRTE, PRTE will almost certainly segv.
+    * Since PRTE is the back-end of mpirun, this affects Open MPI as well.
+    * Upstream PRTE is likely to put in a run-time check to print an error and abort (before segv'ing) when detecting this case.
+    * https://github.com/openpmix/prrte/pull/1982
 
 # Main branch
 * [Main Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22MPI+4.1%22+)
