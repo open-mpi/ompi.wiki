@@ -35,7 +35,6 @@
 * [ompi/pull/12356](https://github.com/open-mpi/ompi/pull/12356#issuecomment-2147519153)
 * cuda reduction, cuda mem topic (Joseph)
 * acoll PR, needs to be merged for v6.0
-* 
 
 # TODO
 * [X] Need to discuss MPI 4.1
