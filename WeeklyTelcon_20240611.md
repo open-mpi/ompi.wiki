@@ -33,6 +33,8 @@
 # Additional Agenda Items
 * Now we have our own PRRTE. People should watch out for pull requests https://github.com/open-mpi/prrte/pulls
 * [ompi/pull/12356](https://github.com/open-mpi/ompi/pull/12356#issuecomment-2147519153)
+* cuda reduction, cuda mem topic (Joseph)
+* 
 
 # TODO
 * [X] Need to discuss MPI 4.1
