@@ -30,13 +30,12 @@
 * Check requirements, there was an IBM CI running on PRRTE (sept. 2023),
 * json parser #12531
 * acoll
-* script wrapper, see [issue 12609](https://github.com/open-mpi/ompi/issues/12609)
 
 # Discussed Topics
 * TBD
 
 # Additional Agenda Items
-* TBD
+* script wrapper, see [issue 12609](https://github.com/open-mpi/ompi/issues/12609)
 
 # TODO
 * [ ] Explore cherry-pick bots
