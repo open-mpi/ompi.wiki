@@ -31,6 +31,7 @@
 * json parser https://github.com/open-mpi/ompi/pull/12531
 * acoll https://github.com/open-mpi/ompi/pull/12484
 * Check requirements, there was an IBM CI running on PRRTE (sept. 2023)
+* Require C11 (needed for https://github.com/open-mpi/ompi/pull/12658)
 
 
 # Discussed Topics
