@@ -25,17 +25,18 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Follow-up Topics
-* accelerator topics
-* Big count
-* Check requirements, there was an IBM CI running on PRRTE (sept. 2023),
-* json parser #12531
-* acoll
+* Script wrapper, see https://github.com/open-mpi/ompi/issues/12609
+* Big count https://github.com/open-mpi/ompi/pull/12621
+* json parser https://github.com/open-mpi/ompi/pull/12531
+* acoll https://github.com/open-mpi/ompi/pull/12484
+* Check requirements, there was an IBM CI running on PRRTE (sept. 2023)
+
 
 # Discussed Topics
 * TBD
 
 # Additional Agenda Items
-* script wrapper, see [issue 12609](https://github.com/open-mpi/ompi/issues/12609)
+* N/A
 
 # TODO
 * [ ] Explore cherry-pick bots
