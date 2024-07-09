@@ -3,8 +3,19 @@
 
 
 ## Attendees (on Web-ex)
-* TBA
-
+* Jeff Squyres
+* Christoph Niethammer
+* David Bernholdt
+* Edgar Gabriel
+* George Bosilca
+* Howard Pritchard
+* Jacob Tronge
+* Joseph Schuchart
+* Manu Shantharam
+* Thomas Huber
+* Thomas Naughton
+* Todd Kordenbrock
+* Wenduo Wang
 
 ---
 # v4.1.x
@@ -25,16 +36,25 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Follow-up Topics
-* Timeline and blockers for the next release branch.
-* Script wrapper, see https://github.com/open-mpi/ompi/issues/12609
-* Big count https://github.com/open-mpi/ompi/pull/12621
-* json parser https://github.com/open-mpi/ompi/pull/12531
-* acoll https://github.com/open-mpi/ompi/pull/12484
-* Require C11 (needed for https://github.com/open-mpi/ompi/pull/12658)
+* Revisit v6.0.x feature list to estimate branch off timeline.
 
 
 # Discussed Topics
-* TBD
+* Timeline and blockers for the next release branch.
+  * The community is biased toward branching off only after main branch is feature-complete for the next release
+  * The original timeline was before SC 2024 in September.
+* Script wrapper, see https://github.com/open-mpi/ompi/issues/12609
+  * Jeff suggested adding a test to catch this edge case.
+* Big count https://github.com/open-mpi/ompi/pull/12621
+  * Close to merge. Need a final review.
+  * Beside this change we also need to modify the datatype engine to support large count.
+* json parser https://github.com/open-mpi/ompi/pull/12531
+  * Ralph brought up a problem with `--enable-visibility=no` which will expose more symbols. Wenduo will check the current state of the symbols with visibility disabled.
+* acoll https://github.com/open-mpi/ompi/pull/12484
+  * Need an owner file
+  * Need to remove standalone license file
+* Require C11 (needed for https://github.com/open-mpi/ompi/pull/12658)
+  * Consensus is that C11 should be enforced for v6.0.x
 
 # Additional Agenda Items
 * N/A
