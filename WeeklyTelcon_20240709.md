@@ -30,7 +30,6 @@
 * Big count https://github.com/open-mpi/ompi/pull/12621
 * json parser https://github.com/open-mpi/ompi/pull/12531
 * acoll https://github.com/open-mpi/ompi/pull/12484
-* Check requirements, there was an IBM CI running on PRRTE (sept. 2023)
 * Require C11 (needed for https://github.com/open-mpi/ompi/pull/12658)
 
 
@@ -45,5 +44,6 @@
 * [ ] Explore an MTT alternative
 * [ ] v6.0 feature set revisit
 * [ ] MPI 4.1 revisit
+* [ ] Check requirements, there was an IBM CI running on PRRTE (sept. 2023)
 
 # Notes
