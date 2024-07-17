@@ -31,6 +31,7 @@
 * json parser #12531
 * acoll
 * alltoall using SMSC in han [PR 12387](https://github.com/open-mpi/ompi/pull/12387) (please review or merge, alltoallv coming after)
+* C11 and testing on RHEL7
 
 # Discussed Topics
 * TBD
