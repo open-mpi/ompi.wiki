@@ -28,7 +28,7 @@ Below, we'll go through each separately.
        (e.g., `prun` and `psched` and `prte_info`)
           * Might be a good idea to do this sooner rather than later (it's also pretty easy to do)
      * Rename all PRRTE executables and/or libraries so that we don't conflict with an actual PRRTE install. (https://github.com/open-mpi/prrte/issues/10)
-     * Make it so `mpirun` doesn't have to fork/exec a 2nd executable (https://github.com/open-mpi/ompi/issues/12712)
+     * Make it so `mpirun` doesn't have to exec a 2nd executable (https://github.com/open-mpi/ompi/issues/12712)
      * Integrate the PRRTE docs/man pages into OMPI docs/man pages
      * Remove `schizo` and only have an OMPI personality (https://github.com/open-mpi/prrte/issues/9)
      * Remove other parts of PRRTE that Open MPI is not using
