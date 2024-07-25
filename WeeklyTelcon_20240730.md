@@ -8,6 +8,7 @@
 ---
 
 # New Agenda Items
+* C11 related: https://github.com/open-mpi/ompi/pull/12660
 * Large-count topic: datatype engine https://github.com/open-mpi/ompi/pull/12351
 * OFI accelerator topic: NIC selection https://github.com/open-mpi/ompi/pull/11716
  * Hoping to merge soon
