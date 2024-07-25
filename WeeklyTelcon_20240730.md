@@ -8,7 +8,9 @@
 ---
 
 # New Agenda Items
-* TBD
+* Large-count topic: datatype engine https://github.com/open-mpi/ompi/pull/12351
+* OFI accelerator topic: NIC selection https://github.com/open-mpi/ompi/pull/11716
+ * Hoping to merge soon
 
 # Follow-up Topics From Previous Meeting
 * Revisit v6.0.x feature list to estimate branch off timeline.
