@@ -14,7 +14,7 @@ Below, we'll go through each separately.
 * We can cherry-pick commits from upstream PRRTE repo if desired.  As time goes on, taking individual commits from upstream PRRTE may turn more into back ports than cherry-picks (i.e., it may involve some porting efforts if/when upstream PRRTE diverges from the OMPI PRRTE
 * The idea is that the OMPI-ized PRRTE becomes an implementation detail for Open MPI
      * We'll change our docs to discuss PRRTE differently -- the upstream PRRTE will be another external launcher (like SLURM) that can be used
-     * There will be no `--with-prrte=DIR` `configure` CLI option.
+     * There will be no `--with-prrte=DIR` `configure` CLI option. (https://github.com/open-mpi/ompi/issues/12684)
      * We'll never build against an external PRRTE
      * We'll always build our internal OMPI PRRTE
      * Open MPI's `mpirun` will always use our internal OMPI PRTE
@@ -23,14 +23,14 @@ Below, we'll go through each separately.
          * fix them directly in the OMPI PRRTE
 * Over time, we can improve the integration of the OMPI PRRTE into OMPI, for example (but not limited to):
      * Move the code out of the `open-mpi/prrte` repo into the main `open-mpi/ompi` repo (i.e., eventually, there will be no need for a git submodule)
-     * Move it out of the `3rd-party` tree
-     * No longer build unnecessary PRRTE executables and/or libraries
+     * Move it out of the `3rd-party` tree (https://github.com/open-mpi/prrte/issues/13)
+     * No longer build unnecessary PRRTE executables and/or libraries (https://github.com/open-mpi/prrte/issues/8)
        (e.g., `prun` and `psched` and `prte_info`)
           * Might be a good idea to do this sooner rather than later (it's also pretty easy to do)
-     * Rename all PRRTE executables and/or libraries so that we don't conflict with an actual PRRTE install
-     * Make it so `mpirun` doesn't have to fork/exec a 2nd executable
+     * Rename all PRRTE executables and/or libraries so that we don't conflict with an actual PRRTE install. (https://github.com/open-mpi/prrte/issues/10)
+     * Make it so `mpirun` doesn't have to fork/exec a 2nd executable (https://github.com/open-mpi/ompi/issues/12712)
      * Integrate the PRRTE docs/man pages into OMPI docs/man pages
-     * Remove `schizo` and only have an OMPI personality
+     * Remove `schizo` and only have an OMPI personality (https://github.com/open-mpi/prrte/issues/9)
      * Remove other parts of PRRTE that Open MPI is not using
      * Deprecate PRRTE MCA params
          * Probably need to alias them for at least a few versions so
