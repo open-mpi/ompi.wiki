@@ -13,6 +13,7 @@
 * OFI accelerator topic: NIC selection https://github.com/open-mpi/ompi/pull/11716
  * Hoping to merge soon
 * accelerator topic: ZE support question
+* mca parameter aliasing across projects (instead of components)
 
 # Follow-up Topics From Previous Meeting
 * Revisit v6.0.x feature list to estimate branch off timeline.
