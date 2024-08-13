@@ -39,5 +39,6 @@
 * [ ] Explore an MTT alternative
 * [ ] v6.0 feature set revisit
 * [ ] MPI 4.1 revisit
+* Tommy to confirm pending nv changes for v4.1.x
 
 # Notes
