@@ -3,7 +3,15 @@
 
 
 ## Attendees (on Web-ex)
-* TBA
+* Brian Barrett
+* David Bernholdt
+* Edgar Gabriel
+* Howard Pritchard
+* Jeff Squyres
+* Luke Robison
+* Todd Kordenbrock 
+* Tomislav Janjusic
+* Wenduo Wang
 
 
 ---
