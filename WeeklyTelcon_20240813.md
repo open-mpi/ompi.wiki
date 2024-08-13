@@ -25,13 +25,8 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Follow-up Topics
-* accelerator topics
-* Big count
-* Check requirements, there was an IBM CI running on PRRTE (sept. 2023),
-* json parser #12531
-* acoll
-* alltoall using SMSC in han [PR 12387](https://github.com/open-mpi/ompi/pull/12387) (please review or merge, alltoallv coming after)
-* C11 and testing on RHEL7
+* Revisit v6.0.x feature list to estimate branch off timeline.
+
 
 # Discussed Topics
 * TBD
