@@ -49,6 +49,11 @@ $ git submodule update --init --recursive
 
 ***NOTE:*** This will update _all_ of Open MPI's submodules to whatever is current upstream.  If you have local changes to a submodule that you do not want to destroy, do not use this.
 
+If you are switching back and forth between the 5.0.x and main branches, make sure to resync your submodules:
+```shell
+$git submodule sync
+```
+
 ### Git updating the Open MPI repository
 
 Note that `git pull ...` is no longer sufficient to update your entire Open MPI tree.  This will still update everything inside the Open MPI repository, but it will not (by default) update any changes to submodules.
