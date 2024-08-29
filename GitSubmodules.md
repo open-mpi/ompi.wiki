@@ -162,6 +162,19 @@ Then push the branch (`pr/update-hwloc-to-2.0.2`) to Github and make a pull requ
 
 When that PR is merged, others will use the methods above to update their local submodule pointers to point to the change you just made.
 
+### Adding submodule awareness to frequently used git commands
+
+```shell
+git grep string_to_grep_for
+```
+is very handy for looking up strings that may appear both in source code (which is visible to many source code browsers) or in other non-source files present in the repository.
+
+To recurse a ```git grep``` search through submodules of the repo do this
+
+```shell
+git grep --recurse-submodules string_to_grep_for
+``` 
+
 ### Updating along a branch that a submodule refers to
 
 ...to be written...
