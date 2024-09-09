@@ -29,7 +29,6 @@
 * TBD
 
 # Additional Agenda Items
-* script wrapper, see [issue 12609](https://github.com/open-mpi/ompi/issues/12609)
 * LSF support broken, need someone to help debug, access to an LSF system would be a good start!
 
 # TODO
