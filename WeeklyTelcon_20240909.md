@@ -39,7 +39,7 @@
 * [ ] Explore an MTT alternative
 * [ ] v6.0 feature set revisit
 * [ ] MPI 4.1 revisit
-* [ ] Tommy to confirm pending nv changes for v4.1.x
+* [X] Tommy to confirm pending nv changes for v4.1.x
 * [ ] Edgar needs to open PR for https://github.com/open-mpi/ompi/issues/12718. Needed for v4.1.x
 
 # Notes
