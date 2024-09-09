@@ -5,13 +5,11 @@
 ## Attendees (on Web-ex)
 * TBA
 
-
 ---
 # v4.1.x
 * [v4.1.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v4.1.x%22+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+main%22+-label%3Aquestion); [v4.1.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v4.1.x%22+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+main%22+label%3Aquestion+)
 * [v4.1.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v4.1.x%22)
 * Next release when cycles allow it, or if there is a emergency
-
 
 # v5.0.x
 * [New issues](https://github.com/open-mpi/ompi/issues?q=is%3Aissue+is%3Aopen+created%3A%3E%3D2024-08-13+label%3A%22Target%3A+v5.0.x%22+)
@@ -27,12 +25,12 @@
 # Follow-up Topics
 * Revisit v6.0.x feature list to estimate branch off timeline.
 
-
 # Discussed Topics
 * TBD
 
 # Additional Agenda Items
 * script wrapper, see [issue 12609](https://github.com/open-mpi/ompi/issues/12609)
+* LSF support broken, need someone to help debug, access to an LSF system would be a good start!
 
 # TODO
 * [ ] Explore cherry-pick bots
