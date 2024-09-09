@@ -30,6 +30,7 @@
 
 # Additional Agenda Items
 * LSF support broken, need someone to help debug, access to an LSF system would be a good start!
+* Collectives module selection @edgar
 
 # TODO
 * [ ] Explore cherry-pick bots
