@@ -3,7 +3,7 @@
 
 
 ## Attendees (on Web-ex)
-*
+* 
 
 
 ---
@@ -27,12 +27,10 @@
 # Follow-up Topics
 * Revisit v6.0.x feature list to estimate branch off timeline.
 
-
 # Discussed Topics
-* LSF support/bugs
 
 # Additional Agenda Items
-
+* LSF support/bugs
 
 # TODO
 * [ ] Explore cherry-pick bots
