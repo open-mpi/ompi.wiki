@@ -31,6 +31,7 @@
 
 # Additional Agenda Items
 * LSF support/bugs
+* Port coll/ucc CTS selection logic to coll base infra.
 
 # TODO
 * [ ] Explore cherry-pick bots
