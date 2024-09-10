@@ -29,7 +29,7 @@
 
 
 # Discussed Topics
-* TBD
+* LSF support/bugs
 
 # Additional Agenda Items
 
