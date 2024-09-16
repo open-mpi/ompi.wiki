@@ -29,7 +29,7 @@
 # Discussed Topics
 
 # Additional Agenda Items
-
+* v5.0.x next release
 
 # TODO
 * [ ] Explore cherry-pick bots
