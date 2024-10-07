@@ -30,6 +30,7 @@
 
 # Additional Agenda Items
 * v5.0.x next release
+* NUMA support in v6.0
 
 # TODO
 * [ ] Explore cherry-pick bots
