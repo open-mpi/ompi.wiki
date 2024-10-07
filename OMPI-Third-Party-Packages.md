@@ -3,6 +3,7 @@ Open MPI relies on five third-party packages: Libevent, HWLOC, PMIx, PRRTE, and 
 Distro | Libevent Version | HWLOC Version | PMIx Version | EOL Date |
 -------|------------------|---------------|--------------|----------|
 Amazon Linux 2 | 2.0.21 | 1.11.8 | | June 2025 |
+Amazon Linux 2023 | | | | |
 RHEL 8.10 | 2.1.8 | 2.2.0 * | | May 2029 |
 SLES 15sp2 | 2.1.8 | 2.1.0 | | | July 2028 |
 Ubuntu 20.04 | 2.1.7 | 2.1.0 | | April 2025 |
