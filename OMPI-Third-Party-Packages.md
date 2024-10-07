@@ -7,7 +7,7 @@ Amazon Linux 2023 | | | | |
 RHEL 8.10 | 2.1.8 | 2.2.0 * | | May 2029 |
 SLES 15sp2 | 2.1.8 | 2.1.0 | | | July 2028 |
 Ubuntu 20.04 | 2.1.7 | 2.1.0 | | April 2025 |
-Ubuntu 22.04 | 2.1.11 2.1.0| | | June 2027 |
+Ubuntu 22.04 | 2.1.11 | 2.1.0 | | June 2027 |
 Ubuntu 24.04 | | | | June 2029 |
 
 * RHEL base repositories make the HWLOC libraries and binaries available, but not the devel headers.  Weird.
