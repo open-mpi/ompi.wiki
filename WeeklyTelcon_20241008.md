@@ -5,6 +5,7 @@
 ## Attendees (on Web-ex)
 * TBA
 
+
 ---
 # v4.1.x
 * [v4.1.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v4.1.x%22+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+main%22+-label%3Aquestion); [v4.1.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v4.1.x%22+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+main%22+label%3Aquestion+)
@@ -27,18 +28,26 @@
 * Revisit v6.0.x feature list to estimate branch off timeline.
 
 # Discussed Topics
+* NUMA support in v6.0
+    * Ditch hwloc v1.x support
+    * Deprecate NUMA to Package with a warning to users about numa behavior.
+
+* v5.0.x next release
+    * AMD needs a relatively quick release, will reach out on a potential date, before SC.
+
+https://github.com/open-mpi/ompi/pull/12836
+* PMIx, PRRTE build versions, --internal, vs update submodule pointers
 
 # Additional Agenda Items
-* v5.0.x next release
-* NUMA support in v6.0
+    * setup hdf test suite
+
 * Response to https://github.com/open-mpi/ompi/issues/12815
+* https://github.com/open-mpi/ompi/pull/12122
 
 # TODO
 * [ ] Explore cherry-pick bots
 * [ ] Explore an MTT alternative
 * [ ] v6.0 feature set revisit
 * [ ] MPI 4.1 revisit
-* [X] Tommy to confirm pending nv changes for v4.1.x
-* [X] Edgar needs to open PR for https://github.com/open-mpi/ompi/issues/12718. Needed for v4.1.x
 
 # Notes
