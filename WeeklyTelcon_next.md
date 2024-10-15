@@ -28,21 +28,9 @@
 * Revisit v6.0.x feature list to estimate branch off timeline.
 
 # Discussed Topics
-* NUMA support in v6.0
-    * Ditch hwloc v1.x support
-    * Deprecate NUMA to Package with a warning to users about numa behavior.
-
-* v5.0.x next release
-    * AMD needs a relatively quick release, will reach out on a potential date, before SC.
-
-https://github.com/open-mpi/ompi/pull/12836
-* PMIx, PRRTE build versions, --internal, vs update submodule pointers
 
 # Additional Agenda Items
-    * setup hdf test suite
-
-* Response to https://github.com/open-mpi/ompi/issues/12815
-* https://github.com/open-mpi/ompi/pull/12122
+    * Add topics here
 
 # TODO
 * [ ] Explore cherry-pick bots
