@@ -27,6 +27,7 @@
 * https://github.com/open-mpi/ompi/pull/12722 nvfortran build
 
 # Additional Agenda Items
+* [6.0.0 feature list discussion](https://github.com/open-mpi/ompi/wiki/6.0.x-Feature-List)
 
 # TODO
 * [ ] Explore cherry-pick bots
