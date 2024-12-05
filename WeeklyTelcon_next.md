@@ -28,6 +28,7 @@
 
 # Additional Agenda Items
 * [6.0.0 feature list discussion](https://github.com/open-mpi/ompi/wiki/6.0.x-Feature-List)
+* add in a new feature that allows to turn on gpu support with a single flag, instead of having to increase priority of half a dozen components
 
 # TODO
 * [ ] Explore cherry-pick bots
