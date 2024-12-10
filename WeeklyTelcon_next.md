@@ -24,7 +24,7 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # to-be discussed PRs / Issues
-* https://github.com/open-mpi/ompi/pull/12722 nvfortran build
+*
 
 # Additional Agenda Items
 * [6.0.0 feature list discussion](https://github.com/open-mpi/ompi/wiki/6.0.x-Feature-List)
