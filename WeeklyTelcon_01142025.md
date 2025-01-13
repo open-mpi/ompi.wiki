@@ -25,6 +25,9 @@
 
 # to-be discussed PRs / Issues
 * [6.0.0 feature list discussion](https://github.com/open-mpi/ompi/wiki/6.0.x-Feature-List)
+* v5.0.7rc1
+* increase monthly meeting frequency until v6.0.0 is branched
+* v4.1.6 off the agenda unless an emergency comes up
 
 # Additional Agenda Items
 * 
