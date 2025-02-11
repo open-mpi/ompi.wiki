@@ -3,22 +3,12 @@
 
 
 ## Attendees (on Web-ex)
-* Tommy Janjusic (Nvidia)
-* Christoph Niethammer (Nvidia)
-* Joseph Schuchart (SBU)
-* Todd Kordenbrock
-* Edgar Gabriel (AMD)
-* Jeff Squyres
-* Manu Shantharam (AMD)
-* Brian Barrett (AWS)
-* Howard Pritchard
+* TBA
 
 ---
 # v4.1.x
 * [v4.1.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v4.1.x%22+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+main%22+-label%3Aquestion); [v4.1.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v4.1.x%22+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+main%22+label%3Aquestion+)
 * [v4.1.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v4.1.x%22)
-* v4.1.7 had a minor mistake, doing a v4.1.8 with a quick turnaround
-
 
 # v5.0.x
 * [New issues](https://github.com/open-mpi/ompi/issues?q=is%3Aissue+is%3Aopen+created%3A%3E%3D2024-08-13+label%3A%22Target%3A+v5.0.x%22+)
@@ -34,15 +24,16 @@
 
 # to-be discussed PRs / Issues
 * [6.0.0 feature list discussion](https://github.com/open-mpi/ompi/wiki/6.0.x-Feature-List)
-* v5.0.7rc1
+* v5.0.7rc2 released
 
 # Additional Agenda Items
-* https://github.com/open-mpi/ompi/pull/13039
+* 
 
 # TODO
 * [ ] Explore cherry-pick bots
 * [ ] Explore an MTT alternative
 * [ ] MPI 4.1 revisit
 * [ ] Revisit v6.0.x feature list to estimate branch off timeline.
+* [ ] Mailing list...
 
 # Notes
