@@ -3,7 +3,7 @@
 
 
 ## Attendees (on Web-ex)
-* Tommy Janjusic (nVidia)
+* Tommy Janjusic (Nvidia)
 * Ralph Castain
 * Todd Kordenbrock
 * Matthew Dosanjh (SNL)
@@ -12,7 +12,7 @@
 * Edgar Gabriel (AMD)
 * Joseph Schuchart (SBU)
 * Jeff Squyres (Cisco)
-* George Bosilca (nVidia)
+* George Bosilca (Nvidia)
 * Howard Pritchard (LANL)
 
 ---
