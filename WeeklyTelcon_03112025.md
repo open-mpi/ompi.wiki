@@ -16,7 +16,7 @@
 * [Closed/Merged PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aclosed+created%3A%3E%3D2024-08-13+label%3A%22Target%3A+v5.0.x%22+)
 * [v5.0.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v5.0.x%22)
 * [v5.0.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+-label%3Aquestion+); [v5.0.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+label%3Aquestion)
-* v5.0.7rc1 is out, v5.0.7
+* v5.0.7rc1 released a month ago or longer - timeline for v5.0.7
 
 # Main branch
 * [Main Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22MPI+4.1%22+)
@@ -24,10 +24,12 @@
 
 # to-be discussed PRs / Issues
 * [6.0.0 feature list discussion](https://github.com/open-mpi/ompi/wiki/6.0.x-Feature-List)
-* v5.0.7rc2 released
+* v5.0.7rc2 ??
 
 # Additional Agenda Items
-* 
+* Build issues
+* SLURM issues
+* Relocated builds and SLURM
 
 # TODO
 * [ ] Explore cherry-pick bots
