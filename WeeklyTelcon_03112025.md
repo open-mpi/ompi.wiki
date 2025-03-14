@@ -38,12 +38,16 @@
 * Build issues
 * SLURM versioning issues due to packagers allowed to rebrand and tag different versions for their product
 * Relocated builds and SLURM
-* https://github.com/open-mpi/ompi/issues/13134 
+* https://github.com/open-mpi/ompi/issues/13134
 * -lto flag issue, discussed, and going to have a PR soonish
 * v6.0.0 branching
    * Don't wait for MPI_T events for v6.0
    * Don't refresh ROMIO, just remove it
    * big count PR - reviews needed!
+
+After the meeting
+* Had followup discussion about `--prefix` issues
+  * [[Meeting-2025-03-14.md]]
 
 # TODO
 * [ ] Explore cherry-pick bots
