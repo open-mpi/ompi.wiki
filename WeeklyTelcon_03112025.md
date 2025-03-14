@@ -47,7 +47,7 @@
 
 After the meeting
 * Had followup discussion about `--prefix` issues
-  * [[Meeting-2025-03-14.md]]
+  * [[Meeting-2025-03-14]]
 
 # TODO
 * [ ] Explore cherry-pick bots
