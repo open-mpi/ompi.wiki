@@ -13,7 +13,7 @@
 * Luke Robison (AWS)
 * Manu Shantharam (AMD)
 * Nithya V S 
-* Thomas Huber
+* Thomas Huber (CORNELIS)
 
 ---
 # v4.1.x
