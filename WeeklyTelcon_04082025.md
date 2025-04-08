@@ -3,7 +3,17 @@
 
 
 ## Attendees (on Web-ex)
-
+* Tommy Janjusic (NVIDIA)
+* Jeff Squyres (CISCO)
+* Brian Barrett (AWS)
+* Edgar Gabriel (AMD)
+* George Bosilca (NVIDIA)
+* Howard Pritchard (LANL)
+* Joseph Schuchart (SBU)
+* Luke Robison (AWS)
+* Manu Shantharam (AMD)
+* Nithya V S 
+* Thomas Huber
 
 ---
 # v4.1.x
