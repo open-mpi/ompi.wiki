@@ -9,6 +9,7 @@ Weekly Telcons in 2024
 
 Weekly Telcon Meeting Minutes (2024)
 ====================================
+* [[WeeklyTelcon_05132025]]
 * [[WeeklyTelcon_04082025]]
 * [[WeeklyTelcon_03112025]]
 * [[WeeklyTelcon_02112025]]
