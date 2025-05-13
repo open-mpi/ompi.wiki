@@ -22,7 +22,7 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?page=1&q=is%3Aopen+is%3Apr+-label%3A%22Target%3A+v5.0.x%22+-label%3A%22Target%3A+v4.1.x%22+-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22)
 
 # Discussed PRs / Issues / Misc. stuff
-* TBA
+* https://github.com/open-mpi/ompi/issues/13103
 
 After the meeting
 
