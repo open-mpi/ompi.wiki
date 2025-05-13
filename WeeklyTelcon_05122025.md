@@ -24,8 +24,6 @@
 # Discussed PRs / Issues / Misc. stuff
 * https://github.com/open-mpi/ompi/issues/13103
 
-After the meeting
-
 # TODO
 * [ ] Explore cherry-pick bots
 * [ ] Explore an MTT alternative
