@@ -11,10 +11,9 @@
 * [v4.1.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v4.1.x%22)
 
 # v5.0.x
-* [New issues](https://github.com/open-mpi/ompi/issues?q=is%3Aissue%20is%3Aopen%20created%3A%3E%3D2025-02-16%20label%3A%22Target%3A%20v5.0.x%22)
+* [New issues](https://github.com/open-mpi/ompi/issues?q=is%3Aissue%20is%3Aopen%20created%3A%3E%3D2025-05-10%20label%3A%22Target%3A%20v5.0.x%22)
 * [Closed/Merged PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Apr+is%3Aclosed+created%3A%3E%3D2025-02-16+label%3A%22Target%3A+v5.0.x%22+)
 * [v5.0.x Open PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+label%3A%22Target%3A+v5.0.x%22)
-* [v5.0.x Issues](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+-label%3Aquestion+); [v5.0.x Questions](https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3A%22Target%3A+v5.0.x%22+label%3Aquestion)
 * v5.0.8 is out
 
 # Main branch
@@ -24,8 +23,6 @@
 # Discussed PRs / Issues / Misc. stuff
 * v5.0.x prrte fork (done)
 * v6.0 timeline
-
-After the meeting
 
 # TODO
 * [ ] Explore cherry-pick bots
