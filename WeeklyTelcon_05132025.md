@@ -3,7 +3,7 @@
 
 
 ## Attendees (on Web-ex)
-* TBA
+* N/A
 
 ---
 # v4.1.x
