@@ -15,3 +15,4 @@ Weekly Telcon Meeting Minutes (2024)
 * [[WeeklyTelcon_03112025]]
 * [[WeeklyTelcon_02112025]]
 * [[WeeklyTelcon_01142025]]
+* 10/14/25 -  A few folks met and discussed when to branch for 6.0.x.  RMs will send out an email to devel.  Current plan is 10/25/25.
