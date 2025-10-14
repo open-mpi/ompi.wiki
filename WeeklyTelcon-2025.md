@@ -1,4 +1,4 @@
-Weekly Telcons in 2024
+Weekly Telcons in 2025
 ==============================
 * [[Weekly Telcon Template|WeeklyTelconTemplate]]
 
