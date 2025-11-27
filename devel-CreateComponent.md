@@ -83,7 +83,7 @@ below):
  1. configure.in or configure.ac
  1. Makefile.am (*simple*)
 
-If none of these files are present, or if the file ".ompi_ignore" is
+If none of these files are present, or if the file ".opal_ignore" is
 present in the component directory, autogen.pl will skip this
 directory and it will not be included in the build system.
 
