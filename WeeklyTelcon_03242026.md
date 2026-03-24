@@ -3,8 +3,12 @@
 
 
 ## Attendees (on Web-ex)
-* TBA
-
+* Anton Daumen (BULL)
+* Edgar Gabriel[AMD]
+* Howard Pritchard[LANL]
+* Manu Shantharam (AMD)
+* Nithya V S
+         
 ---
 
 # v5.0.x
