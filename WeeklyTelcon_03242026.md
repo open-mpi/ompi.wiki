@@ -23,8 +23,9 @@
 # Discussed PRs / Issues / Misc. stuff
 * issue https://github.com/open-mpi/ompi/issues/13762 Joseph will investigate.  Note the qemu emulation doesn't catch this.
 * issue https://github.com/open-mpi/ompi/issues/13783 
+* discuss PR's related to ABI support.
 
 # TODO
-* [ ] place holder
+* [ ] Tomi will discuss bigcount PR further with Joseph about the additional commits.  Also followup with George. 
 
 # Notes
