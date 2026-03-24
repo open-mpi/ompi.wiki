@@ -21,7 +21,8 @@
 * [Main PRs](https://github.com/open-mpi/ompi/pulls?q=is%3Aopen+is%3Apr+base%3Amain++-label%3A%22%E2%9A%A0%EF%B8%8F+WIP-DNM%21%22+)
 
 # Discussed PRs / Issues / Misc. stuff
-* place holder
+* issue https://github.com/open-mpi/ompi/issues/13762 Joseph will investigate.  Note the qemu emulation doesn't catch this.
+* issue https://github.com/open-mpi/ompi/issues/13783 
 
 # TODO
 * [ ] place holder
