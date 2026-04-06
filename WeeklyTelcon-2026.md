@@ -10,3 +10,4 @@ Weekly Telcons in 2026
 Weekly Telcon Meeting Minutes (2026)
 ====================================
 * [[WeeklyTelcon_03242026]]
+* [[WeeklyTelcon_04072026]]
