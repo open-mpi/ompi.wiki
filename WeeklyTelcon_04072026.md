@@ -27,3 +27,7 @@
 * [ ] place holder
 
 # Notes
+
+Discuss follow up to bigcount discussion.
+Discuss ABI PRs.  For example https://github.com/open-mpi/ompi/pull/13529 .  Joseph will review.
+Discuss indexing of Open MPI for claude.  Discussion of including this in mainline code base.
