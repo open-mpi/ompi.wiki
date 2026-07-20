@@ -101,7 +101,7 @@ The Administrative Steering Committee has the right to assemble and authorize Te
 License
 =====
 
-Open MPI is distributed under the New BSD license.  Note that the
+Open MPI is distributed under the [BSD-3-Clause Open MPI Variant](https://spdx.org/licenses/BSD-3-Clause-Open-MPI.html) license.  Note that the
 phrase "above copyright notice" in the license text refers to the
 current list of copyrights that appear above the license text in the
 [license](https://github.com/open-mpi/ompi/blob/master/LICENSE) file
