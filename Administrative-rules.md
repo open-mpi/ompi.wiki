@@ -50,6 +50,14 @@ The Administrative Steering Committee shall consist of one representative from e
   * Assemble technical steering committees.
   * Nominate and approve the appointment of individuals to fill the roles of Release Manager (per release), Gatekeeper (per release), and Meeting Organizer.
 
+Current (as of 7/26) ASC members are:
+
+- Brian Barrett (AWS)
+- Edgar Gabriel (AMD)
+- Tomislav Janjusic (Nvidia)
+- Howard Pritchard (LANL)
+- Jeff Squyres
+
 General voting rules
 =====
 
