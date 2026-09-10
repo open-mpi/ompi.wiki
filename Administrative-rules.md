@@ -2,9 +2,9 @@
 Open MPI administrative rules
 =====
 
-October 13, 2017.
+September 10, 2026.
 
-Revision 1.7
+Revision 1.8
 
 Open MPI Membership
 =====
