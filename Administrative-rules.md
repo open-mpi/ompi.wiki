@@ -48,7 +48,7 @@ The Administrative Steering Committee shall consist of one representative from e
   * Plan release timelines based on available resources, target features, and target goals of the Member organizations.
   * Vote on all issues requiring community consensus, one vote per Member organization. In addition to voting on Membership, the ASC can be requested to vote on any issue submitted by a Member for consideration.
   * Assemble technical steering committees.
-  * Nominate and approve the appointment of individuals to fill the roles of Release Manager (per release), Gatekeeper (per release), and Meeting Organizer.
+  * Nominate and approve the appointment of individuals to fill the roles of Release Manager(s) (per release) and Meeting Organizer.
 
 Current (as of 7/26) ASC members are:
 
