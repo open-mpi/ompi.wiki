@@ -1,4 +1,28 @@
 
+> **2026 UPDATE: the pty conclusion below no longer holds, and Open MPI no
+> longer forces a back-end.**
+>
+> The pty failure modes that led us to fall back to select/poll were
+> re-tested on macOS 26 in September 2026 and do not reproduce: `select`,
+> `poll` and `kqueue` all drive a pty correctly (full data, clean EOF
+> detection, no hangs). The pty's in question also no longer belong to
+> Open MPI — I/O forwarding moved to PRRTE, which does not link
+> `libopen-pal` and never consulted this setting, so `prterun` has in fact
+> been running kqueue against pty's on macOS for years.
+>
+> The fix in [PR #14464](https://github.com/open-mpi/ompi/pull/14464) makes
+> `opal/util/event.c` default to `"all"` and let Libevent choose (kqueue on
+> macOS, epoll on Linux), targeting `main` with a v6.0.x backport. The
+> `opal_event_include` MCA parameter still pins a specific mechanism.
+>
+> Leaving select forced on macOS had a real cost: it is why MPI processes,
+> and only MPI processes, hit a `pipe2()` crash in `MPI_Init()` when built
+> against a macOS SDK newer than the running OS. Full analysis and
+> evidence: [issue #14462](https://github.com/open-mpi/ompi/issues/14462)
+> and [PR #14464](https://github.com/open-mpi/ompi/pull/14464).
+>
+> The 2007 notes below are retained for historical context.
+
 Notes from 5 Oct 2007
 =====
 
@@ -14,6 +38,7 @@ Barrett.
    to select/poll.  They appear to be turned off by a few simple #if
    0's in libevent files; no configure updates should be required to
    turn them back on.
+   **(Superseded — see the 2026 update at the top of this page.)**
 
  * Brian thinks that we may be able to either use an existing libevent
    environment variable to force a run-time selection between
