@@ -2,6 +2,8 @@
 
 This wiki is intended for the developers working on the internals of Open MPI itself.  If you are a user or developer of MPI applications, this wiki likely doesn't have much information that is relevant for you.
 
+The Open MPI slack workspace is at [open-mpi.slack.com](open-mpi.slack.com).
+
 ## Using Git and Github
 
 Extremely common topic:
