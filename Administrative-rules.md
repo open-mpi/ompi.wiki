@@ -115,6 +115,10 @@ current list of copyrights that appear above the license text in the
 [license](https://github.com/open-mpi/ompi/blob/master/LICENSE) file
 of the Open MPI main source code repository.
 
+_**Following has not been accepted as part of this document and needs to be approved by the ASC**_
+
+_The ASC may approve the use of an alternative license or licenses for inbound or outbound contributions on an exception basis. To request an exception, please describe the contribution, the alternative open source license(s), and the justification for using an alternative open source license for the Project. License exceptions must be approved by a two-thirds vote of the entire ASC._
+
 [See this page](https://docs.open-mpi.org/en/main/license/index.html)
 for a full listing of copyrights and the full text of Open MPI's license.
 
