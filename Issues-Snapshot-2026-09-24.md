@@ -4,7 +4,7 @@ Snapshot date: 2026-09-24
 
 Total open issues: 750 (50 analyzed)
 
-Analysis by: Tomislav Janjusic (@janjust) with Claude Opus 5.5 (`claude-opus-5-5`, effort: high). Verdicts are recommendations; issues are closed only after human review.
+Analysis by: Claude Opus 5.5 (`claude-opus-5-5`, effort: high). Verdicts are recommendations; issues are closed only after human review.
 
 ## Legend
 
