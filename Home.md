@@ -32,9 +32,8 @@ Generic Git information:
 * [Visual Git cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
 
 ## Development Documents
-* [[Issues Snapshot 2026-09-28|Issues-Snapshot-2026-09-28]]
-* [[Issues Snapshot 2026-09-24|Issues-Snapshot-2026-09-24]]
-* [[PRs Snapshot 2026-09-23|PR-Snapshot-2026-09-23]]
+* [[Issues Snapshots|Issues-Snapshots]]
+* [[PRs Snapshots|PR-Snapshots]]
 * [[Proposed v6.0.x feature list|6.0.x-Feature-List]]
 * [[Proposed v5.0.x feature list|5.0.x-FeatureList]]
 * [[Proposed v4.1.x feature list|4.1.x-FeatureList]]
