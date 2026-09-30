@@ -2,7 +2,7 @@
 
 Snapshot date: 2026-09-30
 
-Total open PRs: 96
+Total open PRs: 90
 
 ## Legend
 
@@ -19,7 +19,7 @@ All PRs below are open/unmerged — "merged" in any column always refers to a *r
 | Review Status | ⏳/✅/🔴 decision, who approved/requested changes/is awaiting review |
 | Draft/WIP | Split into its own section at bottom |
 
-## Open PRs (79)
+## Open PRs (73)
 
 ### Target branch: `main` (67 open PRs)
 
@@ -108,42 +108,6 @@ All PRs below are open/unmerged — "merged" in any column always refers to a *r
 |---|-------|--------|---------|--------|------------------------|-----------|----------------|-------------|
 | <sub>[#14543](https://github.com/open-mpi/ompi/pull/14543)</sub> | <sub>[v5.0.x] btl/ofi: fix missing EREMOTEIO on OSX</sub> | <sub>app/ompi-backport-bot</sub> | <sub>2026-09-30 (0d)</sub> | <sub>Target: v5.0.x, target:v5.0.x</sub> | <sub>Backport of merged main PR #14518 (merged 2026-09-29). MERGED sibling backport [v6.0.x] #14527 (merged 2026-09-29).</sub> | <sub>+2 / -0</sub> | <sub>⏳ Review required — no reviewer assigned, no reviews yet</sub> | <sub>Backport of #14518 to `v5.0.x`. --- Quick fix for compiling with OFI on Macs (and probably other unix OSes).</sub> |
 | <sub>[#14516](https://github.com/open-mpi/ompi/pull/14516)</sub> | <sub>[v5.0.x] btl/tcp: do not use an interface that has no carrier</sub> | <sub>app/ompi-backport-bot</sub> | <sub>2026-09-24 (6d)</sub> | <sub>Target: v5.0.x, target:v5.0.x</sub> | <sub>Backport of merged main PR #14508 (merged 2026-09-24). MERGED sibling backport [v6.0.x] #14515 (merged 2026-09-28).</sub> | <sub>+67 / -1</sub> | <sub>⏳ Review required — no reviewer assigned, no reviews yet</sub> | <sub>Backport of #14508 to `v5.0.x`. --- A TCP wire-up between two ranks can complete on both sides and still leave one pair of BTL modules unconnected, after which the first message routed to the mispaired module never ar...</sub> |
-
-### Target branch: `hpp/issue-139-autoconf-69-phase-5` (1 open PRs)
-
-| <sub>#</sub> | <sub>Title</sub> | <sub>Author</sub> | <sub>Created (age)</sub> | <sub>Labels</sub> | <sub>Merge/Backport Status</sub> | <sub>LOC (+/-)</sub> | <sub>Review Status</sub> | <sub>Description</sub> |
-|---|-------|--------|---------|--------|------------------------|-----------|----------------|-------------|
-| <sub>[#14539](https://github.com/open-mpi/ompi/pull/14539)</sub> | <sub>config: Add AC_FC_MODULE_OUTPUT_FLAG for module directory control</sub> | <sub>hppritcha</sub> | <sub>2026-09-29 (1d)</sub> | <sub>Target: main</sub> | <sub>-</sub> | <sub>+11 / -3</sub> | <sub>⏳ Review required — awaiting: @jsquyres</sub> | <sub>Add AC_FC_MODULE_OUTPUT_FLAG to detect the compiler flag for specifying where Fortran module files should be written (e.g., "-module " for Intel Fortran, "-J" for gfortran).</sub> |
-
-### Target branch: `hpp/issue-139-autoconf-69-phase-4` (1 open PRs)
-
-| <sub>#</sub> | <sub>Title</sub> | <sub>Author</sub> | <sub>Created (age)</sub> | <sub>Labels</sub> | <sub>Merge/Backport Status</sub> | <sub>LOC (+/-)</sub> | <sub>Review Status</sub> | <sub>Description</sub> |
-|---|-------|--------|---------|--------|------------------------|-----------|----------------|-------------|
-| <sub>[#14538](https://github.com/open-mpi/ompi/pull/14538)</sub> | <sub>config: Remove deprecated custom Fortran macros</sub> | <sub>hppritcha</sub> | <sub>2026-09-29 (1d)</sub> | <sub>Target: main</sub> | <sub>-</sub> | <sub>+3 / -139</sub> | <sub>⏳ Review required — awaiting: @jsquyres</sub> | <sub>Delete config/ompi_fortran_find_module_include_flag.m4 and config/ompi_fortran_check_preprocess_f90.m4. These custom macros have been fully replaced by Autoconf 2.69 standard equivalents:</sub> |
-
-### Target branch: `hpp/issue-139-autoconf-69-phase-3` (1 open PRs)
-
-| <sub>#</sub> | <sub>Title</sub> | <sub>Author</sub> | <sub>Created (age)</sub> | <sub>Labels</sub> | <sub>Merge/Backport Status</sub> | <sub>LOC (+/-)</sub> | <sub>Review Status</sub> | <sub>Description</sub> |
-|---|-------|--------|---------|--------|------------------------|-----------|----------------|-------------|
-| <sub>[#14537](https://github.com/open-mpi/ompi/pull/14537)</sub> | <sub>config: Cut over from OMPI_FC_MODULE_FLAG to FC_MODINC</sub> | <sub>hppritcha</sub> | <sub>2026-09-29 (1d)</sub> | <sub>Target: main</sub> | <sub>-</sub> | <sub>+37 / -46</sub> | <sub>⏳ Review required — awaiting: @jsquyres</sub> | <sub>Complete the migration to Autoconf 2.69 standard variables by replacing all references to OMPI_FC_MODULE_FLAG with FC_MODINC. This affects: - config/ompi_setup_mpi_fortran.m4: Remove custom</sub> |
-
-### Target branch: `hpp/issue-139-autoconf-69-phase-2` (1 open PRs)
-
-| <sub>#</sub> | <sub>Title</sub> | <sub>Author</sub> | <sub>Created (age)</sub> | <sub>Labels</sub> | <sub>Merge/Backport Status</sub> | <sub>LOC (+/-)</sub> | <sub>Review Status</sub> | <sub>Description</sub> |
-|---|-------|--------|---------|--------|------------------------|-----------|----------------|-------------|
-| <sub>[#14536](https://github.com/open-mpi/ompi/pull/14536)</sub> | <sub>config: Replace custom Fortran macros with Autoconf 2.69 equivalents</sub> | <sub>hppritcha</sub> | <sub>2026-09-29 (1d)</sub> | <sub>Target: main</sub> | <sub>-</sub> | <sub>+32 / -7</sub> | <sub>⏳ Review required — awaiting: @jsquyres</sub> | <sub>Replace OMPI_FORTRAN_CHECK_PREPROCESS_F90 with AC_FC_PP_SRCEXT([F90]) and introduce AC_FC_MODULE_FLAG alongside the existing custom macro for validation.</sub> |
-
-### Target branch: `hpp/issue-139-autoconf-69-phase-1` (1 open PRs)
-
-| <sub>#</sub> | <sub>Title</sub> | <sub>Author</sub> | <sub>Created (age)</sub> | <sub>Labels</sub> | <sub>Merge/Backport Status</sub> | <sub>LOC (+/-)</sub> | <sub>Review Status</sub> | <sub>Description</sub> |
-|---|-------|--------|---------|--------|------------------------|-----------|----------------|-------------|
-| <sub>[#14535](https://github.com/open-mpi/ompi/pull/14535)</sub> | <sub>config: Adopt Autoconf 2.69 Fortran detection macros</sub> | <sub>hppritcha</sub> | <sub>2026-09-29 (1d)</sub> | <sub>Target: main</sub> | <sub>-</sub> | <sub>+37 / -16</sub> | <sub>⏳ Review required — awaiting: @jsquyres</sub> | <sub>Add AC_FC_MODULE_EXTENSION, AC_FC_IMPLICIT_NONE, and AC_FC_PP_DEFINE to improve portability across diverse Fortran compilers. These macros complement existing detection without replacing custom implementations.</sub> |
-
-### Target branch: `jsq/rename-standard-abi-switch` (1 open PRs)
-
-| <sub>#</sub> | <sub>Title</sub> | <sub>Author</sub> | <sub>Created (age)</sub> | <sub>Labels</sub> | <sub>Merge/Backport Status</sub> | <sub>LOC (+/-)</sub> | <sub>Review Status</sub> | <sub>Description</sub> |
-|---|-------|--------|---------|--------|------------------------|-----------|----------------|-------------|
-| <sub>[#14475](https://github.com/open-mpi/ompi/pull/14475)</sub> | <sub>Rename internal "standard ABI" identifiers to "forum"</sub> | <sub>jsquyres</sub> | <sub>2026-09-21 (9d)</sub> | <sub>Target: main, backport: v6.0.x</sub> | <sub>-</sub> | <sub>+628 / -629</sub> | <sub>⏳ Review required — no reviewer assigned, no reviews yet</sub> | <sub>**Stacked on #14474** — review/merge that first; this PR's diff is only the last two commits. `ompi/mpi/c/standard_*.c` was added with the first ABI bindings in 2023; nothing generates files by that name anymore (gene...</sub> |
 
 ## Draft / WIP PRs (17)
 
