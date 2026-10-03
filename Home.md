@@ -34,6 +34,7 @@ Generic Git information:
 ## Development Documents
 * [[Issues Snapshots|Issues-Snapshots]]
 * [[PRs Snapshots|PR-Snapshots]]
+* [[Proposed v6.1.x feature list|6.1.x-Feature-List]]
 * [[Proposed v6.0.x feature list|6.0.x-Feature-List]]
 * [[Proposed v5.0.x feature list|5.0.x-FeatureList]]
 * [[Proposed v4.1.x feature list|4.1.x-FeatureList]]
