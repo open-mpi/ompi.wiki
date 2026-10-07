@@ -6,78 +6,7 @@ Total open issues: 291 (173 analyzed)
 
 Analysis by: Claude Opus 5.5 (`claude-opus-5-5`, effort: high). Verdicts are recommendations; issues are closed only after human review.
 
-## Changes since the previous snapshot (2026-10-06)
-
-Issues that were closed since then, and issues opened since then. Every refresh records this, and the wiki keeps one page per day, so the pages form a running history.
-
-### Closed (60)
-
-| <sub>#</sub> | <sub>Title</sub> | <sub>Closed</sub> | <sub>Reason</sub> |
-|---|-------|---|---|
-| <sub>[#12999](https://github.com/open-mpi/ompi/issues/12999)</sub> | <sub>OpenMPI combined with RDMA.</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12993](https://github.com/open-mpi/ompi/issues/12993)</sub> | <sub>Program Hangs When Number of Process Exceeds 308</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12990](https://github.com/open-mpi/ompi/issues/12990)</sub> | <sub>How to specify hostfile using environment variable?</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12988](https://github.com/open-mpi/ompi/issues/12988)</sub> | <sub>Relocation of OpenMPI prefix using slurm doesn't work - wasn't this issue fixed?</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
-| <sub>[#12977](https://github.com/open-mpi/ompi/issues/12977)</sub> | <sub>Openmpi-5.0.5 + romio + oneapi configure error</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12968](https://github.com/open-mpi/ompi/issues/12968)</sub> | <sub>openmpi5.0.6 - Multiple nodes cannot run ( Error:      Connection timed out (110))</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12948](https://github.com/open-mpi/ompi/issues/12948)</sub> | <sub>Inquiry About OpenMPI Support for NVSwitch in Inter-Node GPU Communication</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12947](https://github.com/open-mpi/ompi/issues/12947)</sub> | <sub>MPI 5.0.x can't initialize on x86 host on heterogeneous system</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12936](https://github.com/open-mpi/ompi/issues/12936)</sub> | <sub>Fix Documentation for environment variables</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
-| <sub>[#12922](https://github.com/open-mpi/ompi/issues/12922)</sub> | <sub>$LDFLAGS not affecting libraries linked by libmpi</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12918](https://github.com/open-mpi/ompi/issues/12918)</sub> | <sub>openMPI dropped inbound connection</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12915](https://github.com/open-mpi/ompi/issues/12915)</sub> | <sub>Install fail on external PMIx, I get "error: 'PMIX_SESSION_PROVISION' undeclared"</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12895](https://github.com/open-mpi/ompi/issues/12895)</sub> | <sub>Passing CFLAGS down to 3rd-party/ broken due to *_CFLAGS_BEFORE_PICKY</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12891](https://github.com/open-mpi/ompi/issues/12891)</sub> | <sub>mpirun using application options as mpirun options </sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
-| <sub>[#12886](https://github.com/open-mpi/ompi/issues/12886)</sub> | <sub>Jobs started with srun using cm/PSM2 fail</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12884](https://github.com/open-mpi/ompi/issues/12884)</sub> | <sub>CPU core duplication in OpenMPI 5.0.5 when running multiple tasks</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12881](https://github.com/open-mpi/ompi/issues/12881)</sub> | <sub>PRRTE build failure with GCC 14.2.1 on Fedora 40</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
-| <sub>[#12849](https://github.com/open-mpi/ompi/issues/12849)</sub> | <sub>[Cuda][Rocm?] memory leak in Ipc cache handling</sub> | <sub>2026-10-07</sub> | <sub>duplicate</sub> |
-| <sub>[#12848](https://github.com/open-mpi/ompi/issues/12848)</sub> | <sub>Is having more than one GPU initialized UB in standard cuda-aware MPI?</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12845](https://github.com/open-mpi/ompi/issues/12845)</sub> | <sub>Facing issue using mpirun as Grid points increased</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12837](https://github.com/open-mpi/ompi/issues/12837)</sub> | <sub>timeout always 14 seconds when MPIEXEC_TIMEOUT set to any value</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
-| <sub>[#12816](https://github.com/open-mpi/ompi/issues/12816)</sub> | <sub>v5.0.5 `sm` btl hanging and producing `heap-buffer-overflow`</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12815](https://github.com/open-mpi/ompi/issues/12815)</sub> | <sub>[patch] Make MPIx, PRRTE and MPL more portable for non-GNU</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12814](https://github.com/open-mpi/ompi/issues/12814)</sub> | <sub>[patch] openmpi 5.0.5 header relative path correction</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12802](https://github.com/open-mpi/ompi/issues/12802)</sub> | <sub>--without-knem (and --with-knem=no) builds knem anyways</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
-| <sub>[#12787](https://github.com/open-mpi/ompi/issues/12787)</sub> | <sub>`--with-mpi-moduledir` does not create the installation directory</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
-| <sub>[#12778](https://github.com/open-mpi/ompi/issues/12778)</sub> | <sub>Bug during running a code in GPU when Resolution is increased but runs well in CPU</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12746](https://github.com/open-mpi/ompi/issues/12746)</sub> | <sub>occasional deadlock on mpi_barrier; what to do?</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12677](https://github.com/open-mpi/ompi/issues/12677)</sub> | <sub>Memory leaks when calling mpi_file_write_all</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
-| <sub>[#12599](https://github.com/open-mpi/ompi/issues/12599)</sub> | <sub>Fault tolerant error when re spawn process in mpiexec in remote node</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12595](https://github.com/open-mpi/ompi/issues/12595)</sub> | <sub>small array of derived data type(in Fortran) can be sent by MPI_Isend and MPI_Irecv but it ran into errors when I augment the array</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12578](https://github.com/open-mpi/ompi/issues/12578)</sub> | <sub>ImportError: libopen-pal.so.80: cannot open shared object file: No such file or directory</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12567](https://github.com/open-mpi/ompi/issues/12567)</sub> | <sub>libmpi.so is linked with the wrong libopen-pal.so</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12520](https://github.com/open-mpi/ompi/issues/12520)</sub> | <sub>Errors when running mpi programs</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12511](https://github.com/open-mpi/ompi/issues/12511)</sub> | <sub>Scaling issue run openmp on a cluster</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12489](https://github.com/open-mpi/ompi/issues/12489)</sub> | <sub>Open MPI fails with 480 processes on a single node</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12476](https://github.com/open-mpi/ompi/issues/12476)</sub> | <sub>Problems executing mpirun in parallel, it hangs and sends the message: ORTE does not know how to route a message to the specified daemon located on the indicated node</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12475](https://github.com/open-mpi/ompi/issues/12475)</sub> | <sub>job launch fails with srun: [cn05] [[31923,0],1] selected pml ob1, but peer [[31923,0],0] on cn04 selected pml</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12473](https://github.com/open-mpi/ompi/issues/12473)</sub> | <sub>Problem when running mpirun on an Ubuntu computer cluster error (ORTE does not know how to route a message to the specified daemon located on the indicated node:)</sub> | <sub>2026-10-07</sub> | <sub>duplicate</sub> |
-| <sub>[#12470](https://github.com/open-mpi/ompi/issues/12470)</sub> | <sub>Internal hwloc shipped with OpenMPI 4.1.7 no longer compatible with SLURM 23.11 cgroup plugin / system hwloc</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12448](https://github.com/open-mpi/ompi/issues/12448)</sub> | <sub>frozen ring_c sanity test on ubuntu 22.04 laptop, not cloud VM</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12446](https://github.com/open-mpi/ompi/issues/12446)</sub> | <sub>Rankfile and MPMD Issue</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12422](https://github.com/open-mpi/ompi/issues/12422)</sub> | <sub>Is there an MCA way to specify server URI in v5.0?</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12414](https://github.com/open-mpi/ompi/issues/12414)</sub> | <sub>Non-blocking point-to-point performance issue (MPI_Isend, MPI_Irecv)</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12381](https://github.com/open-mpi/ompi/issues/12381)</sub> | <sub>OpenMPI 4.1.3 with pmix</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12314](https://github.com/open-mpi/ompi/issues/12314)</sub> | <sub>OpenMPI Version 5.0.1 seems to break compatibilities with CUDA and create memory allocation errors</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12310](https://github.com/open-mpi/ompi/issues/12310)</sub> | <sub>Memory leak with OpenMPI and Vasp ?</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12308](https://github.com/open-mpi/ompi/issues/12308)</sub> | <sub>mpi4py: Memory corruption with pack/unpack external and MPI_C_LONG_DOUBLE_COMPLEX on macOS arm64</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12307](https://github.com/open-mpi/ompi/issues/12307)</sub> | <sub>mpi4py: Remaining spawn/accept/connect issues</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12279](https://github.com/open-mpi/ompi/issues/12279)</sub> | <sub>Expand CUDA support and fix documentation to account for all cuda dependent components.</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
-| <sub>[#12277](https://github.com/open-mpi/ompi/issues/12277)</sub> | <sub>nvcc undeclared builtins reporting failure -- configure test method for PMIx?</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
-| <sub>[#12265](https://github.com/open-mpi/ompi/issues/12265)</sub> | <sub>MPI apps segfault on Mac OSX</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12247](https://github.com/open-mpi/ompi/issues/12247)</sub> | <sub>problem linking mpi memory routines from C++</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12240](https://github.com/open-mpi/ompi/issues/12240)</sub> | <sub>Cannot launch mpirun on raspberry pi from Mac ( tcp_peer_recv_connect_ack: received unexpected process identifier)</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12232](https://github.com/open-mpi/ompi/issues/12232)</sub> | <sub>TCP BTL fails to collect all interface addresses (when interfaces are on different subnets)</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12228](https://github.com/open-mpi/ompi/issues/12228)</sub> | <sub>Proposal: provide mpiacc wrapper script</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12227](https://github.com/open-mpi/ompi/issues/12227)</sub> | <sub>Fault tolerance for node failure</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12225](https://github.com/open-mpi/ompi/issues/12225)</sub> | <sub>What is the recommended way of using OpenMPI compiler wrappers for CUDA applications?</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-| <sub>[#12224](https://github.com/open-mpi/ompi/issues/12224)</sub> | <sub>OMPI 5.0 segfault at startup with "uct_md.c:203  UCX  ERROR" error unless -mca btl ^uct is added</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
-| <sub>[#12209](https://github.com/open-mpi/ompi/issues/12209)</sub> | <sub>MPI_TYPE_INDEXED + MPI_SEND/RECV slow with older infiniband network?</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
-
-### New (0)
-
-None.
+Closed issues since the last snapshot (2026-10-06): 60, plus 0 new. [Jump to the list](#changes-since-the-previous-snapshot-2026-10-06).
 
 ## Legend
 
@@ -463,3 +392,76 @@ None.
 | <sub>[#123](https://github.com/open-mpi/ompi/issues/123)</sub> | <sub>Fix MPI_File auto-close on Finalize</sub> | <sub>ompiteam</sub> | <sub>2014-10-01 (12y)</sub> | <sub>bug</sub> | <sub>Needs check (v5.0.x): MPI_File left open at MPI_Finalize is auto-closed after ompi_instance_count drops to 0, and ROMIO's close still calls MPI_Barrier, which trips the after-finalize check. v5.0.x still ships ROMIO 3.4.1 (removed from main by 73a55fe4fe); default ompio is unaffected. Test the 2010 reproducer on v5.0.x with --mca io romio341.</sub> |
 | <sub>[#46](https://github.com/open-mpi/ompi/issues/46)</sub> | <sub>Add FAQ entry about firewalls</sub> | <sub>ompiteam</sub> | <sub>2014-10-01 (12y)</sub> | <sub>Severity: minor, documentation</sub> | <sub>Keep: request for firewall documentation: (1) disable firewalls between nodes, (2) how to run through a firewall using port ranges. Item 1 is covered in docs/launching-apps/troubleshooting.rst. Item 2 is not: docs/ never mentions port ranges (btl_tcp_port_min etc.) or firewalls in that sense. This is a small docs task.</sub> |
 | <sub>[#24](https://github.com/open-mpi/ompi/issues/24)</sub> | <sub>Implement MPIX_GREQUEST_START</sub> | <sub>ompiteam</sub> | <sub>2014-10-01 (12y)</sub> | <sub>enhancement</sub> | <sub>Keep: request for an MPIX_Grequest_start user API with a progress callback. devreal asked to expose it in 2020 and jsquyres agreed. On main, ompi/request/grequestx.c exists behind --enable-grequest-extensions (PRs 5337/5353/6991/7546) but is internal only: there is no public MPIX API and nothing outside ompi/request uses it.</sub> |
+
+## Changes since the previous snapshot (2026-10-06)
+
+Issues that were closed since then, and issues opened since then. Every refresh records this, and the wiki keeps one page per day, so the pages form a running history.
+
+### Closed (60)
+
+| <sub>#</sub> | <sub>Title</sub> | <sub>Closed</sub> | <sub>Reason</sub> |
+|---|-------|---|---|
+| <sub>[#12999](https://github.com/open-mpi/ompi/issues/12999)</sub> | <sub>OpenMPI combined with RDMA.</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12993](https://github.com/open-mpi/ompi/issues/12993)</sub> | <sub>Program Hangs When Number of Process Exceeds 308</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12990](https://github.com/open-mpi/ompi/issues/12990)</sub> | <sub>How to specify hostfile using environment variable?</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12988](https://github.com/open-mpi/ompi/issues/12988)</sub> | <sub>Relocation of OpenMPI prefix using slurm doesn't work - wasn't this issue fixed?</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
+| <sub>[#12977](https://github.com/open-mpi/ompi/issues/12977)</sub> | <sub>Openmpi-5.0.5 + romio + oneapi configure error</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12968](https://github.com/open-mpi/ompi/issues/12968)</sub> | <sub>openmpi5.0.6 - Multiple nodes cannot run ( Error:      Connection timed out (110))</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12948](https://github.com/open-mpi/ompi/issues/12948)</sub> | <sub>Inquiry About OpenMPI Support for NVSwitch in Inter-Node GPU Communication</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12947](https://github.com/open-mpi/ompi/issues/12947)</sub> | <sub>MPI 5.0.x can't initialize on x86 host on heterogeneous system</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12936](https://github.com/open-mpi/ompi/issues/12936)</sub> | <sub>Fix Documentation for environment variables</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
+| <sub>[#12922](https://github.com/open-mpi/ompi/issues/12922)</sub> | <sub>$LDFLAGS not affecting libraries linked by libmpi</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12918](https://github.com/open-mpi/ompi/issues/12918)</sub> | <sub>openMPI dropped inbound connection</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12915](https://github.com/open-mpi/ompi/issues/12915)</sub> | <sub>Install fail on external PMIx, I get "error: 'PMIX_SESSION_PROVISION' undeclared"</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12895](https://github.com/open-mpi/ompi/issues/12895)</sub> | <sub>Passing CFLAGS down to 3rd-party/ broken due to *_CFLAGS_BEFORE_PICKY</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12891](https://github.com/open-mpi/ompi/issues/12891)</sub> | <sub>mpirun using application options as mpirun options </sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
+| <sub>[#12886](https://github.com/open-mpi/ompi/issues/12886)</sub> | <sub>Jobs started with srun using cm/PSM2 fail</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12884](https://github.com/open-mpi/ompi/issues/12884)</sub> | <sub>CPU core duplication in OpenMPI 5.0.5 when running multiple tasks</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12881](https://github.com/open-mpi/ompi/issues/12881)</sub> | <sub>PRRTE build failure with GCC 14.2.1 on Fedora 40</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
+| <sub>[#12849](https://github.com/open-mpi/ompi/issues/12849)</sub> | <sub>[Cuda][Rocm?] memory leak in Ipc cache handling</sub> | <sub>2026-10-07</sub> | <sub>duplicate</sub> |
+| <sub>[#12848](https://github.com/open-mpi/ompi/issues/12848)</sub> | <sub>Is having more than one GPU initialized UB in standard cuda-aware MPI?</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12845](https://github.com/open-mpi/ompi/issues/12845)</sub> | <sub>Facing issue using mpirun as Grid points increased</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12837](https://github.com/open-mpi/ompi/issues/12837)</sub> | <sub>timeout always 14 seconds when MPIEXEC_TIMEOUT set to any value</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
+| <sub>[#12816](https://github.com/open-mpi/ompi/issues/12816)</sub> | <sub>v5.0.5 `sm` btl hanging and producing `heap-buffer-overflow`</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12815](https://github.com/open-mpi/ompi/issues/12815)</sub> | <sub>[patch] Make MPIx, PRRTE and MPL more portable for non-GNU</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12814](https://github.com/open-mpi/ompi/issues/12814)</sub> | <sub>[patch] openmpi 5.0.5 header relative path correction</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12802](https://github.com/open-mpi/ompi/issues/12802)</sub> | <sub>--without-knem (and --with-knem=no) builds knem anyways</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
+| <sub>[#12787](https://github.com/open-mpi/ompi/issues/12787)</sub> | <sub>`--with-mpi-moduledir` does not create the installation directory</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
+| <sub>[#12778](https://github.com/open-mpi/ompi/issues/12778)</sub> | <sub>Bug during running a code in GPU when Resolution is increased but runs well in CPU</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12746](https://github.com/open-mpi/ompi/issues/12746)</sub> | <sub>occasional deadlock on mpi_barrier; what to do?</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12677](https://github.com/open-mpi/ompi/issues/12677)</sub> | <sub>Memory leaks when calling mpi_file_write_all</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
+| <sub>[#12599](https://github.com/open-mpi/ompi/issues/12599)</sub> | <sub>Fault tolerant error when re spawn process in mpiexec in remote node</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12595](https://github.com/open-mpi/ompi/issues/12595)</sub> | <sub>small array of derived data type(in Fortran) can be sent by MPI_Isend and MPI_Irecv but it ran into errors when I augment the array</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12578](https://github.com/open-mpi/ompi/issues/12578)</sub> | <sub>ImportError: libopen-pal.so.80: cannot open shared object file: No such file or directory</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12567](https://github.com/open-mpi/ompi/issues/12567)</sub> | <sub>libmpi.so is linked with the wrong libopen-pal.so</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12520](https://github.com/open-mpi/ompi/issues/12520)</sub> | <sub>Errors when running mpi programs</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12511](https://github.com/open-mpi/ompi/issues/12511)</sub> | <sub>Scaling issue run openmp on a cluster</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12489](https://github.com/open-mpi/ompi/issues/12489)</sub> | <sub>Open MPI fails with 480 processes on a single node</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12476](https://github.com/open-mpi/ompi/issues/12476)</sub> | <sub>Problems executing mpirun in parallel, it hangs and sends the message: ORTE does not know how to route a message to the specified daemon located on the indicated node</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12475](https://github.com/open-mpi/ompi/issues/12475)</sub> | <sub>job launch fails with srun: [cn05] [[31923,0],1] selected pml ob1, but peer [[31923,0],0] on cn04 selected pml</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12473](https://github.com/open-mpi/ompi/issues/12473)</sub> | <sub>Problem when running mpirun on an Ubuntu computer cluster error (ORTE does not know how to route a message to the specified daemon located on the indicated node:)</sub> | <sub>2026-10-07</sub> | <sub>duplicate</sub> |
+| <sub>[#12470](https://github.com/open-mpi/ompi/issues/12470)</sub> | <sub>Internal hwloc shipped with OpenMPI 4.1.7 no longer compatible with SLURM 23.11 cgroup plugin / system hwloc</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12448](https://github.com/open-mpi/ompi/issues/12448)</sub> | <sub>frozen ring_c sanity test on ubuntu 22.04 laptop, not cloud VM</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12446](https://github.com/open-mpi/ompi/issues/12446)</sub> | <sub>Rankfile and MPMD Issue</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12422](https://github.com/open-mpi/ompi/issues/12422)</sub> | <sub>Is there an MCA way to specify server URI in v5.0?</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12414](https://github.com/open-mpi/ompi/issues/12414)</sub> | <sub>Non-blocking point-to-point performance issue (MPI_Isend, MPI_Irecv)</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12381](https://github.com/open-mpi/ompi/issues/12381)</sub> | <sub>OpenMPI 4.1.3 with pmix</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12314](https://github.com/open-mpi/ompi/issues/12314)</sub> | <sub>OpenMPI Version 5.0.1 seems to break compatibilities with CUDA and create memory allocation errors</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12310](https://github.com/open-mpi/ompi/issues/12310)</sub> | <sub>Memory leak with OpenMPI and Vasp ?</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12308](https://github.com/open-mpi/ompi/issues/12308)</sub> | <sub>mpi4py: Memory corruption with pack/unpack external and MPI_C_LONG_DOUBLE_COMPLEX on macOS arm64</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12307](https://github.com/open-mpi/ompi/issues/12307)</sub> | <sub>mpi4py: Remaining spawn/accept/connect issues</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12279](https://github.com/open-mpi/ompi/issues/12279)</sub> | <sub>Expand CUDA support and fix documentation to account for all cuda dependent components.</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
+| <sub>[#12277](https://github.com/open-mpi/ompi/issues/12277)</sub> | <sub>nvcc undeclared builtins reporting failure -- configure test method for PMIx?</sub> | <sub>2026-10-06</sub> | <sub>completed</sub> |
+| <sub>[#12265](https://github.com/open-mpi/ompi/issues/12265)</sub> | <sub>MPI apps segfault on Mac OSX</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12247](https://github.com/open-mpi/ompi/issues/12247)</sub> | <sub>problem linking mpi memory routines from C++</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12240](https://github.com/open-mpi/ompi/issues/12240)</sub> | <sub>Cannot launch mpirun on raspberry pi from Mac ( tcp_peer_recv_connect_ack: received unexpected process identifier)</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12232](https://github.com/open-mpi/ompi/issues/12232)</sub> | <sub>TCP BTL fails to collect all interface addresses (when interfaces are on different subnets)</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12228](https://github.com/open-mpi/ompi/issues/12228)</sub> | <sub>Proposal: provide mpiacc wrapper script</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12227](https://github.com/open-mpi/ompi/issues/12227)</sub> | <sub>Fault tolerance for node failure</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12225](https://github.com/open-mpi/ompi/issues/12225)</sub> | <sub>What is the recommended way of using OpenMPI compiler wrappers for CUDA applications?</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+| <sub>[#12224](https://github.com/open-mpi/ompi/issues/12224)</sub> | <sub>OMPI 5.0 segfault at startup with "uct_md.c:203  UCX  ERROR" error unless -mca btl ^uct is added</sub> | <sub>2026-10-07</sub> | <sub>not planned</sub> |
+| <sub>[#12209](https://github.com/open-mpi/ompi/issues/12209)</sub> | <sub>MPI_TYPE_INDEXED + MPI_SEND/RECV slow with older infiniband network?</sub> | <sub>2026-10-07</sub> | <sub>completed</sub> |
+
+### New (0)
+
+None.
