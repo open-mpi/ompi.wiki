@@ -4,7 +4,7 @@ Snapshot date: 2026-10-08
 
 Total open issues: 268 (203 analyzed)
 
-Analysis by: Claude Opus 5.5 (`claude-opus-5-5`, effort: high). Verdicts are recommendations; issues are closed only after human review.
+Analysis by: Claude Opus 5.5 (`claude-opus-5-5`, effort: medium). Verdicts are recommendations; issues are closed only after human review.
 
 Closed issues since the last snapshot (2026-10-07): 24, plus 1 new. [Jump to the list](#changes-since-the-previous-snapshot-2026-10-07).
 
